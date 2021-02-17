@@ -3,6 +3,7 @@ The ORT community hosts bi-weekly developer meetings that are open to any intere
 ### Agenda for next meeting (2021-02-18)
 
 - Best practices for code review (@mnonnenmacher)
+- Move [declared authors PR](https://github.com/oss-review-toolkit/ort/pull/3627) forward
 
 ### Meeting minutes
 
