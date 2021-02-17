@@ -9,4 +9,4 @@ The ORT community hosts bi-weekly developer meetings that are open to any intere
 
 #### 2021-02-04 (First meeting ever)
 
-- TODO
+- Agreed to address [curating copyright holders](https://github.com/oss-review-toolkit/ort/issues/3400) for now via `PackageCurationData`, which means we need to start capturing author information from package managers.
