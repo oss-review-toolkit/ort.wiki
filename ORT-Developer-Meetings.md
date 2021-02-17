@@ -3,10 +3,14 @@ The ORT community hosts bi-weekly developer meetings that are open to any intere
 ### Agenda for next meeting (2021-02-18)
 
 - Best practices for code review (@mnonnenmacher)
-- Move [declared authors PR](https://github.com/oss-review-toolkit/ort/pull/3627) forward
+- Move the [declared authors PR](https://github.com/oss-review-toolkit/ort/pull/3627) forward
 
 ### Meeting minutes
 
 #### 2021-02-04 (First meeting ever)
 
-- Agreed to address [curating copyright holders](https://github.com/oss-review-toolkit/ort/issues/3400) for now via `PackageCurationData`, which means we need to start capturing author information from package managers.
+- Bosch topics:
+  - Agreed to address [curating copyright holders](https://github.com/oss-review-toolkit/ort/issues/3400) for now via `PackageCurationData`, which means we need to start capturing author information from package managers.
+- HERE topics:
+  - Plans to publish a PR to introduce "dynamic" *How-to-Fix*-hints within the next weeks
+  - Publish a new DSL for rules by end of February
