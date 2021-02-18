@@ -3,9 +3,19 @@ The ORT community hosts bi-weekly developer meetings that are open to any intere
 ### Agenda for next meeting (2021-02-18)
 
 - Best practices for code review (@mnonnenmacher)
-- Move the [declared authors PR](https://github.com/oss-review-toolkit/ort/pull/3627) forward
+- Move the [declared authors PR](https://github.com/oss-review-toolkit/ort/pull/3627) forward (@sschuberth)
 
 ### Meeting minutes
+
+#### 2021-02-18
+
+- Best practices for code review
+  - Author documents with 👍🏻 whether a review comment was addressed without any further discussion needed. For simple changes the author may as well resolve the conversion, but for more complex discussion the reviewer should resolve to confirm that the change was addressed as intended. If the author addresses the review comment differently, a comment should be added, and the reviewer must resolve the discussion.
+  - Subsequent reviews need to be explicitly requested via the "re-request review" button. (As pushing of new commits does not necessarily mean the PR is ready for another review.)
+  - Enable Slack notifications for lacking reviews (separate "notifications" channel).
+
+- Move the [declared authors PR](https://github.com/oss-review-toolkit/ort/pull/3627)
+  - Rename `declaredAuthors` field to `authors` and put it between `purl` and `declaredLicense`.
 
 #### 2021-02-04 (First meeting ever)
 
