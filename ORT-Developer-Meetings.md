@@ -16,6 +16,7 @@ The ORT community hosts bi-weekly developer meetings that are open to any intere
 
 - Move the [declared authors PR](https://github.com/oss-review-toolkit/ort/pull/3627)
   - Rename `declaredAuthors` field to `authors` and put it between `purl` and `declaredLicense`.
+  - @fviernau will do follow-up PR to remove `declaredLicenses` from `PackageCurationData` as `declaredLicensesMapping` is sufficient
 
 #### 2021-02-04 (First meeting ever)
 
