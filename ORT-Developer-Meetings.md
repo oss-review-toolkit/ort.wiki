@@ -4,7 +4,7 @@ The ORT community hosts bi-weekly developer meetings that are open to any intere
 
 #### Next meeting (2021-03-04)
 
-- Code style for static private helper functions / properties: Put in `companion object` or top-level (before or after the class)?
+- Code style for static private helper functions / properties: Put in `companion object` or top-level (before or after the class)? (@sschuberth)
 - Talk about ways to merge / create unified reports for projects (in the project management sense, not in the ORT sense) that span multiple repositories. (@sschuberth)
 - Agree on and document the different license types that ORT deals with, and describe workflows to explain which license to curate when. Also see [this draft PR](https://github.com/oss-review-toolkit/ort/pull/3623). (@sschuberth)
 - Decide a format for user's license choice configuration. See: [#3396](https://github.com/oss-review-toolkit/ort/issues/3396#issuecomment-786009304) (@MarcelBochtler, @neubs-bsi)
