@@ -9,7 +9,7 @@ The ORT community hosts bi-weekly developer meetings that are open to any intere
 - Talk about ways to merge / create unified reports for projects (in the project management sense, not in the ORT sense) that span multiple repositories. (@sschuberth)
 - Agree on and document the different license types that ORT deals with, and describe workflows to explain which license to curate when. Also see [this draft PR](https://github.com/oss-review-toolkit/ort/pull/3623). (@sschuberth)
 - Decide a format for user's license choice configuration. See: [#3396](https://github.com/oss-review-toolkit/ort/issues/3396#issuecomment-786009304) (@MarcelBochtler, @neubs-bsi)
-- Should we implement adding actual and expect files to functional test results in Azure? Azure cuts of big diff in its reports making it difficult for users without a full local setup to determine why a function test is failing. 
+- Should we implement adding actual and expect files to functional test results in Azure? Azure cuts of big diff in its reports making it difficult for users without a full local setup to determine why a function test is failing. (@tsteenbe)
 
 ### Meeting minutes
 
