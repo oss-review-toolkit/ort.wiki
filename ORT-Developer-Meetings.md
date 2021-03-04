@@ -2,16 +2,23 @@ The ORT community hosts bi-weekly developer meetings that are open to any intere
 
 ### Agenda
 
-#### Next meeting (2021-03-04)
+#### Next meeting (2021-03-18)
 
 - Code style for static private helper functions / properties: Put in `companion object` or top-level (before or after the class)? (@sschuberth)
-- ORT notifications: How to notify users? Idea: Create notification module and generalize evaluator to "post-processor" than can perform "any" action, e.g. also send mails. (@sschuberth)
 - Talk about ways to merge / create unified reports for projects (in the project management sense, not in the ORT sense) that span multiple repositories. (@sschuberth)
 - Agree on and document the different license types that ORT deals with, and describe workflows to explain which license to curate when. Also see [this draft PR](https://github.com/oss-review-toolkit/ort/pull/3623). (@sschuberth)
-- Decide a format for user's license choice configuration. See: [#3396](https://github.com/oss-review-toolkit/ort/issues/3396#issuecomment-786009304) (@MarcelBochtler, @neubs-bsi)
 - Should we implement adding actual and expect files to functional test results in Azure? Azure cuts of big diff in its reports making it difficult for users without a full local setup to determine why a function test is failing. (@tsteenbe)
 
 ### Meeting minutes
+
+#### 2021-03-04
+
+- Decide a format for user's license choice configuration. See: [#3396](https://github.com/oss-review-toolkit/ort/issues/3396#issuecomment-786009304) (@MarcelBochtler, @neubs-bsi)
+  - Clarified that input for choices should be only one expression, not multiple.
+  - Multiple choices should be incremental, i.e. output of first choice is input for second choice.
+  - `given` field is optional, if not specified mean "complete expression".
+- ORT notifications: How to notify users? Idea: Create notification module and generalize evaluator to "post-processor" than can perform "any" action, e.g. also send mails. (@sschuberth)
+  - Agreement that the idea is good and fits into ORT.
 
 #### 2021-02-18
 
