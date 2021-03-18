@@ -7,11 +7,21 @@ The ORT community hosts bi-weekly developer meetings that are open to any intere
 - ORT by example: How to deal with https://github.com/jslicense/spdx-correct.js/blob/master/test.js? (@sschuberth)
 - `RepositoryConfiguration` vs `PackageConfiguration` naming
 - Code style for static private helper functions / properties: Put in `companion object` or top-level (before or after the class)? (@sschuberth)
-- Talk about ways to merge / create unified reports for projects (in the project management sense, not in the ORT sense) that span multiple repositories. (@sschuberth)
 - Agree on and document the different license types that ORT deals with, and describe workflows to explain which license to curate when. Also see [this draft PR](https://github.com/oss-review-toolkit/ort/pull/3623). (@sschuberth)
-- Should we implement adding actual and expect files to functional test results in Azure? Azure cuts of big diff in its reports making it difficult for users without a full local setup to determine why a function test is failing. (@tsteenbe)
 
 ### Meeting minutes
+
+#### 2021-03-18
+
+- Talk about ways to merge / create unified reports for projects (in the project management sense, not in the ORT sense) that span multiple repositories. (@sschuberth)
+  - HERE does not really have that problem currently.
+  - Idea: Artificial "parent" Git repo + submodules, or git-repo manifest.
+  - Idea: (Helper-)command to merge ORT (scan) results before passing to reporter. Unclear how to resolve potential conflicts, though.
+
+- Should we implement adding actual and expect files to functional test results in Azure? Azure cuts of big diff in its reports making it difficult for users without a full local setup to determine why a function test is failing. (@tsteenbe)
+  - A bit unclear whether Kotest or Azure is the culprit; needs to be investigated.
+  - Maybe solve the problem by also moving (fun)tests to GitHub Actions.
+  - Somewhat relates to https://github.com/oss-review-toolkit/ort/issues/755
 
 #### 2021-03-04
 
