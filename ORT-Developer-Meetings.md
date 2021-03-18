@@ -4,10 +4,13 @@ The ORT community hosts bi-weekly developer meetings that are open to any intere
 
 #### Next meeting (2021-04-15)
 
-- ORT by example: How to deal with https://github.com/jslicense/spdx-correct.js/blob/master/test.js? (@sschuberth)
-- `RepositoryConfiguration` vs `PackageConfiguration` naming
-- Code style for static private helper functions / properties: Put in `companion object` or top-level (before or after the class)? (@sschuberth)
-- Agree on and document the different license types that ORT deals with, and describe workflows to explain which license to curate when. Also see [this draft PR](https://github.com/oss-review-toolkit/ort/pull/3623). (@sschuberth)
+- ORT curations by example
+  - How to deal with https://github.com/jslicense/spdx-correct.js/blob/master/test.js? (@sschuberth)
+- Code Style
+  - `RepositoryConfiguration` vs `PackageConfiguration` naming
+  - Static private helper functions / properties: Put in `companion object` or top-level (before or after the class)? (@sschuberth)
+- PR discussion
+  - Agree on and document the different license types that ORT deals with, and describe workflows to explain which license to curate when. Also see [this draft PR](https://github.com/oss-review-toolkit/ort/pull/3623). (@sschuberth)
 
 ### Meeting minutes
 
