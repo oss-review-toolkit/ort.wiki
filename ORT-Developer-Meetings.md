@@ -2,7 +2,7 @@ The ORT community hosts bi-weekly developer meetings that are open to any intere
 
 ### Agenda
 
-#### Next meeting (2021-03-18)
+#### Next meeting (2021-04-01)
 
 - ORT by example: How to deal with https://github.com/jslicense/spdx-correct.js/blob/master/test.js? (@sschuberth)
 - `RepositoryConfiguration` vs `PackageConfiguration` naming
