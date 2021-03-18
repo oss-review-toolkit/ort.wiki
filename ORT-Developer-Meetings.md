@@ -21,7 +21,9 @@ The ORT community hosts bi-weekly developer meetings that are open to any intere
 - Should we implement adding actual and expect files to functional test results in Azure? Azure cuts of big diff in its reports making it difficult for users without a full local setup to determine why a function test is failing. (@tsteenbe)
   - A bit unclear whether Kotest or Azure is the culprit; needs to be investigated.
   - Maybe solve the problem by also moving (fun)tests to GitHub Actions.
-  - Somewhat relates to https://github.com/oss-review-toolkit/ort/issues/755
+  - Somewhat relates to https://github.com/oss-review-toolkit/ort/issues/755.
+  - Idea: Configure tests to serialize actual / expected results to rules for failures, and archive these files on Azure.
+  - Idea: Find out what local to use to run tests in Docker, see https://www.heise.de/news/Entwicklungsumgebung-IntelliJ-IDEA-2021-1-fuehrt-Java-zielgerichtet-aus-5074000.html.
 
 #### 2021-03-04
 
