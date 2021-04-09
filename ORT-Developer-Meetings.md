@@ -4,8 +4,9 @@ The ORT community hosts bi-weekly developer meetings that are open to any intere
 
 #### Next meeting (2021-04-15)
 
-- ORT curations by example
-  - How to deal with https://github.com/jslicense/spdx-correct.js/blob/master/test.js? (@sschuberth)
+- ORT curations
+  - Move to Postgres? (@sschuberth)
+  - Example: How to deal with https://github.com/jslicense/spdx-correct.js/blob/master/test.js? (@sschuberth)
 - Code Style
   - `RepositoryConfiguration` vs `PackageConfiguration` naming
   - Static private helper functions / properties: Put in `companion object` or top-level (before or after the class)? (@sschuberth)
