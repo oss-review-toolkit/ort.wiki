@@ -10,6 +10,7 @@ The ORT community hosts bi-weekly developer meetings that are open to any intere
 - Code Style
   - `RepositoryConfiguration` vs `PackageConfiguration` naming
   - Static private helper functions / properties: Put in `companion object` or top-level (before or after the class)? (@sschuberth)
+  - Should we start using trailing commas? (@mnonnenmacher)
 - PR discussion
   - Make [analyzer results non-nullable](https://github.com/oss-review-toolkit/ort/pull/3878#issuecomment-818692086) in ORT result files? (@sschuberth)
   - Agree on and document the different license types that ORT deals with, and describe workflows to explain which license to curate when. Also see [this draft PR](https://github.com/oss-review-toolkit/ort/pull/3623). (@sschuberth)
