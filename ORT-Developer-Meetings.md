@@ -2,10 +2,9 @@ The ORT community hosts bi-weekly developer meetings that are open to any intere
 
 ### Agenda
 
-#### Next meeting (2021-04-15)
+#### Next meeting (2021-04-29)
 
 - ORT curations
-  - Move to Postgres? (@sschuberth)
   - Example: How to deal with https://github.com/jslicense/spdx-correct.js/blob/master/test.js? (@sschuberth)
 - Code Style
   - `RepositoryConfiguration` vs `PackageConfiguration` naming
@@ -27,6 +26,11 @@ The ORT community hosts bi-weekly developer meetings that are open to any intere
 - PR discussion
   - Make [analyzer results non-nullable](https://github.com/oss-review-toolkit/ort/pull/3878#issuecomment-818692086) in ORT result files? (@sschuberth)
     - @fviernau will also review. @sschuberth evtl. needs to reword commit message for clarity.
+- ORT curations
+  - Move to Postgres? (@sschuberth)
+    - HERE has no interest as their workflow is code-review based (Gerrit, GitLab)
+    - Rather split into multiple files, like for `PackageConfiguration`s
+    - Bosch might add a Postgres provider for curations
 
 #### 2021-03-18
 
