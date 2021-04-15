@@ -9,13 +9,24 @@ The ORT community hosts bi-weekly developer meetings that are open to any intere
   - Example: How to deal with https://github.com/jslicense/spdx-correct.js/blob/master/test.js? (@sschuberth)
 - Code Style
   - `RepositoryConfiguration` vs `PackageConfiguration` naming
-  - Static private helper functions / properties: Put in `companion object` or top-level (before or after the class)? (@sschuberth)
-  - Should we start using trailing commas? (@mnonnenmacher)
-- PR discussion
-  - Make [analyzer results non-nullable](https://github.com/oss-review-toolkit/ort/pull/3878#issuecomment-818692086) in ORT result files? (@sschuberth)
   - Agree on and document the different license types that ORT deals with, and describe workflows to explain which license to curate when. Also see [this draft PR](https://github.com/oss-review-toolkit/ort/pull/3623). (@sschuberth)
 
 ### Meeting minutes
+
+#### 2021-04-15
+
+- Code Style
+  - Should we start using trailing commas? (@mnonnenmacher)
+    - Idea: Only allow / enforce for (statically created) collections / enum that use separate lines for elements.
+    - Postpone decision until https://github.com/pinterest/ktlint/issues/709 is resolved.
+  - Static private helper functions / properties: Put in `companion object` or top-level (before or after the class)? (@sschuberth)
+    - Need to find out which syntax is better callable from Java. Do we need `@JvmStatic`?
+    - Public top-level functions pollute global namespace.
+    - Better discoverability / auto-completion for `companion object` functions.
+    - For now, try: Static functions that are public go to `companion object` / top-level `object`s, private ones go to top-level.
+- PR discussion
+  - Make [analyzer results non-nullable](https://github.com/oss-review-toolkit/ort/pull/3878#issuecomment-818692086) in ORT result files? (@sschuberth)
+    - @fviernau will also review. @sschuberth evtl. needs to reword commit message for clarity.
 
 #### 2021-03-18
 
