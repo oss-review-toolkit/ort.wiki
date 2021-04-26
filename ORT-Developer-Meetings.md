@@ -5,7 +5,8 @@ The ORT community hosts bi-weekly developer meetings that are open to any intere
 #### Next meeting (2021-04-29)
 
 - ORT curations
-  - Example: How to deal with https://github.com/jslicense/spdx-correct.js/blob/master/test.js? (@sschuberth)
+  - How to deal with https://github.com/jslicense/spdx-correct.js/blob/master/test.js? (@sschuberth)
+  - How to deal with C/C++ packages that are used with different compile flags depending on the project, and thus need different curations based on the project context? (@sschuberth)
 - Code Style
   - `RepositoryConfiguration` vs `PackageConfiguration` naming
   - Agree on and document the different license types that ORT deals with, and describe workflows to explain which license to curate when. Also see [this draft PR](https://github.com/oss-review-toolkit/ort/pull/3623). (@sschuberth)
