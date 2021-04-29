@@ -6,7 +6,6 @@ The ORT community hosts bi-weekly developer meetings that are open to any intere
 
 - Pending PRs
   - https://github.com/oss-review-toolkit/ort/pull/3956 (@sschuberth)
-  - https://github.com/oss-review-toolkit/ort/pull/3957 (@sschuberth)
   - https://github.com/oss-review-toolkit/ort/pull/3145 (@sschuberth)
 - ORT curations
   - How to deal with https://github.com/jslicense/spdx-correct.js/blob/master/test.js? (@sschuberth)
