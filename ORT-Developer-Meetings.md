@@ -16,6 +16,11 @@ The ORT community hosts bi-weekly developer meetings that are open to any intere
 
 ### Meeting minutes
 
+#### 2021-04-29
+
+- Pending PRs
+  - https://github.com/oss-review-toolkit/ort/pull/3956 -> merges as-is
+
 #### 2021-04-15
 
 - Code Style
