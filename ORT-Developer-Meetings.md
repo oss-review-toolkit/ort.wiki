@@ -20,6 +20,7 @@ The ORT community hosts bi-weekly developer meetings that are open to any intere
 
 - Pending PRs
   - https://github.com/oss-review-toolkit/ort/pull/3956 -> merges as-is
+- New label "release notes" for changes that should be mentioned in release notes.
 
 #### 2021-04-15
 
