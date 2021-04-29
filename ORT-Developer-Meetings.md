@@ -2,10 +2,8 @@ The ORT community hosts bi-weekly developer meetings that are open to any intere
 
 ### Agenda
 
-#### Next meeting (2021-04-29)
+#### Next meeting (2021-05-13)
 
-- Pending PRs
-  - https://github.com/oss-review-toolkit/ort/pull/3145 (@sschuberth)
 - ORT curations
   - How to deal with https://github.com/jslicense/spdx-correct.js/blob/master/test.js? (@sschuberth)
   - How to deal with C/C++ packages that are used with different compile flags depending on the project, and thus need different curations based on the project context? (@sschuberth)
@@ -18,8 +16,9 @@ The ORT community hosts bi-weekly developer meetings that are open to any intere
 #### 2021-04-29
 
 - Pending PRs
-  - https://github.com/oss-review-toolkit/ort/pull/3956 -> merges as-is
+  - https://github.com/oss-review-toolkit/ort/pull/3956 -> merged as-is
   - https://github.com/oss-review-toolkit/ort/pull/3913 -> reminder
+  - https://github.com/oss-review-toolkit/ort/pull/3145 -> rebased & reminder
 - New label "release notes" for changes that should be mentioned in release notes.
 
 #### 2021-04-15
