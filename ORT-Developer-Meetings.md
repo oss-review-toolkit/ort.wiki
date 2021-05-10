@@ -4,6 +4,8 @@ The ORT community hosts bi-weekly developer meetings that are open to any intere
 
 #### Next meeting (2021-05-13)
 
+- Issues
+  - https://github.com/oss-review-toolkit/ort/issues/3509 (@sschuberth)
 - ORT curations
   - How to deal with https://github.com/jslicense/spdx-correct.js/blob/master/test.js? (@sschuberth)
   - How to deal with C/C++ packages that are used with different compile flags depending on the project, and thus need different curations based on the project context? (@sschuberth)
