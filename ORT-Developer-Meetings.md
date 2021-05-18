@@ -6,6 +6,7 @@ The ORT community hosts bi-weekly developer meetings that are open to any intere
 
 - PRs
   - Clean-up old PRs
+  - Also clean up remote branches
   - Who looks at "external" PRs?
 - Issues
   - https://github.com/oss-review-toolkit/ort/issues/3509 (@sschuberth)
