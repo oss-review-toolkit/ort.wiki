@@ -4,6 +4,9 @@ The ORT community hosts bi-weekly developer meetings that are open to any intere
 
 #### Next meeting (2021-05-13)
 
+- PRs
+  - Clean-up old PRs
+  - Who looks at "external" PRs?
 - Issues
   - https://github.com/oss-review-toolkit/ort/issues/3509 (@sschuberth)
 - ORT curations
