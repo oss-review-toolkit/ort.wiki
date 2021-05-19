@@ -2,7 +2,7 @@ The ORT community hosts bi-weekly developer meetings that are open to any intere
 
 ### Agenda
 
-#### Next meeting (2021-05-13)
+#### Next meeting (2021-05-20)
 
 - PRs
   - Clean-up old PRs
