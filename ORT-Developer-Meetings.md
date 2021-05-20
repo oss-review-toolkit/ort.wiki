@@ -4,10 +4,6 @@ The ORT community hosts bi-weekly developer meetings that are open to any intere
 
 #### Next meeting (2021-05-20)
 
-- PRs
-  - Clean-up old PRs
-  - Also clean up remote branches
-  - Who looks at "external" PRs?
 - Issues
   - https://github.com/oss-review-toolkit/ort/issues/3509 (@sschuberth)
 - ORT curations
@@ -18,6 +14,15 @@ The ORT community hosts bi-weekly developer meetings that are open to any intere
   - Agree on and document the different license types that ORT deals with, and describe workflows to explain which license to curate when. Also see [this draft PR](https://github.com/oss-review-toolkit/ort/pull/3623). (@sschuberth)
 
 ### Meeting minutes
+
+#### 2021-05-20
+
+- PRs
+  - Clean-up old PRs -> everybody please clean up
+  - Also clean up remote branches -> everybody please clean up
+  - Who looks at "external" PRs? -> assigned PRs
+  - In the future, do a triage of external PRs as part of the developer meetings
+- Do not insist on data-class-deserialization vs iterator-based JSON / YAML (at the example of the Cocoapods PR)
 
 #### 2021-04-29
 
