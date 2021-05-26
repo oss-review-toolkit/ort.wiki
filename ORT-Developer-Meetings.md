@@ -5,6 +5,7 @@ The ORT community hosts bi-weekly developer meetings that are open to any intere
 #### Next meeting (2021-05-20)
 
 - Issues
+  - Change semantics of `VcsInfo.resolvedRevision` to allow also the analyzer to set it (e.g. from lock files)
   - https://github.com/oss-review-toolkit/ort/issues/3509 (@sschuberth)
 - ORT curations
   - How to deal with https://github.com/jslicense/spdx-correct.js/blob/master/test.js? (@sschuberth)
