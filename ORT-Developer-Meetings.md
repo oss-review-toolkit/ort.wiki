@@ -16,6 +16,16 @@ The ORT community hosts bi-weekly developer meetings that are open to any intere
 
 ### Meeting minutes
 
+#### 2021-05-27
+- `originalVcsInfo`
+  - PR https://github.com/oss-review-toolkit/ort/pull/3927 requires some scans to be repeated, because scans cannot be matched.
+- resolvedRevision
+  - Analyzer should be able to set the `resolvedRevision`, by reading the meta data from an existing lockfile.
+  - Revision field might be symbolic but can also be fixed. `resolvedRevision` is guaranteed to be fixed.
+  - Downloader needs to be changed to only download from the `resolvedRevision` (remove fallback).
+  - Changes will be made in the "scan-by-repository" change.
+  - Maybe rename `resolvedRevision` to make clear that it is the fixed revision.
+
 #### 2021-05-20
 
 - PRs
