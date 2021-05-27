@@ -19,12 +19,16 @@ The ORT community hosts bi-weekly developer meetings that are open to any intere
 #### 2021-05-27
 - `originalVcsInfo`
   - PR https://github.com/oss-review-toolkit/ort/pull/3927 requires some scans to be repeated, because scans cannot be matched.
-- resolvedRevision
+- `resolvedRevision`
   - Analyzer should be able to set the `resolvedRevision`, by reading the meta data from an existing lockfile.
   - Revision field might be symbolic but can also be fixed. `resolvedRevision` is guaranteed to be fixed.
   - Downloader needs to be changed to only download from the `resolvedRevision` (remove fallback).
   - Changes will be made in the "scan-by-repository" change.
   - Maybe rename `resolvedRevision` to make clear that it is the fixed revision.
+- Concluded license in nested SPDX projects
+  - See: https://github.com/oss-review-toolkit/ort/issues/3509
+  - Can already solved via path excludes, but this requires manual work
+  - Remove the files from the nested directories from the source tree, but treat them as packages.
 
 #### 2021-05-20
 
