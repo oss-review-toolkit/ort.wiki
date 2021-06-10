@@ -2,11 +2,9 @@ The ORT community hosts bi-weekly developer meetings that are open to any intere
 
 ### Agenda
 
-#### Next meeting (2021-06-10)
+#### Next meeting (2021-06-24)
 
 - Issues
-  - Change semantics of `VcsInfo.resolvedRevision` to allow also the analyzer to set it (e.g. from lock files)
-    - Also see PRs https://github.com/oss-review-toolkit/ort/pull/4132, https://github.com/oss-review-toolkit/ort/pull/4142
   - The nasty Python version problem, see https://github.com/oss-review-toolkit/ort/issues/3671, https://github.com/oss-review-toolkit/ort/issues/3873
 - ORT curations
   - How to deal with https://github.com/jslicense/spdx-correct.js/blob/master/test.js? (@sschuberth)
@@ -21,6 +19,15 @@ The ORT community hosts bi-weekly developer meetings that are open to any intere
 
 - ORT curations
   - How can we "automatically" reuse curations with concluded licenses for (minor / patch level) version upgrades of the same package?
+  -> HERE is not fine with extending package configuration to version ranges due to potential misuse / risks.
+  -> The general topic of storing configuration data like curations and / or package configurations in a DB should be discussed in the context of a potential "ORT backend" where storing things in a DB becomes a topic naturally.
+  -> Again this is a topic that could be solved by a UI... either a local UI or a web frontend UI
+  -> @tsteenbe agreed to port the feature to link to the source code of detected license findings from the Static HTML reporter to the Web App reporter
+
+- Issues
+  - Change semantics of `VcsInfo.resolvedRevision` to allow also the analyzer to set it (e.g. from lock files)
+    - Also see PRs https://github.com/oss-review-toolkit/ort/pull/4132, https://github.com/oss-review-toolkit/ort/pull/4142
+  -> Clarified that the issue was mostly a misunderstanding of what the new `isResolvedRevision` is supposed to mean; [agreed to rename](https://github.com/oss-review-toolkit/ort/pull/4132/commits/8ac7b84cd7ca451c6a83cc86bd814394865ef41f#r649000990) this to something like `isVerifiedRevision` or `isConfirmedRevision`.
 
 #### 2021-05-27
 
