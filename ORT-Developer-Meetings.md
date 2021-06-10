@@ -6,7 +6,10 @@ The ORT community hosts bi-weekly developer meetings that are open to any intere
 
 - Issues
   - Change semantics of `VcsInfo.resolvedRevision` to allow also the analyzer to set it (e.g. from lock files)
+    - Also see PRs https://github.com/oss-review-toolkit/ort/pull/4132, https://github.com/oss-review-toolkit/ort/pull/4142
+  - The nasty Python version problem, see https://github.com/oss-review-toolkit/ort/issues/3671, https://github.com/oss-review-toolkit/ort/issues/3873
 - ORT curations
+  - How can we "automatically" reuse curations with concluded licenses for (minor / patch level) version upgrades of the same package?
   - How to deal with https://github.com/jslicense/spdx-correct.js/blob/master/test.js? (@sschuberth)
   - How to deal with C/C++ packages that are used with different compile flags depending on the project, and thus need different curations based on the project context? (@sschuberth)
 - Code Style
