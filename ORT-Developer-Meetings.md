@@ -5,6 +5,7 @@ The ORT community hosts bi-weekly developer meetings that are open to any intere
 #### Next meeting (2021-06-24)
 
 - Issues
+  - Idea: Remove the `packageVerificationCode` from `ScanSummary` as it's SPDX-specific; instead store file SHA1's (which allows to calculate the `packageVerificationCode` any time later)
   - "Hidden" unmapped license issues, see https://github.com/oss-review-toolkit/ort/issues/3324
   - The nasty Python version problem, see https://github.com/oss-review-toolkit/ort/issues/3671, https://github.com/oss-review-toolkit/ort/issues/3873
 - ORT curations
