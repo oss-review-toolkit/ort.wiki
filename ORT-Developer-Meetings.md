@@ -2,10 +2,8 @@ The ORT community hosts bi-weekly developer meetings that are open to any intere
 
 ### Agenda
 
-#### Next meeting (2021-07-08)
+#### Next meeting (2021-07-22)
 
-- Issues
-  - Maven profiles: https://github.com/oss-review-toolkit/ort/issues/1774
 - ORT curations
   - How to deal with https://github.com/jslicense/spdx-correct.js/blob/master/test.js? (@sschuberth)
   - How to deal with C/C++ packages that are used with different compile flags depending on the project, and thus need different curations based on the project context? (@sschuberth)
@@ -22,6 +20,8 @@ The ORT community hosts bi-weekly developer meetings that are open to any intere
 - @tsteenbe and @neubs-bsi will separately talk about https://github.com/oss-review-toolkit/ort/issues/4251 and come up with a test case that should succeed.
 - The nasty Python version problem, see https://github.com/oss-review-toolkit/ort/issues/3671, https://github.com/oss-review-toolkit/ort/issues/3873 (@sschuberth)
   -> Approach @pombredanne again to get paid for working on this via ACT.
+- Maven profiles: https://github.com/oss-review-toolkit/ort/issues/1774
+  -> Try approach via `.ort.yml`.
 
 #### 2021-06-24
 
