@@ -5,7 +5,6 @@ The ORT community hosts bi-weekly developer meetings that are open to any intere
 #### Next meeting (2021-07-08)
 
 - Issues
-  - Idea: Remove the `packageVerificationCode` from `ScanSummary` as it's SPDX-specific; instead store file SHA1's (which allows to calculate the `packageVerificationCode` any time later) (@sschuberth)
   - The nasty Python version problem, see https://github.com/oss-review-toolkit/ort/issues/3671, https://github.com/oss-review-toolkit/ort/issues/3873 (@sschuberth)
 - ORT curations
   - How to deal with https://github.com/jslicense/spdx-correct.js/blob/master/test.js? (@sschuberth)
@@ -18,7 +17,7 @@ The ORT community hosts bi-weekly developer meetings that are open to any intere
 
 #### 2021-07-08
 
-- Idea: Remove the `packageVerificationCode` from `ScanSummary` as it's SPDX-specific; instead store file SHA1's (which allows to calculate the `packageVerificationCode` any time later) (@sschuberth)
+- Remove the `packageVerificationCode` from `ScanSummary` as it's SPDX-specific; instead store file SHA1's (which allows to calculate the `packageVerificationCode` any time later) (@sschuberth)
     -> Let's do it. At first without further reorganization of TextLocations / CopyrightFindings / LicenseFindings.
 
 #### 2021-06-24
