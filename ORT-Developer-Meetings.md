@@ -6,7 +6,6 @@ The ORT community hosts bi-weekly developer meetings that are open to any intere
 
 - Issues
   - Idea: Remove the `packageVerificationCode` from `ScanSummary` as it's SPDX-specific; instead store file SHA1's (which allows to calculate the `packageVerificationCode` any time later) (@sschuberth)
-  - "Hidden" unmapped license issues, see https://github.com/oss-review-toolkit/ort/issues/3324 (@sschuberth)
   - The nasty Python version problem, see https://github.com/oss-review-toolkit/ort/issues/3671, https://github.com/oss-review-toolkit/ort/issues/3873 (@sschuberth)
 - ORT curations
   - How to deal with https://github.com/jslicense/spdx-correct.js/blob/master/test.js? (@sschuberth)
@@ -30,6 +29,8 @@ The ORT community hosts bi-weekly developer meetings that are open to any intere
   - Change semantics of `VcsInfo.resolvedRevision` to allow also the analyzer to set it (e.g. from lock files)
     - Also see PRs https://github.com/oss-review-toolkit/ort/pull/4132, https://github.com/oss-review-toolkit/ort/pull/4142
   -> Clarified that the issue was mostly a misunderstanding of what the new `isResolvedRevision` is supposed to mean; [agreed to rename](https://github.com/oss-review-toolkit/ort/pull/4132/commits/8ac7b84cd7ca451c6a83cc86bd814394865ef41f#r649000990) this to something like `isVerifiedRevision` or `isConfirmedRevision`.
+  - "Hidden" unmapped license issues, see https://github.com/oss-review-toolkit/ort/issues/3324 (@sschuberth)
+    -> Agreed to move the reporting of unmapped declared licenses to rules.
 
 #### 2021-05-27
 
