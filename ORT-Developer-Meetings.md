@@ -18,6 +18,9 @@ The ORT community hosts bi-weekly developer meetings that are open to any intere
 
 #### 2021-07-08
 
+- Idea: Remove the `packageVerificationCode` from `ScanSummary` as it's SPDX-specific; instead store file SHA1's (which allows to calculate the `packageVerificationCode` any time later) (@sschuberth)
+    -> Let's do it. At first without further reorganization of TextLocations / CopyrightFindings / LicenseFindings.
+
 #### 2021-06-24
 
 - "Hidden" unmapped license issues, see https://github.com/oss-review-toolkit/ort/issues/3324 (@sschuberth)
