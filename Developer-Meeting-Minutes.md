@@ -3,7 +3,9 @@ The ORT community hosts bi-weekly developer meetings that are open to any intere
 ### Agenda
 
 #### Next meeting (2021-07-22)
-
+- Project local curations (@MarcelBochtler)
+  - Is it feasible to have project-local curations for 3rd party dependencies?
+  - How could such a feature look like?
 - ORT curations
   - How to deal with https://github.com/jslicense/spdx-correct.js/blob/master/test.js? (@sschuberth)
   - How to deal with C/C++ packages that are used with different compile flags depending on the project, and thus need different curations based on the project context? (@sschuberth)
