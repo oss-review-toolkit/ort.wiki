@@ -4,7 +4,7 @@ The ORT community hosts bi-weekly developer meetings that are open to any intere
 
 #### Next meeting (2021-07-22)
 - Possibility to waive 3rd party license rule violations on project level (@MarcelBochtler)
-  - Currently neither possible with [resolutions](https://github.com/oss-review-toolkit/ort/blob/master/docs/config-file-resolutions-yml.md#resolving-policy-rule-violations) nor with[curations](https://github.com/oss-review-toolkit/ort/blob/master/docs/config-file-ort-yml.md#curating-license-findings).
+  - Currently neither possible with [resolutions](https://github.com/oss-review-toolkit/ort/blob/master/docs/config-file-resolutions-yml.md#resolving-policy-rule-violations) nor with [curations](https://github.com/oss-review-toolkit/ort/blob/master/docs/config-file-ort-yml.md#curating-license-findings).
   - How could such a feature look like?
 - ORT curations
   - How to deal with https://github.com/jslicense/spdx-correct.js/blob/master/test.js? (@sschuberth)
