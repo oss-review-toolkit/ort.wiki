@@ -2,7 +2,10 @@ The ORT community hosts bi-weekly developer meetings that are open to any intere
 
 ### Agenda
 
-#### Next meeting (2021-07-22)
+#### Next meeting (2021-08-05)
+
+- General
+  - Create a public high-level roadmap for contributing parties to align. (@sschuberth)
 - Possibility to waive license rule violations of 3rd party packages on project level (@MarcelBochtler)
   - Currently neither possible with [resolutions](https://github.com/oss-review-toolkit/ort/blob/master/docs/config-file-resolutions-yml.md#resolving-policy-rule-violations) nor with [curations](https://github.com/oss-review-toolkit/ort/blob/master/docs/config-file-ort-yml.md#curating-license-findings).
   - How could such a feature look like?
@@ -14,6 +17,10 @@ The ORT community hosts bi-weekly developer meetings that are open to any intere
   - Agree on and document the different license types that ORT deals with, and describe workflows to explain which license to curate when. Also see [this draft PR](https://github.com/oss-review-toolkit/ort/pull/3623). (@sschuberth)
 
 ### Meeting minutes
+
+#### 2021-07-22
+
+- *Meeting was skipped due to vacation time.*
 
 #### 2021-07-08
 
