@@ -1,8 +1,10 @@
-This is a lose (ever growing) collection of commercial tools (in alphabetical order) that (partly) fulfill a similar purpose as ORT, might be competing to some extend, and / or for which ORT offers an integration.
+This is a lose (ever growing) collection of commercial tools that (partly) fulfill a similar purpose as ORT, might be competing to some extend, and / or for which ORT offers an integration.
 
-[Black Duck SCA](https://www.synopsys.com/software-integrity/security-testing/software-composition-analysis.html)
-[BlackBerry Jarvis](https://blackberry.com/jarvis/)
-[Debricked](https://debricked.com/)
-[FOSSA](https://fossa.com/)
-[FossID](https://fossid.com/)
-[WhiteSource](https://www.whitesourcesoftware.com/)
+| Tool (alphabetical order) | Comment |
+| ------------------------- | ------- |
+| [Black Duck SCA](https://www.synopsys.com/software-integrity/security-testing/software-composition-analysis.html) | |
+| [BlackBerry Jarvis](https://blackberry.com/jarvis/) | |
+| [Debricked](https://debricked.com/) | |
+| [FOSSA](https://fossa.com/) | |
+| [FossID](https://fossid.com/) | |
+| [WhiteSource](https://www.whitesourcesoftware.com/) | |
