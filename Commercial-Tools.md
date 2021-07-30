@@ -7,5 +7,6 @@ This is a lose (ever growing) collection of commercial tools that (partly) fulfi
 | [Cybellum](https://cybellum.com/) | |
 | [Debricked](https://debricked.com/) | |
 | [FOSSA](https://fossa.com/) | |
-| [FossID](https://fossid.com/) | |
+| [FossID](https://fossid.com/) | Was acquired by Snyk. |
+| [Snyk](https://snyk.io/) | |
 | [WhiteSource](https://www.whitesourcesoftware.com/) | |
