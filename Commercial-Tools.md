@@ -8,6 +8,6 @@ This is a lose (ever growing) collection of commercial tools that (partly) fulfi
 | [Debricked](https://debricked.com/) | |
 | [FOSSA](https://fossa.com/) | |
 | [FossID](https://fossid.com/) | Was acquired by Snyk. |
-| [Nexus IQ](https://www.sonatype.com/products/intelligence) | |
+| [Nexus IQ](https://www.sonatype.com/products/intelligence) | Also see the [Sonatype OSS Index](https://ossindex.sonatype.org/). |
 | [Snyk](https://snyk.io/) | |
 | [WhiteSource](https://www.whitesourcesoftware.com/) | |
