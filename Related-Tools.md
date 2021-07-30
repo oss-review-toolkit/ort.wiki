@@ -20,4 +20,4 @@ This is a lose (ever growing) collection of Open Source tools that (partly) fulf
 
 | Tool (alphabetical order) | Comment | Dependency Analysis |
 | ------------------------- | ------- | ------------------- |
-| [LincenseFinder](https://github.com/pivotal/LicenseFinder) | Powers GitLab's default [license management](https://docs.gitlab.com/ee/user/compliance/license_compliance/). | Works by parsing package manager files, or parsing build system plugin output. [Source](https://github.com/pivotal/LicenseFinder/tree/02f925d/lib/license_finder/package_managers) |
+| [LincenseFinder](https://github.com/pivotal/LicenseFinder) | Powers GitLab's default [license management](https://docs.gitlab.com/ee/user/compliance/license_compliance/). | Works by parsing package manager files, or parsing build system plugin output, or parsing tool output. [Source](https://github.com/pivotal/LicenseFinder/tree/02f925d/lib/license_finder/package_managers) |
