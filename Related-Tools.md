@@ -18,6 +18,6 @@ This is a lose (ever growing) collection of commercial tools that (partly) fulfi
 
 This is a lose (ever growing) collection of Open Source tools that (partly) fulfill a similar purpose as ORT, esp. when it comes to dependency analysis, and / or for which ORT offers an integration.
 
-| Tool (alphabetical order) | Comment |
-| ------------------------- | ------- |
-| [LincenseFinder](https://github.com/pivotal/LicenseFinder) | Powers GitLab default [license management](https://docs.gitlab.com/ee/user/compliance/license_compliance/). |
+| Tool (alphabetical order) | Comment | Dependency Analysis |
+| ------------------------- | ------- | ------------------- |
+| [LincenseFinder](https://github.com/pivotal/LicenseFinder) | Powers GitLab's default [license management](https://docs.gitlab.com/ee/user/compliance/license_compliance/). | [Link](https://github.com/pivotal/LicenseFinder/tree/02f925d/lib/license_finder/package_managers) |
