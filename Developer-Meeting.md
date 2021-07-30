@@ -7,6 +7,8 @@ The ORT community hosts bi-weekly developer meetings that are open to any intere
 - General
   - Create a public high-level roadmap for contributing parties to align. (@sschuberth)
   - Breaking changes to FossID integration (@nnobelis)
+- Issues
+  - https://github.com/oss-review-toolkit/ort/issues/4314
 - Possibility to waive license rule violations of 3rd party packages on project level (@MarcelBochtler)
   - Currently neither possible with [resolutions](https://github.com/oss-review-toolkit/ort/blob/master/docs/config-file-resolutions-yml.md#resolving-policy-rule-violations) nor with [curations](https://github.com/oss-review-toolkit/ort/blob/master/docs/config-file-ort-yml.md#curating-license-findings).
   - How could such a feature look like?
