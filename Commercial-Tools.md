@@ -3,7 +3,7 @@ This is a lose (ever growing) collection of commercial tools that (partly) fulfi
 | Tool (alphabetical order) | Comment |
 | ------------------------- | ------- |
 | [Black Duck SCA](https://www.synopsys.com/software-integrity/security-testing/software-composition-analysis.html) | |
-| [BlackBerry Jarvis](https://blackberry.com/jarvis/) | Seem to be based on Cybellum. |
+| [BlackBerry Jarvis](https://blackberry.com/jarvis/) | Seems to be based on Cybellum. |
 | [Cybellum](https://cybellum.com/) | |
 | [Debricked](https://debricked.com/) | |
 | [FOSSA](https://fossa.com/) | |
