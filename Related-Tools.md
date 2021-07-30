@@ -1,3 +1,5 @@
+# Commercial Tools
+
 This is a lose (ever growing) collection of commercial tools that (partly) fulfill a similar purpose as ORT, might be competing to some extend, and / or for which ORT offers an integration.
 
 | Tool (alphabetical order) | Comment |
@@ -11,3 +13,7 @@ This is a lose (ever growing) collection of commercial tools that (partly) fulfi
 | [Nexus IQ](https://www.sonatype.com/products/intelligence) | Also see the [Sonatype OSS Index](https://ossindex.sonatype.org/). |
 | [Snyk](https://snyk.io/) | |
 | [WhiteSource](https://www.whitesourcesoftware.com/) | |
+
+# Open Source Tools
+
+This is a lose (ever growing) collection of Open Source tools that (partly) fulfill a similar purpose as ORT, esp. when it comes to dependency analysis, and / or for which ORT offers an integration.
