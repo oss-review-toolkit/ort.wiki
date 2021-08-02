@@ -30,14 +30,16 @@ This is a lose (ever growing) collection of Open Source tools that (partly) fulf
 
 | Tool (alphabetical order) | Comment | Capabilities (*) |
 | ------------------------- | ------- | ---------------- |
-| [LincenseFinder] | Powers by default [GitLab's license management]. | [Dependency Analysis](https://github.com/pivotal/LicenseFinder/tree/02f925d/lib/license_finder/package_managers), [License Scanning](https://github.com/pivotal/LicenseFinder/tree/4dda5bc/lib/license_finder/license) |
+| [Bibliothecary] | Powers https://libraries.io/. | [Dependency Analysis](https://github.com/librariesio/bibliothecary/tree/0c8efd7/lib/bibliothecary/parsers) |
+| [LicenseFinder] | Powers by default [GitLab's license management]. | [Dependency Analysis](https://github.com/pivotal/LicenseFinder/tree/02f925d/lib/license_finder/package_managers), [License Scanning](https://github.com/pivotal/LicenseFinder/tree/4dda5bc/lib/license_finder/license) |
 | [SCANOSS] | First Open Source snippet scanner. | [Snippet Scanning](https://github.com/scanoss/engine) |
 | [Synopsys Detect] | Formerly known as [Black Duck Hub Detect]. | [Dependency Analysis](https://github.com/blackducksoftware/synopsys-detect/tree/a0d1979/detectable/src/main/java/com/synopsys/integration/detectable/detectables) |
 
 (*) *One or more of: Dependency Analysis, License Scanning, Snippet Scanning*
 
+[Bibliothecary]: https://github.com/librariesio/bibliothecary
 [Black Duck Hub Detect]: https://github.com/blackducksoftware/hub-detect/tree/41bc385/src/main/groovy/com/blackducksoftware/integration/hub/detect/bomtool
 [GitLab's license management]: https://docs.gitlab.com/ee/user/compliance/license_compliance/
-[LincenseFinder]: https://github.com/pivotal/LicenseFinder
+[LicenseFinder]: https://github.com/pivotal/LicenseFinder
 [SCANOSS]: https://www.scanoss.com/
 [Synopsys Detect]: https://github.com/blackducksoftware/synopsys-detect/
