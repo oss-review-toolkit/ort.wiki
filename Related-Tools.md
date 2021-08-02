@@ -31,6 +31,7 @@ This is a lose (ever growing) collection of Open Source tools that (partly) fulf
 | Tool (alphabetical order) | Comment | Capabilities (*) |
 | ------------------------- | ------- | ---------------- |
 | [Bibliothecary] | Powers https://libraries.io/. | [Dependency Analysis](https://github.com/librariesio/bibliothecary/tree/0c8efd7/lib/bibliothecary/parsers) |
+| FOSSA-CLI | Powers FOSSA. | [Dependency Analysis](https://github.com/fossas/fossa-cli/tree/4e6cced/analyzers) |
 | [LicenseFinder] | Powers by default [GitLab's license management]. | [Dependency Analysis](https://github.com/pivotal/LicenseFinder/tree/02f925d/lib/license_finder/package_managers), [License Scanning](https://github.com/pivotal/LicenseFinder/tree/4dda5bc/lib/license_finder/license) |
 | [SCANOSS] | First Open Source snippet scanner. | [Snippet Scanning](https://github.com/scanoss/engine) |
 | [Synopsys Detect] | Formerly known as [Black Duck Hub Detect]. | [Dependency Analysis](https://github.com/blackducksoftware/synopsys-detect/tree/a0d1979/detectable/src/main/java/com/synopsys/integration/detectable/detectables) |
