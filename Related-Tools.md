@@ -4,20 +4,38 @@ This is a lose (ever growing) collection of commercial tools that (partly) fulfi
 
 | Tool (alphabetical order) | Comment |
 | ------------------------- | ------- |
-| [Black Duck SCA](https://www.synopsys.com/software-integrity/security-testing/software-composition-analysis.html) | |
-| [BlackBerry Jarvis](https://blackberry.com/jarvis/) | Seems to be based on Cybellum. |
-| [Cybellum](https://cybellum.com/) | |
-| [Debricked](https://debricked.com/) | |
-| [FOSSA](https://fossa.com/) | |
-| [FossID](https://fossid.com/) | Was acquired by Snyk. |
-| [Nexus IQ](https://www.sonatype.com/products/intelligence) | Also see the [Sonatype OSS Index](https://ossindex.sonatype.org/). |
-| [Snyk](https://snyk.io/) | |
+| [Black Duck SCA] | |
+| [BlackBerry Jarvis] | Seems to be based on [Cybellum]. |
+| [Cybellum] | |
+| [Debricked] | Uses [SCANOSS] for snippet scanning. |
+| [FOSSA] | |
+| [FossID] | Can use ORT for dependency analysis. Was acquired by [Snyk]. |
+| [Nexus IQ] | Also see the [Sonatype OSS Index](https://ossindex.sonatype.org/). |
+| [Snyk] | |
 | [WhiteSource](https://www.whitesourcesoftware.com/) | |
+
+[Black Duck SCA]: https://www.synopsys.com/software-integrity/security-testing/software-composition-analysis.html
+[BlackBerry Jarvis]: https://blackberry.com/jarvis/
+[Cybellum]: https://cybellum.com/
+[Debricked]: https://debricked.com/
+[FOSSA]: https://fossa.com/
+[FossID]: https://fossid.com/
+[Nexus IQ]: https://www.sonatype.com/products/intelligence
+[Snyk]: https://snyk.io/
+[WhiteSource]: https://www.whitesourcesoftware.com/
 
 # Open Source Tools
 
 This is a lose (ever growing) collection of Open Source tools that (partly) fulfill a similar purpose as ORT, esp. when it comes to dependency analysis, and / or for which ORT offers an integration.
 
-| Tool (alphabetical order) | Comment | Dependency Analysis |
-| ------------------------- | ------- | ------------------- |
-| [LincenseFinder](https://github.com/pivotal/LicenseFinder) | Powers GitLab's default [license management](https://docs.gitlab.com/ee/user/compliance/license_compliance/). | Works by parsing package manager files, or parsing build system plugin output, or parsing tool output. [Source](https://github.com/pivotal/LicenseFinder/tree/02f925d/lib/license_finder/package_managers) |
+| Tool (alphabetical order) | Comment | Capabilities |
+| ------------------------- | ------- | ------------ |
+| [LincenseFinder] | Powers by default [GitLab's license management]. | [Dependency Analysis](https://github.com/pivotal/LicenseFinder/tree/02f925d/lib/license_finder/package_managers) |
+| [SCANOSS] | First Open Source snippet scanner. | [Snippet Scanning](https://github.com/scanoss/engine) |
+| [Synopsys Detect] | Formerly known as [Black Duck Hub Detect]. | [Dependency Analysis](https://github.com/blackducksoftware/synopsys-detect/tree/a0d1979/detectable/src/main/java/com/synopsys/integration/detectable/detectables) |
+
+[Black Duck Hub Detect]: https://github.com/blackducksoftware/hub-detect/tree/41bc385/src/main/groovy/com/blackducksoftware/integration/hub/detect/bomtool
+[GitLab's license management]: https://docs.gitlab.com/ee/user/compliance/license_compliance/
+[LincenseFinder]: https://github.com/pivotal/LicenseFinder
+[SCANOSS]: https://www.scanoss.com/
+[Synopsys Detect]: https://github.com/blackducksoftware/synopsys-detect/
