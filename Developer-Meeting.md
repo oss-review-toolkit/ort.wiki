@@ -25,7 +25,7 @@ The ORT community hosts bi-weekly developer meetings that are open to any intere
 
 #### 2021-08-05
 
-- Breaking changes to FossID integration (@nnobelis) -> Ok to do breaking changes, no one expect for Bosch is using FossID integration currently
+- Breaking changes to FossID integration (@nnobelis) -> Ok to do breaking changes, no one except for Bosch is using FossID integration currently
 - Updates on various topics:
   - Scan-by-repo (store scan results by repo instead of by package, @mnonnenmacher) 
     - No progress recently due to vacation time
