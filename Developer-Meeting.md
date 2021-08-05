@@ -6,7 +6,7 @@ The ORT community hosts bi-weekly developer meetings that are open to any intere
 
 - General
   - Create a public high-level roadmap for contributing parties to align. (@sschuberth)
-  - Breaking changes to FossID integration (@nnobelis)
+  - BlackDuck integration
 - Issues
   - Configure the mapping of authors (https://github.com/oss-review-toolkit/ort/issues/4314, @sschuberth)
 - Possibility to waive license rule violations of 3rd party packages on project level (@MarcelBochtler)
@@ -20,6 +20,18 @@ The ORT community hosts bi-weekly developer meetings that are open to any intere
   - Agree on and document the different license types that ORT deals with, and describe workflows to explain which license to curate when. Also see [this draft PR](https://github.com/oss-review-toolkit/ort/pull/3623). (@sschuberth)
 
 ### Meeting minutes
+
+#### 2021-08-05
+
+- Breaking changes to FossID integration (@nnobelis) -> Ok to do breaking changes, no one expect for Bosch is using FossID integration currently
+- Updates on various topics:
+  - Scan-by-repo (store scan results by repo instead of by package, @mnonnenmacher) 
+    - No progress recently due to vacation time
+    - Finished by end of August
+  - ScanCode upgrade (to version 21.7.30, @fviernau)
+    - Python version issue
+    - Scan result compatibility issue
+    - Finished by end of next week
 
 #### 2021-07-22
 
