@@ -6,9 +6,6 @@ The ORT community hosts bi-weekly developer meetings that are open to any intere
 
 - General
   - Create a public high-level roadmap for contributing parties to align. (@sschuberth)
-  - BlackDuck integration (@sschuberth)
-  - GitHub action / SARIF file support (@heliocastro, @nicorikken)
-  - Re-introduce Reviewable as it can review commit message now? See https://github.com/Reviewable/Reviewable/issues/507. (@sschuberth)
 - Issues
   - Number of Unique Packages for Violations in Web App Report, see https://github.com/oss-review-toolkit/ort/issues/4017 (@sschuberth)
 - Possibility to waive license rule violations of 3rd party packages on project level (@MarcelBochtler)
@@ -22,6 +19,20 @@ The ORT community hosts bi-weekly developer meetings that are open to any intere
   - Agree on and document the different license types that ORT deals with, and describe workflows to explain which license to curate when. Also see [this draft PR](https://github.com/oss-review-toolkit/ort/pull/3623). (@sschuberth)
 
 ### Meeting minutes
+
+#### 2021-08-19
+
+- BlackDuck Hub integration (@sschuberth)
+  - Porsche (and probably Cariad) would be interested, and could eventually do the contribution
+- SARIF file support (@heliocastro, @nicorikken)
+  - Proposal is to make SARIF the native ORT format instead of its own YAML files -> needs research if technically possible (e.g. how to represent dependency graphs)
+- @tsteenbe announces coming new repo to showcase how to do full GitLab license management integration
+  - @tsteenbe, please add links here to public GitLab issues to upvote
+- Number of Unique Packages for Violations in Web App Report, see https://github.com/oss-review-toolkit/ort/issues/4017 (@sschuberth)
+  - Attracting front-end developers via OpenChain / ACT?
+  - Use Kotlin to generate JavaScript / React code?
+- Re-introduce Reviewable as it can review commit message now? See https://github.com/Reviewable/Reviewable/issues/507. (@sschuberth)
+  - Probably not, stick to current workflow for simplicity.
 
 #### 2021-08-05
 
