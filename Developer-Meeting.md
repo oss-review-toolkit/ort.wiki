@@ -41,7 +41,7 @@ The ORT community hosts bi-weekly developer meetings that are open to any intere
 - Configure the mapping of authors (https://github.com/oss-review-toolkit/ort/issues/4314, @sschuberth)
   - Basic agreement on the feature, need to configure applicable licenses.
 
-#### 2021-07-22
+#### 2021-07-22 (Skipped)
 
 - *Meeting was skipped due to vacation time.*
 
