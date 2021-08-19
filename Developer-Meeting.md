@@ -7,7 +7,7 @@ The ORT community hosts bi-weekly developer meetings that are open to any intere
 - General
   - Create a public high-level roadmap for contributing parties to align. (@sschuberth)
   - BlackDuck integration (@sschuberth)
-  - GitHub action / SARIF file support (@heliocastro)
+  - GitHub action / SARIF file support (@heliocastro, @nicorikken)
   - Re-introduce Reviewable as it can review commit message now? See https://github.com/Reviewable/Reviewable/issues/507. (@sschuberth)
 - Issues
   - Number of Unique Packages for Violations in Web App Report, see https://github.com/oss-review-toolkit/ort/issues/4017 (@sschuberth)
