@@ -4,20 +4,14 @@ The ORT community hosts bi-weekly developer meetings that are open to any intere
 
 #### Next meeting (2021-09-02)
 
-- Discuss the recent additions of `package configurations` and `package curations` to the `ort.yml`
-  - Revisit whether it's reasonable or should be reverted, see 
-    - https://github.com/oss-review-toolkit/ort/pull/4386
-    - https://github.com/oss-review-toolkit/ort/pull/4381
-
-#### Next meeting (2021-08-19)
-
 - General
+  - Discuss the recent additions of `package configurations` and `package curations` to the `ort.yml`
+    - Revisit whether it's reasonable or should be reverted, see 
+      - https://github.com/oss-review-toolkit/ort/pull/4386
+      - https://github.com/oss-review-toolkit/ort/pull/4381
   - Create a public high-level roadmap for contributing parties to align. (@sschuberth)
 - Issues
   - Number of Unique Packages for Violations in Web App Report, see https://github.com/oss-review-toolkit/ort/issues/4017 (@sschuberth)
-- Possibility to waive license rule violations of 3rd party packages on project level (@MarcelBochtler)
-  - Currently neither possible with [resolutions](https://github.com/oss-review-toolkit/ort/blob/master/docs/config-file-resolutions-yml.md#resolving-policy-rule-violations) nor with [curations](https://github.com/oss-review-toolkit/ort/blob/master/docs/config-file-ort-yml.md#curating-license-findings).
-  - How could such a feature look like?
 - ORT curations
   - How to deal with https://github.com/jslicense/spdx-correct.js/blob/master/test.js? (@sschuberth)
   - How to deal with C/C++ packages that are used with different compile flags depending on the project, and thus need different curations based on the project context? (@sschuberth)
@@ -40,6 +34,10 @@ The ORT community hosts bi-weekly developer meetings that are open to any intere
   - Use Kotlin to generate JavaScript / React code?
 - Re-introduce Reviewable as it can review commit message now? See https://github.com/Reviewable/Reviewable/issues/507. (@sschuberth)
   - Probably not, stick to current workflow for simplicity.
+- Possibility to waive license rule violations of 3rd party packages on project level (@MarcelBochtler)
+  - Currently neither possible with [resolutions](https://github.com/oss-review-toolkit/ort/blob/master/docs/config-file-resolutions-yml.md#resolving-policy-rule-violations) nor with [curations](https://github.com/oss-review-toolkit/ort/blob/master/docs/config-file-ort-yml.md#curating-license-findings).
+  - How could such a feature look like?
+    - Project-local curations and package-configurations in `.ort.yml`.
 
 #### 2021-08-05
 
