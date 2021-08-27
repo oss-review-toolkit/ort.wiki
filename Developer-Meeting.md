@@ -2,6 +2,13 @@ The ORT community hosts bi-weekly developer meetings that are open to any intere
 
 ### Agenda
 
+#### Next meeting (2021-09-02)
+
+- Discuss the recent additions of `package configurations` and `package curations` to the `ort.yml`
+  - Revisit whether it's reasonable or should be reverted, see 
+    - https://github.com/oss-review-toolkit/ort/pull/4386
+    - https://github.com/oss-review-toolkit/ort/pull/4381
+
 #### Next meeting (2021-08-19)
 
 - General
