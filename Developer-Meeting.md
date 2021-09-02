@@ -5,14 +5,8 @@ The ORT community hosts bi-weekly developer meetings that are open to any intere
 #### Next meeting (2021-09-02)
 
 - General
-  - Discuss the recent additions of `package configurations` and `package curations` to the `ort.yml`
-    - Revisit whether it's reasonable or should be reverted, see 
-      - https://github.com/oss-review-toolkit/ort/pull/4386
-      - https://github.com/oss-review-toolkit/ort/pull/4381
-  - Use https://github.com/oss-review-toolkit/ort/discussions? (@sschuberth)
   - Create a public high-level roadmap for contributing parties to align. (@sschuberth)
 - Issues
-  - Number of Unique Packages for Violations in Web App Report, see https://github.com/oss-review-toolkit/ort/issues/4017 (@sschuberth)
 - ORT curations
   - How to deal with https://github.com/jslicense/spdx-correct.js/blob/master/test.js? (@sschuberth)
   - How to deal with C/C++ packages that are used with different compile flags depending on the project, and thus need different curations based on the project context? (@sschuberth)
@@ -21,6 +15,19 @@ The ORT community hosts bi-weekly developer meetings that are open to any intere
   - Agree on and document the different license types that ORT deals with, and describe workflows to explain which license to curate when. Also see [this draft PR](https://github.com/oss-review-toolkit/ort/pull/3623). (@sschuberth)
 
 ### Meeting minutes
+
+#### 2021-09-02
+
+- HERE would be fine with rebuilding the whole scan storage on the pending ScanCode upgrade
+- Discuss the recent additions of `package configurations` and `package curations` to the `ort.yml`
+  - Revisit whether it's reasonable or should be reverted, see 
+    - https://github.com/oss-review-toolkit/ort/pull/4386
+    - https://github.com/oss-review-toolkit/ort/pull/4381
+  -> Introduce two configuration options to toggle this, default to disabled (to resemble original behavior); local overrides global is fine for now
+  - Number of Unique Packages for Violations in Web App Report, see https://github.com/oss-review-toolkit/ort/issues/4017 (@sschuberth)
+    - > Do it like https://ant.design/components/table/#components-table-demo-tree-data on same tab view
+  - Use https://github.com/oss-review-toolkit/ort/discussions? (@sschuberth)
+    -> Disable discussions as we have Slack
 
 #### 2021-08-19
 
