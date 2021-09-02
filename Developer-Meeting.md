@@ -9,6 +9,7 @@ The ORT community hosts bi-weekly developer meetings that are open to any intere
     - Revisit whether it's reasonable or should be reverted, see 
       - https://github.com/oss-review-toolkit/ort/pull/4386
       - https://github.com/oss-review-toolkit/ort/pull/4381
+  - Use https://github.com/oss-review-toolkit/ort/discussions? (@sschuberth)
   - Create a public high-level roadmap for contributing parties to align. (@sschuberth)
 - Issues
   - Number of Unique Packages for Violations in Web App Report, see https://github.com/oss-review-toolkit/ort/issues/4017 (@sschuberth)
