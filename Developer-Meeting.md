@@ -5,6 +5,7 @@ The ORT community hosts bi-weekly developer meetings that are open to any intere
 #### Next meeting (2021-09-16)
 
 - General
+  - Rename `master` to `main`? (@sschuberth)
   - Create a public high-level roadmap for contributing parties to align. (@sschuberth)
   - Should the developer meeting be held weekly? As we never manage to talk about all agenda items. (@MarcelBochtler)
 - ORT curations
