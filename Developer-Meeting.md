@@ -9,7 +9,8 @@ The ORT community hosts bi-weekly developer meetings that are open to any intere
   - Rename `master` to `main`? (@sschuberth)
   - Create a public high-level roadmap for contributing parties to align. (@sschuberth)
 - Issues
-  - https://github.com/oss-review-toolkit/ort/issues/4058 (@sschuberth)
+  - Use `originator` as the "author" in SpdxDocumentFiles? ([#4058](https://github.com/oss-review-toolkit/ort/issues/4058), @sschuberth)
+  - Should `severeIssueThreshold` also apply to `RuleViolation`s? ([#4454](https://github.com/oss-review-toolkit/ort/pull/4454#discussion_r707358332), @sschuberth)
 - ORT curations
   - How to deal with https://github.com/jslicense/spdx-correct.js/blob/master/test.js? (@sschuberth)
   - How to deal with C/C++ packages that are used with different compile flags depending on the project, and thus need different curations based on the project context? (@sschuberth)
