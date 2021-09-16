@@ -2,7 +2,7 @@ The ORT community hosts bi-weekly developer meetings that are open to any intere
 
 ### Agenda
 
-#### Next meeting (2021-09-16)
+#### Next meeting (2021-09-30)
 
 - General
   - Should the developer meeting be held weekly? As we never manage to talk about all agenda items. (@MarcelBochtler)
@@ -11,16 +11,23 @@ The ORT community hosts bi-weekly developer meetings that are open to any intere
 - Issues
   - Use `originator` as the "author" in SpdxDocumentFiles? ([#4058](https://github.com/oss-review-toolkit/ort/issues/4058), @sschuberth)
   - Should `severeIssueThreshold` also apply to `RuleViolation`s? ([#4454](https://github.com/oss-review-toolkit/ort/pull/4454#discussion_r707358332), @sschuberth)
-  - Update on merging result files ([#4364](https://github.com/oss-review-toolkit/ort/issues/4364), @porsche-rishisaxena)
-  - Discuss a "delta-analysis" feature ([#4347](https://github.com/oss-review-toolkit/ort/issues/4347), @porsche-rishisaxena)
 - ORT curations
   - How to deal with https://github.com/jslicense/spdx-correct.js/blob/master/test.js? (@sschuberth)
   - How to deal with C/C++ packages that are used with different compile flags depending on the project, and thus need different curations based on the project context? (@sschuberth)
 - Code Style
-  - `RepositoryConfiguration` vs `PackageConfiguration` naming (@sschuberth)
+  - `PackageConfiguration` naming (@sschuberth)
   - Agree on and document the different license types that ORT deals with, and describe workflows to explain which license to curate when. Also see [this draft PR](https://github.com/oss-review-toolkit/ort/pull/3623). (@sschuberth)
 
 ### Meeting minutes
+
+#### 2021-09-16
+
+- Update on merging result files ([#4364](https://github.com/oss-review-toolkit/ort/issues/4364), @porsche-rishisaxena)
+  - Porsche-internal testing is on-going, will file a PR soon
+- Discuss a "delta-analysis" feature ([#4347](https://github.com/oss-review-toolkit/ort/issues/4347), @porsche-rishisaxena)
+  - On hold for in in favor of re-creating AOSD statements anew each time
+- `RepositoryConfiguration` naming (@sschuberth)
+  - Vote for proposals in https://github.com/oss-review-toolkit/ort/issues/4466
 
 #### 2021-09-02
 
