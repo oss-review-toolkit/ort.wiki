@@ -20,6 +20,13 @@ The ORT community hosts bi-weekly developer meetings that are open to any intere
 
 ### Meeting minutes
 
+#### 2021-09-30
+
+- Porsche is testing the helper-cli tool to merge analyzer results (@porsche-rishisaxena)
+- Where to put additional copyright holders, `PackageCurationData` or `PackageConfiguration`? -> Preference for `PackageCurationData` to have it next to `authors`.
+- Clarify in the OpenChain community that [OppossumUI](https://github.com/opossum-tool/OpossumUI) is *not* an (ORT) server frontend, but "just" a tool to browse results.
+  - What is @maxhbr referring to if he claims that ORT run by ScanCode does not capture the same information as running ScanCode directly?
+
 #### 2021-09-16
 
 - Update on merging result files ([#4364](https://github.com/oss-review-toolkit/ort/issues/4364), @porsche-rishisaxena)
