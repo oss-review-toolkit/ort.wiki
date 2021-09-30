@@ -2,14 +2,11 @@ The ORT community hosts bi-weekly developer meetings that are open to any intere
 
 ### Agenda
 
-#### Next meeting (2021-09-30)
+#### Next meeting (2021-10-07)
 
 - General
-  - Should the developer meeting be held weekly? As we never manage to talk about all agenda items. (@MarcelBochtler)
-  - Rename `master` to `main`? (@sschuberth)
   - Create a public high-level roadmap for contributing parties to align. (@sschuberth)
 - Issues
-  - Use `originator` as the "author" in SpdxDocumentFiles? ([#4058](https://github.com/oss-review-toolkit/ort/issues/4058), @sschuberth)
   - Should `severeIssueThreshold` also apply to `RuleViolation`s? ([#4454](https://github.com/oss-review-toolkit/ort/pull/4454#discussion_r707358332), @sschuberth)
 - ORT curations
   - How to deal with https://github.com/jslicense/spdx-correct.js/blob/master/test.js? (@sschuberth)
@@ -26,6 +23,14 @@ The ORT community hosts bi-weekly developer meetings that are open to any intere
 - Where to put additional copyright holders, `PackageCurationData` or `PackageConfiguration`? -> Preference for `PackageCurationData` to have it next to `authors`.
 - Clarify in the OpenChain community that [OppossumUI](https://github.com/opossum-tool/OpossumUI) is *not* an (ORT) server frontend, but "just" a tool to browse results.
   - What is @maxhbr referring to if he claims that ORT run by ScanCode does not capture the same information as running ScanCode directly?
+  - October 13th, we do a deep dive on using ORT via the tool + deep dive into ORT internals engineering.
+- Sum up the issues we potentially see with a ScanCode upgrade to finally get it done. (@mnonnenmacher)
+- Should the developer meeting be held weekly? As we never manage to talk about all agenda items. (@MarcelBochtler)
+  - Yes, let's do weekly meetings.
+- Rename `master` to `main`? (@sschuberth)
+  - Yes, *plan* for doing it. -> Create issue and pre-announcement. (@sschuberth)
+- Use `originator` as the "author" in SpdxDocumentFiles? ([#4058](https://github.com/oss-review-toolkit/ort/issues/4058), @sschuberth)
+  - Yes, @tsteenbe agrees to do that, for both person and organization (not `supplier`).
 
 #### 2021-09-16
 
