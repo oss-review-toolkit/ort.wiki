@@ -7,7 +7,7 @@ The ORT community hosts bi-weekly developer meetings that are open to any intere
 - General
   - Create a public high-level roadmap for contributing parties to align. (@sschuberth)
   - @maxhbr will give a demo of the Opossum integration ([#4533](https://github.com/oss-review-toolkit/ort/pull/4533)).
-  - Should config file CLI options be moved to the root task to reduce repetition? (@mnonnenmacher)
+  - Should config file CLI options be moved to the root command to reduce repetition? (@mnonnenmacher)
 - Issues
   - Should `severeIssueThreshold` also apply to `RuleViolation`s? ([#4454](https://github.com/oss-review-toolkit/ort/pull/4454#discussion_r707358332), @sschuberth)
 - ORT curations
