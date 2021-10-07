@@ -12,12 +12,17 @@ The ORT community hosts bi-weekly developer meetings that are open to any intere
   - Should `severeIssueThreshold` also apply to `RuleViolation`s? ([#4454](https://github.com/oss-review-toolkit/ort/pull/4454#discussion_r707358332), @sschuberth)
 - ORT curations
   - How to deal with https://github.com/jslicense/spdx-correct.js/blob/master/test.js? (@sschuberth)
-  - How to deal with C/C++ packages that are used with different compile flags depending on the project, and thus need different curations based on the project context? (@sschuberth)
 - Code Style
   - `PackageConfiguration` naming (@sschuberth)
   - Agree on and document the different license types that ORT deals with, and describe workflows to explain which license to curate when. Also see [this draft PR](https://github.com/oss-review-toolkit/ort/pull/3623). (@sschuberth)
 
 ### Meeting minutes
+
+#### 2021-10-07
+
+- How to deal with C/C++ packages that are used with different compile flags depending on the project, and thus need different curations based on the project context? (@sschuberth)
+  - One approach is to use separate ort.yml files for each variant of the project.
+  - Use build tool like Conan to provide information about different product variants. (@heliocastro)
 
 #### 2021-09-30
 
