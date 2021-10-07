@@ -2,12 +2,12 @@ The ORT community hosts bi-weekly developer meetings that are open to any intere
 
 ### Agenda
 
-#### Next meeting (2021-10-07)
+#### Next meeting (2021-10-14)
 
 - General
   - Create a public high-level roadmap for contributing parties to align. (@sschuberth)
-  - @maxhbr will give a demo of the Opossum integration ([#4533](https://github.com/oss-review-toolkit/ort/pull/4533)).
   - Should config file CLI options be moved to the root command to reduce repetition? (@mnonnenmacher)
+  - Should ORT migrate to PURL?
 - Issues
   - Should `severeIssueThreshold` also apply to `RuleViolation`s? ([#4454](https://github.com/oss-review-toolkit/ort/pull/4454#discussion_r707358332), @sschuberth)
 - ORT curations
@@ -23,6 +23,9 @@ The ORT community hosts bi-weekly developer meetings that are open to any intere
 - How to deal with C/C++ packages that are used with different compile flags depending on the project, and thus need different curations based on the project context? (@sschuberth)
   - One approach is to use separate ort.yml files for each variant of the project.
   - Use build tool like Conan to provide information about different product variants. (@heliocastro)
+- Demo of the Opossum integration ([#4533](https://github.com/oss-review-toolkit/ort/pull/4533)). (@maxhbr)
+  - Currently runs ScanCode in parallel to ORT to capture information from the ScanCode result that is not captured by ORT, for example the full list of files or the content of archives. There are already plans to add at least some of that information to ORT as well. @maxhbr to create an ORT issue for further discussion of the topic.
+  - Allows curating the PURL, that would also be a useful feature for ORT.
 
 #### 2021-09-30
 
