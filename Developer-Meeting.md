@@ -11,6 +11,7 @@ The ORT community hosts bi-weekly developer meetings that are open to any intere
   - Should ORT migrate to PURL?
 - Issues
   - Should `severeIssueThreshold` also apply to `RuleViolation`s? ([#4454](https://github.com/oss-review-toolkit/ort/pull/4454#discussion_r707358332), @sschuberth)
+  - Swicth to OSADL's base images? (https://github.com/oss-review-toolkit/ort/issues/2441#issuecomment-940092980, @sschuberth)
 - ORT curations
   - How to deal with https://github.com/jslicense/spdx-correct.js/blob/master/test.js? (@sschuberth)
   - Allowing curating of copyright holders https://github.com/oss-review-toolkit/ort/issues/4519 (@tsteenbe)
