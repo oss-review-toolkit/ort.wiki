@@ -24,6 +24,7 @@ The ORT community hosts bi-weekly developer meetings that are open to any intere
 
 - Should ORT migrate to PURL? (@tsteenbe)
   -> Probably technically doable, but a lot of work. Unclear benefit. Low priority compared e.g. to upgrading ScanCode.
+- Finally create the epic issue mentioning all issues to deal with on a ScanCode upgrade. (@sschuberth)
 
 #### 2021-10-07
 
