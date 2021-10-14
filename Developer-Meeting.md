@@ -27,6 +27,7 @@ The ORT community hosts bi-weekly developer meetings that are open to any intere
 - Finally create the epic issue mentioning all issues to deal with on a ScanCode upgrade. (@sschuberth)
 - Decision to remove bootstrapping for scanners. E.g. "Getting Started" should be rewritten to use `docker run` commands exclusively.
 - All latest & greatest ScanCode license texts are available at https://scancode-licensedb.aboutcode.org/index.json
+- ScanCode IO/TK Roadmap: https://github.com/nexB/scancode-toolkit/blob/62d0e84e79942c4dc4755184fa032217f8f5ffef/ROADMAP.rst
 
 #### 2021-10-07
 
