@@ -28,7 +28,7 @@ The ORT community hosts bi-weekly developer meetings that are open to any intere
   - Use build tool like Conan to provide information about different product variants. (@heliocastro)
 - Demo of the Opossum integration ([#4533](https://github.com/oss-review-toolkit/ort/pull/4533)). (@maxhbr)
   - Currently runs ScanCode in parallel to ORT to capture information from the ScanCode result that is not captured by ORT, for example the full list of files or the content of archives. There are already plans to add at least some of that information to ORT as well. @maxhbr to create an ORT issue for further discussion of the topic.
-  - Allows curating the PURL, that would also be a useful feature for ORT. @tsteenbe filled an issue for this see https://github.com/oss-review-toolkit/ort/issues/4565
+- Allows curating the PURL, that would also be a useful feature for ORT. @tsteenbe filled an issue for this see https://github.com/oss-review-toolkit/ort/issues/4565
 
 #### 2021-09-30
 
