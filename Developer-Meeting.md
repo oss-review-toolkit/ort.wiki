@@ -2,16 +2,15 @@ The ORT community hosts bi-weekly developer meetings that are open to any intere
 
 ### Agenda
 
-#### Next meeting (2021-10-14)
+#### Next meeting (2021-10-21)
 
 - General
   - Create a public high-level roadmap for contributing parties to align. (@sschuberth)
   - Align on WoW for new features- propose we clarify new features and their context with issues prior to PRs being created (@tsteenbe)
   - Should config file CLI options be moved to the root command to reduce repetition? (@mnonnenmacher)
-  - Should ORT migrate to PURL?
 - Issues
   - Should `severeIssueThreshold` also apply to `RuleViolation`s? ([#4454](https://github.com/oss-review-toolkit/ort/pull/4454#discussion_r707358332), @sschuberth)
-  - Swicth to OSADL's base images? (https://github.com/oss-review-toolkit/ort/issues/2441#issuecomment-940092980, @sschuberth)
+  - Switch to OSADL's base images? (https://github.com/oss-review-toolkit/ort/issues/2441#issuecomment-940092980, @sschuberth)
 - ORT curations
   - How to deal with https://github.com/jslicense/spdx-correct.js/blob/master/test.js? (@sschuberth)
   - Allowing curating of copyright holders https://github.com/oss-review-toolkit/ort/issues/4519 (@tsteenbe)
@@ -21,6 +20,11 @@ The ORT community hosts bi-weekly developer meetings that are open to any intere
 
 ### Meeting minutes
 
+#### 2021-10-14
+
+- Should ORT migrate to PURL? (@tsteenbe)
+  -> Probably technically doable, but a lot of work. Unclear benefit. Low priority compared e.g. to upgrading ScanCode.
+
 #### 2021-10-07
 
 - How to deal with C/C++ packages that are used with different compile flags depending on the project, and thus need different curations based on the project context? (@sschuberth)
@@ -28,7 +32,8 @@ The ORT community hosts bi-weekly developer meetings that are open to any intere
   - Use build tool like Conan to provide information about different product variants. (@heliocastro)
 - Demo of the Opossum integration ([#4533](https://github.com/oss-review-toolkit/ort/pull/4533)). (@maxhbr)
   - Currently runs ScanCode in parallel to ORT to capture information from the ScanCode result that is not captured by ORT, for example the full list of files or the content of archives. There are already plans to add at least some of that information to ORT as well. @maxhbr to create an ORT issue for further discussion of the topic.
-- Allows curating the PURL, that would also be a useful feature for ORT. @tsteenbe filled an issue for this see https://github.com/oss-review-toolkit/ort/issues/4565
+- Allows curating the PURL, that would also be a useful feature for ORT (https://github.com/oss-review-toolkit/ort/issues/4565, @tsteenbe)
+  -> Yes, makes sense.
 
 #### 2021-09-30
 
