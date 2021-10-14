@@ -13,6 +13,7 @@ The ORT community hosts bi-weekly developer meetings that are open to any intere
   - Should `severeIssueThreshold` also apply to `RuleViolation`s? ([#4454](https://github.com/oss-review-toolkit/ort/pull/4454#discussion_r707358332), @sschuberth)
 - ORT curations
   - How to deal with https://github.com/jslicense/spdx-correct.js/blob/master/test.js? (@sschuberth)
+  - Allowing curating of copyright holders https://github.com/oss-review-toolkit/ort/issues/4519 (@tsteenbe)
 - Code Style
   - `PackageConfiguration` naming (@sschuberth)
   - Agree on and document the different license types that ORT deals with, and describe workflows to explain which license to curate when. Also see [this draft PR](https://github.com/oss-review-toolkit/ort/pull/3623). (@sschuberth)
