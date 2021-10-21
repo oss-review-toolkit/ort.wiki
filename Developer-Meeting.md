@@ -5,7 +5,7 @@ The ORT community hosts bi-weekly developer meetings that are open to any intere
 #### Next meeting (2021-10-21)
 
 - AsciiDocTemplate Reporter
-  - Reporter name changes: AsciiDocTemplate was split up to PdfTemplate, HtmlTemplate, ...
+  - Reporter name changes: AsciiDocTemplate was split up to PdfTemplate, HtmlTemplate, ... (@MarcelBochtler)
 - General
   - Create a public high-level roadmap for contributing parties to align. (@sschuberth)
   - Align on WoW for new features- propose we clarify new features and their context with issues prior to PRs being created (@tsteenbe)
