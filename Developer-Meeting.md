@@ -4,8 +4,6 @@ The ORT community hosts bi-weekly developer meetings that are open to any intere
 
 #### Next meeting (2021-10-21)
 
-- AsciiDocTemplate Reporter
-  - Reporter name changes: AsciiDocTemplate was split up to PdfTemplate, HtmlTemplate, ... (@MarcelBochtler) PR: https://github.com/oss-review-toolkit/ort/pull/4567
 - General
   - Create a public high-level roadmap for contributing parties to align. (@sschuberth)
   - Align on WoW for new features- propose we clarify new features and their context with issues prior to PRs being created (@tsteenbe)
@@ -21,6 +19,33 @@ The ORT community hosts bi-weekly developer meetings that are open to any intere
   - Agree on and document the different license types that ORT deals with, and describe workflows to explain which license to curate when. Also see [this draft PR](https://github.com/oss-review-toolkit/ort/pull/3623). (@sschuberth)
 
 ### Meeting minutes
+
+#### 2021-10-21
+- AsciiDocTemplate Reporter
+  - Reporter name changes: AsciiDocTemplate was split up to PdfTemplate, HtmlTemplate, ... (@MarcelBochtler) PR: https://github.com/oss-review-toolkit/ort/pull/4567
+- General way of working
+  - Problems:
+    - Breaking changes are merged, and not properly documented
+    - Lack of transparency outside of Bosch and HERE.
+  - Proposals:
+    - Align on what is the expected behaviour of ORT.
+    - Create principles document.
+    - Document what we want to implement and what we don't want wo implement (and in include the _why_).
+    - Draft a Roadmap in a dedicated roadmap meeting (@tsteenbe)
+    - Create issues and discuss the proposal for all non-trivial PRs.
+    - Improve documentation regarding the "unspoken functionality".
+    - Create and maintain a changelog.
+    - Commit messages do not document the "bigger picture".
+  - Outcome: 
+    - Create working group (3-4 people / 1 per company) to draft a document for "ways of working on ORT".
+    - Thomas, Helio, Sebastian, somebody from Porsche, Nico
+    - @tsteenbe will create a meeting for all the nominated persons.
+- Epic for ScanCode upgrade needs to be created.
+  - @tsteenbe, @fviernau will document how to check existing results, curations, ... with the new ScanCode version.
+  - https://scancode-toolkit-reference-scans.readthedocs.io/en/latest/
+  - Figure out how to test ScanCode upgrades better in ORT.
+- Blackduck integration
+  - Issue has to be created first.
 
 #### 2021-10-14
 
