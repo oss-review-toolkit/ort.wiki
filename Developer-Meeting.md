@@ -9,6 +9,7 @@ The ORT community hosts bi-weekly developer meetings that are open to any intere
   - Align on WoW for new features- propose we clarify new features and their context with issues prior to PRs being created (@tsteenbe)
   - Should config file CLI options be moved to the root command to reduce repetition? (@mnonnenmacher)
 - Issues
+  - https://github.com/oss-review-toolkit/ort/pull/3902 has been on hold for a while, what the path forward? (@heliocastro, @tsteenbe)
   - Should `severeIssueThreshold` also apply to `RuleViolation`s? ([#4454](https://github.com/oss-review-toolkit/ort/pull/4454#discussion_r707358332), @sschuberth)
   - Switch to OSADL's base images? (https://github.com/oss-review-toolkit/ort/issues/2441#issuecomment-940092980, @sschuberth)
 - ORT curations
