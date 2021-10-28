@@ -6,7 +6,7 @@ The ORT community hosts bi-weekly developer meetings that are open to any intere
 
 - General
   - Create a public high-level roadmap for contributing parties to align. (@sschuberth)
-    - Maybe leverage GitHub's new project boards.
+    - Maybe leverage [GitHub's new project boards](https://github.com/orgs/oss-review-toolkit/projects?type=beta).
   - Align on WoW for new features- propose we clarify new features and their context with issues prior to PRs being created (@tsteenbe)
   - Should config file CLI options be moved to the root command to reduce repetition? (@mnonnenmacher)
 - Issues
