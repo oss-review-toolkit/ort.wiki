@@ -40,7 +40,7 @@ The ORT community hosts bi-weekly developer meetings that are open to any intere
   - Outcome: 
     - Create working group (3-4 people / 1 per company) to draft a document for "ways of working on ORT".
     - Thomas, Helio, Sebastian, somebody from Porsche, Nico
-    - @tsteenbe will create a meeting for all the nominated persons.
+    - Create an issue for this topic and set up meeting for all the nominated persons. (https://github.com/oss-review-toolkit/ort/issues/4629, @tsteenbe) 
 - Epic for ScanCode upgrade needs to be created.
   - @tsteenbe, @fviernau will document how to check existing results, curations, ... with the new ScanCode version.
   - https://scancode-toolkit-reference-scans.readthedocs.io/en/latest/
