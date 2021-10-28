@@ -2,14 +2,14 @@ The ORT community hosts bi-weekly developer meetings that are open to any intere
 
 ### Agenda
 
-#### Next meeting (2021-10-28)
+#### Next meeting (2021-11-04)
 
 - General
   - Create a public high-level roadmap for contributing parties to align. (@sschuberth)
+    - Maybe leverage GitHub's new project boards.
   - Align on WoW for new features- propose we clarify new features and their context with issues prior to PRs being created (@tsteenbe)
   - Should config file CLI options be moved to the root command to reduce repetition? (@mnonnenmacher)
 - Issues
-  - https://github.com/oss-review-toolkit/ort/pull/3902 has been on hold for a while, what the path forward? (@heliocastro, @tsteenbe)
   - Should `severeIssueThreshold` also apply to `RuleViolation`s? ([#4454](https://github.com/oss-review-toolkit/ort/pull/4454#discussion_r707358332), @sschuberth)
   - Switch to OSADL's base images? (https://github.com/oss-review-toolkit/ort/issues/2441#issuecomment-940092980, @sschuberth)
 - ORT curations
@@ -21,7 +21,22 @@ The ORT community hosts bi-weekly developer meetings that are open to any intere
 
 ### Meeting minutes
 
+#### 2021-10-28
+
+- Create issue about plugin examples (@sschuberth)
+- Epic for ScanCode is at https://github.com/oss-review-toolkit/ort/issues/4631 (@sschuberth)
+- Issue filed for BlackDuck integration at https://github.com/oss-review-toolkit/ort/issues/4632 (@porsche-rishisaxena)
+  - Goal is to scan individual packages with multiple scanner, like planned with @mnonnenmacher's new experimental scanner (in the scan-by-repo context)
+  - @tsteenbe working on WebApp report improvements to display the scanner results are coming from
+- Docker topics
+  - Multi Docker PR: https://github.com/oss-review-toolkit/ort/pull/3902
+    - Idea is to "steal" ideas like making tool version configurable via Docker build arguments
+    - Upgrade to JDK 17 (currently waiting for Gradle 7.3)
+    - Use https://github.com/batect/batect (see https://github.com/oss-review-toolkit/ort/tree/batect)
+- @maxhbr asks for reference scanner output that includes multiple scanners
+
 #### 2021-10-21
+
 - AsciiDocTemplate Reporter
   - Reporter name changes: AsciiDocTemplate was split up to PdfTemplate, HtmlTemplate, ... (@MarcelBochtler) PR: https://github.com/oss-review-toolkit/ort/pull/4567
 - General way of working
