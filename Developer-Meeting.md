@@ -24,6 +24,7 @@ The ORT community hosts bi-weekly developer meetings that are open to any intere
 #### 2021-10-28
 
 - Create issue about plugin examples (@sschuberth)
+    -> https://github.com/oss-review-toolkit/ort/issues/4636
 - Epic for ScanCode is at https://github.com/oss-review-toolkit/ort/issues/4631 (@sschuberth)
 - Issue filed for BlackDuck integration at https://github.com/oss-review-toolkit/ort/issues/4632 (@porsche-rishisaxena)
   - Goal is to scan individual packages with multiple scanner, like planned with @mnonnenmacher's new experimental scanner (in the scan-by-repo context)
@@ -34,6 +35,7 @@ The ORT community hosts bi-weekly developer meetings that are open to any intere
     - Upgrade to JDK 17 (currently waiting for Gradle 7.3)
     - Use https://github.com/batect/batect (see https://github.com/oss-review-toolkit/ort/tree/batect)
 - @maxhbr asks for reference scanner output that includes multiple scanners
+    -> Provided by @mnonnenmacher.
 
 #### 2021-10-21
 
