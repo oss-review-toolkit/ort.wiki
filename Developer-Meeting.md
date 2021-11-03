@@ -21,6 +21,10 @@ The ORT community hosts bi-weekly developer meetings that are open to any intere
 
 ### Meeting minutes
 
+#### 2021-11-04
+
+- [Recently merged PRs](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A%3E2021-10-28).
+
 #### 2021-10-28
 
 - Create issue about plugin examples (@sschuberth)
