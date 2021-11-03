@@ -32,16 +32,18 @@ This is a lose (ever growing) collection of Open Source tools that (partly) fulf
 | ------------------------- | ------- | ---------------- |
 | [Bibliothecary] | Powers https://libraries.io/. | [Dependency Analysis](https://github.com/librariesio/bibliothecary/tree/0c8efd7/lib/bibliothecary/parsers) |
 | FOSSA-CLI | Powers FOSSA. | [Dependency Analysis](https://github.com/fossas/fossa-cli/tree/4e6cced/analyzers) |
+| [it-depends] | | Dependency Analysis, Vulnerability Reporting |
 | [LicenseFinder] | Powers by default [GitLab's license management]. | [Dependency Analysis](https://github.com/pivotal/LicenseFinder/tree/02f925d/lib/license_finder/package_managers), [License Scanning](https://github.com/pivotal/LicenseFinder/tree/4dda5bc/lib/license_finder/license) |
 | [ScanCode] | ORT's default scanner. | [License Scanning](https://github.com/nexB/scancode-toolkit) |
 | [SCANOSS] | First Open Source snippet scanner. | [Snippet Scanning](https://github.com/scanoss/engine) |
 | [Synopsys Detect] | Formerly known as [Black Duck Hub Detect]. | [Dependency Analysis](https://github.com/blackducksoftware/synopsys-detect/tree/a0d1979/detectable/src/main/java/com/synopsys/integration/detectable/detectables) |
 
-(*) *One or more of: Dependency Analysis, License Scanning, Snippet Scanning*
+(*) *One or more of: Dependency Analysis, License Scanning, Snippet Scanning, Vulnerability Reporting*
 
 [Bibliothecary]: https://github.com/librariesio/bibliothecary/
 [Black Duck Hub Detect]: https://github.com/blackducksoftware/hub-detect/tree/41bc385/src/main/groovy/com/blackducksoftware/integration/hub/detect/bomtool/
 [GitLab's license management]: https://docs.gitlab.com/ee/user/compliance/license_compliance/
+[it-depends]: https://github.com/trailofbits/it-depends
 [LicenseFinder]: https://github.com/pivotal/LicenseFinder/
 [ScanCode]: https://scancode-licensedb.aboutcode.org/
 [SCANOSS]: https://www.scanoss.com/
