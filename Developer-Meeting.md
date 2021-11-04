@@ -2,13 +2,15 @@ The ORT community hosts bi-weekly developer meetings that are open to any intere
 
 ### Agenda
 
-#### Next meeting (2021-11-04)
+#### Next meeting (2021-11-11)
 
 - General
+  - [Recently merged PRs](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A%3E2021-11-04).
   - Create a public high-level roadmap for contributing parties to align. (@sschuberth)
     - Maybe leverage [GitHub's new project boards](https://github.com/orgs/oss-review-toolkit/projects?type=beta).
   - Align on WoW for new features- propose we clarify new features and their context with issues prior to PRs being created (@tsteenbe)
 - Issues
+  - ScanCode upgrade status update (also see [#4631](https://github.com/oss-review-toolkit/ort/issues/4631))
   - Switch to OSADL's base images? (https://github.com/oss-review-toolkit/ort/issues/2441#issuecomment-940092980, @sschuberth)
 - ORT curations
   - How to deal with https://github.com/jslicense/spdx-correct.js/blob/master/test.js? (@sschuberth)
