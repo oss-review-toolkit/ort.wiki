@@ -8,11 +8,8 @@ The ORT community hosts bi-weekly developer meetings that are open to any intere
   - Create a public high-level roadmap for contributing parties to align. (@sschuberth)
     - Maybe leverage [GitHub's new project boards](https://github.com/orgs/oss-review-toolkit/projects?type=beta).
   - Align on WoW for new features- propose we clarify new features and their context with issues prior to PRs being created (@tsteenbe)
-  - Should config file CLI options be moved to the root command to reduce repetition? (@mnonnenmacher)
 - Issues
-  - Should `severeIssueThreshold` also apply to `RuleViolation`s? ([#4642](https://github.com/oss-review-toolkit/ort/issues/4642), @sschuberth)
   - Switch to OSADL's base images? (https://github.com/oss-review-toolkit/ort/issues/2441#issuecomment-940092980, @sschuberth)
-  - How to map vulnerabilities to Evaluated Model stats? (https://github.com/oss-review-toolkit/ort/issues/4663, @tsteenbe)
 - ORT curations
   - How to deal with https://github.com/jslicense/spdx-correct.js/blob/master/test.js? (@sschuberth)
   - Allowing curating of copyright holders https://github.com/oss-review-toolkit/ort/issues/4519 (@tsteenbe)
@@ -25,6 +22,12 @@ The ORT community hosts bi-weekly developer meetings that are open to any intere
 #### 2021-11-04
 
 - [Recently merged PRs](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A%3E2021-10-28).
+- Should `severeIssueThreshold` also apply to `RuleViolation`s? ([#4642](https://github.com/oss-review-toolkit/ort/issues/4642), @sschuberth)
+  - No, introduce `severeRuleViolationThreshold`.
+- How to map vulnerabilities to Evaluated Model stats? (https://github.com/oss-review-toolkit/ort/issues/4663, @tsteenbe)
+  - No mapping of vulnerablites per se, list as is, and additionally create rule violations if you want vulnerabilities to be acted upon.
+- Should config file CLI options be moved to the root command to reduce repetition? (@mnonnenmacher)
+  - Let's do it: Move common configuration override options to `ort.conf`, implicitly allowing to override via `-P` (which should be documented in `OrtMain`'s help output).
 
 #### 2021-10-28
 
