@@ -12,7 +12,7 @@ The ORT community hosts bi-weekly developer meetings that are open to any intere
 - Issues
   - Should `severeIssueThreshold` also apply to `RuleViolation`s? ([#4642](https://github.com/oss-review-toolkit/ort/issues/4642), @sschuberth)
   - Switch to OSADL's base images? (https://github.com/oss-review-toolkit/ort/issues/2441#issuecomment-940092980, @sschuberth)
-  - How to map vulnerabilities to Evaluated Model stats? (https://github.com/oss-review-toolkit/ort/issues/4663, @tsteenb)
+  - How to map vulnerabilities to Evaluated Model stats? (https://github.com/oss-review-toolkit/ort/issues/4663, @tsteenbe)
 - ORT curations
   - How to deal with https://github.com/jslicense/spdx-correct.js/blob/master/test.js? (@sschuberth)
   - Allowing curating of copyright holders https://github.com/oss-review-toolkit/ort/issues/4519 (@tsteenbe)
