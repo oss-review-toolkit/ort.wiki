@@ -5,7 +5,6 @@ The ORT community hosts bi-weekly developer meetings that are open to any intere
 #### Next meeting (2021-11-11)
 
 - General
-  - [Recently merged PRs](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A%3E2021-11-04).
   - Create a public high-level roadmap for contributing parties to align. (@sschuberth)
     - Maybe leverage [GitHub's new project boards](https://github.com/orgs/oss-review-toolkit/projects?type=beta).
   - Align on WoW for new features- propose we clarify new features and their context with issues prior to PRs being created (@tsteenbe)
@@ -21,9 +20,13 @@ The ORT community hosts bi-weekly developer meetings that are open to any intere
 
 ### Meeting minutes
 
+#### 2021-11-11
+
+- [Recently merged PRs](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2021-11-04..2021-11-10).
+
 #### 2021-11-04
 
-- [Recently merged PRs](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A%3E2021-10-28).
+- [Recently merged PRs](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2021-10-28..2021-11-03).
 - Should `severeIssueThreshold` also apply to `RuleViolation`s? ([#4642](https://github.com/oss-review-toolkit/ort/issues/4642), @sschuberth)
   - No, introduce `severeRuleViolationThreshold`.
 - How to map vulnerabilities to Evaluated Model stats? (https://github.com/oss-review-toolkit/ort/issues/4663, @tsteenbe)
