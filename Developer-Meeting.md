@@ -23,6 +23,8 @@ The ORT community hosts bi-weekly developer meetings that are open to any intere
 #### 2021-11-11
 
 - [Recently merged PRs](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2021-11-04..2021-11-10).
+- Sharing of updates regarding making the ScanCode version configurable ([#4523](https://github.com/oss-review-toolkit/ort/pull/4523) will hopefully be merged today).
+- Discussion about organizing our work in the common roadmap (added an "Organization" column; Porsche plans for BlackDuck integration in Q1 2022).
 
 #### 2021-11-04
 
