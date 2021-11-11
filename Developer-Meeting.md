@@ -2,7 +2,7 @@ The ORT community hosts bi-weekly developer meetings that are open to any intere
 
 ### Agenda
 
-#### Next meeting (2021-11-11)
+#### Upcoming meetings
 
 - General
   - Create a public high-level roadmap for contributing parties to align. (@sschuberth)
