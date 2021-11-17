@@ -31,7 +31,7 @@ This is a lose (ever growing) collection of Open Source tools that (partly) fulf
 | Tool (alphabetical order) | Comment | Capabilities (*) |
 | ------------------------- | ------- | ---------------- |
 | [Bibliothecary] | Powers https://libraries.io/. | [Dependency Analysis](https://github.com/librariesio/bibliothecary/tree/0c8efd7/lib/bibliothecary/parsers) |
-| FOSSA-CLI | Powers FOSSA. | [Dependency Analysis](https://github.com/fossas/fossa-cli/tree/4e6cced/analyzers) |
+| [FOSSA-CLI] / [Spectrometer] | Powers FOSSA. | [Dependency Analysis](https://github.com/fossas/fossa-cli/tree/4e6cced/analyzers) |
 | [it-depends] | | Dependency Analysis, Vulnerability Reporting |
 | [LicenseFinder] | Powers by default [GitLab's license management]. | [Dependency Analysis](https://github.com/pivotal/LicenseFinder/tree/02f925d/lib/license_finder/package_managers), [License Scanning](https://github.com/pivotal/LicenseFinder/tree/4dda5bc/lib/license_finder/license) |
 | [ScanCode] | ORT's default scanner. | [License Scanning](https://github.com/nexB/scancode-toolkit) |
@@ -42,9 +42,11 @@ This is a lose (ever growing) collection of Open Source tools that (partly) fulf
 
 [Bibliothecary]: https://github.com/librariesio/bibliothecary/
 [Black Duck Hub Detect]: https://github.com/blackducksoftware/hub-detect/tree/41bc385/src/main/groovy/com/blackducksoftware/integration/hub/detect/bomtool/
+[FOSSA-CLI]: https://github.com/fossas/fossa-cli/
 [GitLab's license management]: https://docs.gitlab.com/ee/user/compliance/license_compliance/
-[it-depends]: https://github.com/trailofbits/it-depends
+[it-depends]: https://github.com/trailofbits/it-depends/
 [LicenseFinder]: https://github.com/pivotal/LicenseFinder/
 [ScanCode]: https://scancode-licensedb.aboutcode.org/
 [SCANOSS]: https://www.scanoss.com/
+[Spectrometer]: https://github.com/fossas/spectrometer/
 [Synopsys Detect]: https://github.com/blackducksoftware/synopsys-detect/
