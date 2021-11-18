@@ -26,6 +26,7 @@ The ORT community hosts bi-weekly developer meetings that are open to any intere
 - @mnonnenmacher gives an update on [how to upgrade ScanCode](https://github.com/oss-review-toolkit/ort/issues/4296#issuecomment-967343953).
   - Add example use of `ScannerCriteria` to `reference.conf`.
 - @fviernau will add an issue about creating a new kind of report to compare results of different ScanCode versions; add that to the roadmap.
+  - https://github.com/oss-review-toolkit/ort/issues/4717
 
 #### 2021-11-11
 
