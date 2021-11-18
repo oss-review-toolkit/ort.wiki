@@ -4,12 +4,7 @@ The ORT community hosts bi-weekly developer meetings that are open to any intere
 
 #### Upcoming meetings
 
-- General
-  - Create a public high-level roadmap for contributing parties to align. (@sschuberth)
-    - Maybe leverage [GitHub's new project boards](https://github.com/orgs/oss-review-toolkit/projects?type=beta).
-  - Align on WoW for new features- propose we clarify new features and their context with issues prior to PRs being created (@tsteenbe)
 - Issues
-  - ScanCode upgrade status update (also see [#4631](https://github.com/oss-review-toolkit/ort/issues/4631))
   - Switch to OSADL's base images? (https://github.com/oss-review-toolkit/ort/issues/2441#issuecomment-940092980, @sschuberth)
 - ORT curations
   - How to deal with https://github.com/jslicense/spdx-correct.js/blob/master/test.js? (@sschuberth)
@@ -33,6 +28,8 @@ The ORT community hosts bi-weekly developer meetings that are open to any intere
 - [Recently merged PRs](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2021-11-04..2021-11-10).
 - Sharing of updates regarding making the ScanCode version configurable ([#4523](https://github.com/oss-review-toolkit/ort/pull/4523) will hopefully be merged today).
 - Discussion about organizing our work in the common roadmap (added an "Organization" column; Porsche plans for BlackDuck integration in Q1 2022).
+- Create a public high-level roadmap for contributing parties to align. (@sschuberth)
+  - https://github.com/orgs/oss-review-toolkit/projects/3
 
 #### 2021-11-04
 
@@ -43,6 +40,8 @@ The ORT community hosts bi-weekly developer meetings that are open to any intere
   - No mapping of vulnerablites per se, list as is, and additionally create rule violations if you want vulnerabilities to be acted upon.
 - Should config file CLI options be moved to the root command to reduce repetition? (@mnonnenmacher)
   - Let's do it: Move common configuration override options to `ort.conf`, implicitly allowing to override via `-P` (which should be documented in `OrtMain`'s help output).
+- Align on WoW for new features- propose we clarify new features and their context with issues prior to PRs being created (@tsteenbe)
+  - https://github.com/oss-review-toolkit/ort/issues/4629
 
 #### 2021-10-28
 
