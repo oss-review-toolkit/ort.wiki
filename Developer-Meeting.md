@@ -23,6 +23,9 @@ The ORT community hosts bi-weekly developer meetings that are open to any intere
 #### 2021-11-18
 
 - [Recently merged PRs](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2021-11-11..2021-11-17).
+- @mnonnenmacher gives an update on [how to upgrade ScanCode](https://github.com/oss-review-toolkit/ort/issues/4296#issuecomment-967343953).
+  - Add example use of `ScannerCriteria` to `reference.conf`.
+- @fviernau will add an issue about creating a new kind of report to compare results of different ScanCode versions; add that to the roadmap.
 
 #### 2021-11-11
 
