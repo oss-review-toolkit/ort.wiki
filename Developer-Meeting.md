@@ -6,8 +6,6 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 ### Agenda
 
-#### Upcoming meetings
-
 - Issues
   - Switch to OSADL's base images? (https://github.com/oss-review-toolkit/ort/issues/2441#issuecomment-940092980, @sschuberth)
 - ORT curations
@@ -19,7 +17,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 ### Meeting minutes
 
-#### 2021-11-25
+#### 2021-11-25 (Upcoming)
 
 - [Recently merged PRs](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2021-11-18..2021-11-24).
 - Issues
