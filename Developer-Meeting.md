@@ -1,4 +1,8 @@
-The ORT community hosts bi-weekly developer meetings that are open to any interested party. An important goal of these meetings is to share and align the ideas for future development of ORT among the contributing parties, including the discussion of open pull requests where verbal communication might be more expedient than the usual textual conversation. To shape these meetings efficient, the aim is to have an agenda before each meeting, and stick to the agenda topics before discussing anything else. In general, for support questions please prefer to reach out to the [ORT community on Slack](https://join.slack.com/t/ort-talk/shared_invite/enQtMzk3MDU5Njk0Njc1LThiNmJmMjc5YWUxZTU4OGI5NmY3YTFlZWM5YTliZmY5ODc0MGMyOWIwYmRiZWFmNGMzOWY2NzVhYTI0NTJkNmY).
+The ORT community hosts weekly developer meetings that are open to any interested party (please reach out to @sschuberth if you want to participate).
+
+An important goal of these meetings is to share and align on the ideas for the future development of ORT, and to maintain a [community roadmap](https://github.com/orgs/oss-review-toolkit/projects/3/views/1). Also, e.g. open pull requests may be discussed where verbal communication might be more expedient than the usual textual conversation.
+
+To shape these meetings efficient, the aim is to have an agenda before each meeting, and stick to the agenda topics before discussing anything else. In general, for support questions please prefer to reach out to the [ORT community on Slack](https://join.slack.com/t/ort-talk/shared_invite/enQtMzk3MDU5Njk0Njc1LThiNmJmMjc5YWUxZTU4OGI5NmY3YTFlZWM5YTliZmY5ODc0MGMyOWIwYmRiZWFmNGMzOWY2NzVhYTI0NTJkNmY).
 
 ### Agenda
 
