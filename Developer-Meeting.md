@@ -21,6 +21,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 - [Recently merged PRs](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2021-11-18..2021-11-24).
 - Issues
+  - https://github.com/oss-review-toolkit/ort/issues/4744
   - https://github.com/oss-review-toolkit/ort/issues/4694
 - PRs
   - https://github.com/oss-review-toolkit/ort/pull/3787
