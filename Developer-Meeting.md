@@ -17,7 +17,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 ### Meeting minutes
 
-#### 2021-11-25 (Upcoming)
+#### 2021-11-25
 
 - [Recently merged PRs](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2021-11-18..2021-11-24).
 - Issues
@@ -27,6 +27,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
   - https://github.com/oss-review-toolkit/ort/pull/3787
 - General
   - How to track CPEs in addition to PURLs? Maybe like SPDX external references?
+    - Follow-up in https://github.com/oss-review-toolkit/ort/issues/4755.
 
 #### 2021-11-18
 
