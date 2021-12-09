@@ -17,6 +17,10 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 ### Meeting minutes
 
+#### 2021-12-09
+
+- [Recently merged PRs](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2021-12-02..2021-12-08+label%3A"release+notes").
+
 #### 2021-12-02
 
 - [Recently merged PRs](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2021-11-25..2021-12-01+label%3A"release+notes").
