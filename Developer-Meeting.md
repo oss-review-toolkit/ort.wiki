@@ -23,7 +23,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 - Is the scanners "native-scan-results" directory still needed?
 - This is the last developer meeting for this year, see you all in 2022 😄
 - Development on GitHub vs GitLab to develop / debug the [GitLab integration](https://gitlab.com/gitlab-org/gitlab/-/issues/7153)
-  - GitLab is currently setup up as a syncing mirror, but can still push custom branches to
+  - GitLab is currently setup up as a [syncing mirror](https://gitlab.com/oss-review-toolkit/ort), but can still push custom branches to
 - CPE vs PURL to query VulnerableCode
   - Trick question: What's the [PURL](https://github.com/package-url/purl-spec#purl) type for OpenSSL?
 
