@@ -25,6 +25,8 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 - Development on GitHub vs GitLab to develop / debug the [GitLab integration](https://gitlab.com/gitlab-org/gitlab/-/issues/7153)
   - GitLab is currently setup up as a [syncing mirror](https://gitlab.com/oss-review-toolkit/ort), but can still push custom branches to
   - @tsteenbe's [video](https://drive.google.com/file/d/1ymOMNMSChJ1I9s51NZdICZ3PPwd0ld81/view?usp=sharing) and [slides](https://static.sched.com/hosted_files/ocs2021/e2/Generating-a-SPDX-SBOM-for-your-code-in-GitLab-CI-using-ORT-Thomas-Steenbergen.pdf) on GitLab integration
+- General interest in GitHub integration (action, app) as well
+  - See https://github.com/oss-review-toolkit/ort/issues/3512 and https://github.com/oss-review-toolkit/ort/issues/1029; topic for early 2022 also from Bosch DAN side.
 - CPE vs PURL to query VulnerableCode
   - Trick question: What's the [PURL](https://github.com/package-url/purl-spec#purl) type for OpenSSL?
 
