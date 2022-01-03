@@ -19,7 +19,8 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 #### 2021-01-06
 
-- Java 17 LTS? (Just for performance reasons.)
+- [Recently merged PRs](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2021-12-16..2021-01-05+label%3A"release+notes").
+- Java 17 LTS? (For performance reasons and to get rid of "illegal reflective access".)
 - Should we support scanning local directories that are not under version control? (By introducing a `LocalFileProvenence`.)
 
 #### 2021-12-16
