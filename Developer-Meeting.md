@@ -20,6 +20,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 #### 2021-01-06
 
 - Java 17 LTS? (Just for performance reasons.)
+- Should we support scanning local directories that are not under version control? (By introducing a `LocalFileProvenence`.)
 
 #### 2021-12-16
 
