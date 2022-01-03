@@ -17,6 +17,10 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 ### Meeting minutes
 
+#### 2021-01-06
+
+- Java 17 LTS? (Just for performance reasons.)
+
 #### 2021-12-16
 
 - [Recently merged PRs](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2021-12-09..2021-12-15+label%3A"release+notes").
