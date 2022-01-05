@@ -22,6 +22,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 - [Recently merged PRs](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2021-12-16..2022-01-05+label%3A"release+notes").
 - Java 17 LTS? (For performance reasons and to get rid of "illegal reflective access".)
 - Should we support scanning local directories that are not under version control? (By introducing a `LocalFileProvenence`.)
+- [Upgrade to ScanCode 30.1.0](https://github.com/oss-review-toolkit/ort/pull/4916)
 
 #### 2021-12-16
 
