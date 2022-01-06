@@ -23,7 +23,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 - Java 17 LTS? (For performance reasons and to get rid of "illegal reflective access".)
 - Should we support scanning local directories that are not under version control? (E.g. by introducing a `LocalFileProvenence`.)
 - [Upgrade to ScanCode 30.1.0](https://github.com/oss-review-toolkit/ort/pull/4916).
-- Design a logo for the *Notifier* tool.
+- Design a logo for the *Notifier* tool. -> Idea: Reuse the existing *Documenter* logo.
 
 #### 2021-12-16
 
