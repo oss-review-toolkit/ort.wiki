@@ -17,7 +17,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 ### Meeting minutes
 
-#### 2021-01-13
+#### 2022-01-13
 
 - [Recently merged PRs](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2022-01-06..2022-01-12+label%3A"release+notes").
 - Should we support scanning local directories that are not under version control? (E.g. by introducing a `LocalFileProvenence`.)
@@ -28,7 +28,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
   - Create issue for people to comment / signoff / consent to the generic Copyright
   - Maybe use a `NOTICE` file to globally collect Copyright entities
 
-#### 2021-01-06
+#### 2022-01-06
 
 - [Recently merged PRs](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2021-12-16..2022-01-05+label%3A"release+notes").
 - Java 17 LTS? (For performance reasons and to get rid of "illegal reflective access".)
