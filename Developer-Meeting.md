@@ -20,14 +20,15 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 #### 2021-01-13
 
 - [Recently merged PRs](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2022-01-06..2022-01-12+label%3A"release+notes").
+- Should we support scanning local directories that are not under version control? (E.g. by introducing a `LocalFileProvenence`.)
 
 #### 2021-01-06
 
 - [Recently merged PRs](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2021-12-16..2022-01-05+label%3A"release+notes").
 - Java 17 LTS? (For performance reasons and to get rid of "illegal reflective access".)
-- Should we support scanning local directories that are not under version control? (E.g. by introducing a `LocalFileProvenence`.)
-- [Upgrade to ScanCode 30.1.0](https://github.com/oss-review-toolkit/ort/pull/4916).
-- Design a logo for the *Notifier* tool. -> Idea: Reuse the existing *Documenter* logo.
+  - Had to be reverted 😢 See https://github.com/oss-review-toolkit/ort/pull/4948.
+- [Upgrade to ScanCode 30.1.0](https://github.com/oss-review-toolkit/ort/pull/4916) 🎉 
+- Design a logo for the *Notifier* tool. -> Idea: Reuse the existing *Documenter* logo. @tsteenbe will create a design proposal.
 
 #### 2021-12-16
 
