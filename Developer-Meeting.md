@@ -21,6 +21,12 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 - [Recently merged PRs](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2022-01-06..2022-01-12+label%3A"release+notes").
 - Should we support scanning local directories that are not under version control? (E.g. by introducing a `LocalFileProvenence`.)
+  - Sometimes source code from inaccessible repos needs to be analyzed / scanned, and then the source code is sent over in a ZIP file beforehand.
+  - Idea: Let a `LocalFileProvenence` record absolute paths, requiring to run analyzer and scanner on the same machine.
+    - @sschuberth will create issue for this feature.
+- Change to a generic Copyright header in ORT source code
+  - Create issue for people to comment / signoff / consent to the generic Copyright
+  - Maybe use a `NOTICE` file to globally collect Copyright entities
 
 #### 2021-01-06
 
