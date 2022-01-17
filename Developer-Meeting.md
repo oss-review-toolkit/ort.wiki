@@ -17,6 +17,11 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 ### Meeting minutes
 
+#### 2022-01-20
+
+- [Recently merged PRs](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2022-01-13..2022-01-19+label%3A"release+notes").
+- Why are alternative package configuration providers just fallbacks? Wouldn't it be better if all curations would (at least optionally) be merged? (@mnonnenmacher, see: https://github.com/oss-review-toolkit/ort/pull/4966#discussion_r785793858)
+
 #### 2022-01-13
 
 - [Recently merged PRs](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2022-01-06..2022-01-12+label%3A"release+notes").
