@@ -21,7 +21,12 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 - [Recently merged PRs](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2022-01-13..2022-01-19+label%3A"release+notes").
 - Why are alternative package configuration providers just fallbacks? Wouldn't it be better if all curations would (at least optionally) be merged? (@mnonnenmacher, see: https://github.com/oss-review-toolkit/ort/pull/4966#discussion_r785793858)
+  - Probably there was no "real" / legal reason. If the priority / precedence of curation providers was configurable, taking all matching curations into account would probably be fine.
 - Rename main branch from "master" to "main".
+  - Announced today, will do the renaming (from within GitHub settings) next Monday (2022-01-24).
+- @tsteenbe shared public link to GitLab integration: https://gitlab.com/tsteenbe/ort-gitlab-ci/
+  - Will move this to https://github.com/oss-review-toolkit/ and set up a mirror to https://gitlab.com/oss-review-toolkit/
+- Share raw SVG ORT assets in private repo
 
 #### 2022-01-13
 
