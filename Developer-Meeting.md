@@ -19,6 +19,9 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 #### 2022-02-03
 
+- [Recently merged PRs](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2022-01-27..2022-02-02+label%3A"release+notes").
+- License texts for `+` variants of SPDX licenses (https://github.com/oss-review-toolkit/ort/issues/5004, @mmurto)
+
 #### 2022-01-27
 
 - [Recently merged PRs](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2022-01-20..2022-01-26+label%3A"release+notes").
