@@ -9,7 +9,7 @@ This is a lose (ever growing) collection of commercial tools that (partly) fulfi
 | [Cybellum] | |
 | [Debricked] | Uses [SCANOSS] for snippet scanning. |
 | [FOSSA] | |
-| [FossID] | Can use ORT for dependency analysis. Was acquired by [Snyk]. |
+| [FossID] | Can use ORT for dependency analysis. Was [acquired](https://snyk.io/news/snyk-acquires-fossid-to-accelerate-worldwide-developer-first-security-adoption/) by [Snyk]. |
 | [Nexus IQ] | Also see the [Sonatype OSS Index](https://ossindex.sonatype.org/) and [Sonatype Lift](https://lift.sonatype.com/). |
 | [Snyk] | |
 | [WhiteSource](https://www.whitesourcesoftware.com/) | |
