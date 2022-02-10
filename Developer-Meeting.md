@@ -20,6 +20,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 #### 2022-02-10
 - [Recently merged PRs](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2022-02-03..2022-02-09+label%3A"release+notes").
 - License texts for `+` variants of SPDX licenses (https://github.com/oss-review-toolkit/ort/issues/5004, @mmurto)
+  - General consensus that it is ok to use the license text of the base license.
 - Repository Configuration
   - Allow excluding files in a project subdirectory https://github.com/oss-review-toolkit/ort/issues/5018 (@MarcelBochtler)
 
