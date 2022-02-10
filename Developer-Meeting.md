@@ -11,8 +11,6 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 - ORT curations
   - How to deal with https://github.com/jslicense/spdx-correct.js/blob/master/test.js? (@sschuberth)
   - Allowing curating of copyright holders https://github.com/oss-review-toolkit/ort/issues/4519 (@tsteenbe)
-- Repository Configuration
-  - Allow excluding files in a project subdirectory https://github.com/oss-review-toolkit/ort/issues/5018 (@MarcelBochtler)
 - Code Style
   - `PackageConfiguration` naming (also see the similar https://github.com/oss-review-toolkit/ort/issues/4466, @sschuberth)
   - Agree on and document the different license types that ORT deals with, and describe workflows to explain which license to curate when. Also see [this draft PR](https://github.com/oss-review-toolkit/ort/pull/3623). (@sschuberth)
@@ -22,6 +20,8 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 #### 2022-02-10
 - [Recently merged PRs](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2022-02-03..2022-02-09+label%3A"release+notes").
 - License texts for `+` variants of SPDX licenses (https://github.com/oss-review-toolkit/ort/issues/5004, @mmurto)
+- Repository Configuration
+  - Allow excluding files in a project subdirectory https://github.com/oss-review-toolkit/ort/issues/5018 (@MarcelBochtler)
 
 #### 2022-02-03
 
