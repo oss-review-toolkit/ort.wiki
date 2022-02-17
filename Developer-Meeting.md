@@ -24,6 +24,8 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
   - Idea: Feature toggle for *both* curation and configuration version ranges; enable both by default. Ping @fviernau again about this.
 - Wild-cards for package curation's namespaces / names to tackle `NuGet::Microsoft.NETCore.Platforms:1.0.1` etc.
   - HERE uses (wildcard) issue resolutions to suppress downloader issues / policy violations. In notice generation custom text based on SDK usage is inserted.
+  - Idea: Maybe allow wildcards (if enabled) only in global curations, but not in project-local ones?
+  - Idea: Introduce "alias names" / placeholders to generally trust SDK vendors.
 - High number of `LicenseRef-scancode-*` false-positives in ScanCode 30.1.0.
   - Assemble a list of false-positive keys (and where they occurred) for @pombredanne (ideally also the matched rule).
   - False-positives likely to go down when taking the new main / primary license feature into use (probably not in next stable release yet).
