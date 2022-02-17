@@ -21,7 +21,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 - [Recently merged PRs](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2022-02-10..2022-02-16+label%3A"release+notes").
 - Check on https://github.com/oss-review-toolkit/ort/issues/4196 again.
-- Wild-cards for package curation's namespaces / names to tackle 'NuGet::Microsoft.NETCore.Platforms:1.0.1' etc.
+- Wild-cards for package curation's namespaces / names to tackle `NuGet::Microsoft.NETCore.Platforms:1.0.1` etc.
 - High number of `LicenseRef-scancode-*` false-positives in ScanCode 30.1.0.
 
 #### 2022-02-10
