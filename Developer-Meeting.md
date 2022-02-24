@@ -22,6 +22,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 - [Recently merged PRs](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2022-02-17..2022-02-23+label%3A"release+notes").
 - Had a separate meeting on [Update Dockerfile to use multi-stage builds](https://github.com/oss-review-toolkit/ort/pull/4746), see PR comments.
 - Update on https://github.com/oss-review-toolkit/ort/issues/4196: @fviernau is fine with not having a feature toggle, but supporting version ranges in package configurations by default, just like for curations.
+- Discussions with @pombredanne about the idea to create a public place (repository / database) to store and share ScanCode scan results.
 
 #### 2022-02-17
 
