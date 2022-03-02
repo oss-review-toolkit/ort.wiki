@@ -20,6 +20,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 #### 2022-03-03
 
 - [Recently merged PRs](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2022-02-24..2022-03-02+label%3A"release+notes").
+- Automatic numbering of SPDX packages
 
 #### 2022-02-24
 
