@@ -17,13 +17,15 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 ### Meeting minutes
 
-#### 2022-03-24
+#### 2022-03-24 (planned)
 
 - Bosch gives demo about their ORT process and technical implementation
 
-#### 2022-03-17
+#### 2022-03-17 (planned)
 
 - Porsche gives demo about their ORT process and technical implementation
+
+#### 2022-03-10 (planned)
 
 #### 2022-03-03
 
@@ -31,6 +33,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 - Problem with automatic numbering of SPDX packages (see https://github.com/oss-review-toolkit/ort/pull/5126)
 - Sharing of package configurations / license findings curations with [ScanCode](https://github.com/nexB/scancode-toolkit/issues/2878).
 - How does Porsche implement the upload of pre-created analyzer results from the project teams?
+  - Porsche will give a demo on 2022-03-17.
 
 #### 2022-02-24
 
