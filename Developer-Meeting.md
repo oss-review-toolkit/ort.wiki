@@ -22,6 +22,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 - [Recently merged PRs](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2022-02-24..2022-03-02+label%3A"release+notes").
 - Problem with automatic numbering of SPDX packages (see https://github.com/oss-review-toolkit/ort/pull/5126)
 - Sharing of package configurations / license findings curations with [ScanCode](https://github.com/nexB/scancode-toolkit/issues/2878).
+- How does Porsche implement the upload of pre-created analyzer results from the project teams?
 
 #### 2022-02-24
 
