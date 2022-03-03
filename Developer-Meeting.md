@@ -17,6 +17,14 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 ### Meeting minutes
 
+#### 2022-03-24
+
+- Bosch gives demo about their ORT process and technical implementation
+
+#### 2022-03-17
+
+- Porsche gives demo about their ORT process and technical implementation
+
 #### 2022-03-03
 
 - [Recently merged PRs](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2022-02-24..2022-03-02+label%3A"release+notes").
