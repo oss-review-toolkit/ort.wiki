@@ -31,9 +31,14 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 - [Recently merged PRs](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2022-02-24..2022-03-02+label%3A"release+notes").
 - Problem with automatic numbering of SPDX packages (see https://github.com/oss-review-toolkit/ort/pull/5126)
-- Sharing of package configurations / license findings curations with [ScanCode](https://github.com/nexB/scancode-toolkit/issues/2878).
+  - Skipped as no one from HERE attended.
+- Call for sharing of package configurations / license findings curations with [ScanCode](https://github.com/nexB/scancode-toolkit/issues/2878).
 - How does Porsche implement the upload of pre-created analyzer results from the project teams?
   - Porsche will give a demo on 2022-03-17.
+- ScanCode will support a (long) list of files to be included for a scan (instead of specifying files to exclude from a tree).
+  - See: <insert issue link>
+  - Background: Incremental scans in ORT.
+  - Idea: Use a daemon to speed up incremental runs of ScanCode, similar to Gradle.
 
 #### 2022-02-24
 
