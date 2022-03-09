@@ -19,11 +19,11 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 #### 2022-03-24 (planned)
 
-- Bosch gives demo about their ORT process and technical implementation
+- Bosch gives demo about their ORT process and technical implementation.
 
 #### 2022-03-17 (planned)
 
-- Porsche gives demo about their ORT process and technical implementation
+- Porsche gives demo about their ORT process and technical implementation.
 
 #### 2022-03-10 (planned)
 
