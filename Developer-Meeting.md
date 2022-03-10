@@ -25,9 +25,11 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 - Porsche gives demo about their ORT process and technical implementation.
 
-#### 2022-03-10 (planned)
+#### 2022-03-10
 
 - [Recently merged PRs](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2022-03-03..2022-03-09+label%3A"release+notes").
+- Need to revise the logic to generate unique SPDX ids in order to add transitive relationships.
+- Proposal to agree to a fixed directory structure for curation files (see [OrtConfigPackageCurationProvider.kt](https://github.com/oss-review-toolkit/ort/blob/main/analyzer/src/main/kotlin/curation/OrtConfigPackageCurationProvider.kt)).
 
 #### 2022-03-03
 
