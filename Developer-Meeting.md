@@ -17,14 +17,22 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 ### Meeting minutes
 
-#### 2022-03-24 (planned)
+#### 2022-03-31 (planned)
 
 - Bosch gives demo about their ORT process and technical implementation.
+
+#### 2022-03-24 (planned)
+
+- Porsche gives demo about their ORT process and technical implementation.
 
 #### 2022-03-17
 
 - [Recently merged PRs](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2022-03-10..2022-03-16+label%3A"release+notes").
-- Porsche gives demo about their ORT process and technical implementation.
+- Discussion about the [Python version problem](https://github.com/oss-review-toolkit/ort/issues/3671)
+  - It's rather complex and manifold, thus no one is actively working on it, although several users are affacted
+  - Work-around: Use a custom Docker image with the required Python version included
+- Discussion about [ScanCode false-positives](https://github.com/nexB/scancode-toolkit/issues/2878) again
+  - @porsche-rishisaxena will set up a dedicated meeting with @pombredanne to ask what more data he needs to be able to address the issue
 
 #### 2022-03-10
 
