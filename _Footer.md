@@ -1,1 +1,8 @@
-(Please navigate to one of the pages from the sidebar.)
+```
+                    ________ _____________________
+                    \_____  \\______   \__    ___/
+                     /   |   \|       _/ |    |
+This is the wiki of /    |    \    |   \ |    | the OSS Review Toolkit.
+                    \_______  /____|_  / |____|
+                            \/       \/
+```
