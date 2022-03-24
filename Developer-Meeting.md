@@ -17,6 +17,14 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 ### Meeting minutes
 
+#### 2022-04-21 (planned)
+
+- BMW Car IT gives demo about their ORT process and technical implementation.
+
+#### 2022-04-07 (planned)
+
+- HERE gives demo about their ORT process and technical implementation.
+
 #### 2022-03-31 (planned)
 
 - Bosch gives demo about their ORT process and technical implementation.
