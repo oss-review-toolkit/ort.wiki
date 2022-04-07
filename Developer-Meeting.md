@@ -17,20 +17,20 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 ### Meeting minutes
 
+#### 2022-MM-DD (planned)
+
+- HERE gives demo about their ORT process and technical implementation.
+
 #### 2022-04-28 (planned)
 
 - BMW Car IT gives demo about their ORT process and technical implementation.
-
-#### 2022-04-14 (planned)
-
-- HERE gives demo about their ORT process and technical implementation.
 
 #### 2022-04-07
 
 - [Recently merged PRs](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2022-03-31..2022-04-06+label%3A"release+notes").
 - PR discussions
-  - https://github.com/oss-review-toolkit/ort/pull/5225
-  - https://github.com/oss-review-toolkit/ort/pull/5233
+  - https://github.com/oss-review-toolkit/ort/pull/5225 -> approved
+  - https://github.com/oss-review-toolkit/ort/pull/5233 -> approved
 
 #### 2022-03-31
 
