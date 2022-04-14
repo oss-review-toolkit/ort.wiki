@@ -25,6 +25,10 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 - BMW Car IT gives demo about their ORT process and technical implementation.
 
+#### 2022-04-14
+
+- [Recently merged PRs](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2022-04-07..2022-04-13+label%3A"release+notes").
+
 #### 2022-04-07
 
 - [Recently merged PRs](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2022-03-31..2022-04-06+label%3A"release+notes").
