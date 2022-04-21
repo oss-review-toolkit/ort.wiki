@@ -14,6 +14,8 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 - Code Style
   - `PackageConfiguration` naming (also see the similar https://github.com/oss-review-toolkit/ort/issues/4466, @sschuberth)
   - Agree on and document the different license types that ORT deals with, and describe workflows to explain which license to curate when. Also see [this draft PR](https://github.com/oss-review-toolkit/ort/pull/3623). (@sschuberth)
+- Pull Requests
+  - Replace license URLs with SWH content hashes (@sschuberth, https://github.com/oss-review-toolkit/ort/pull/5259).
 
 ### Meeting minutes
 
@@ -33,7 +35,8 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
   - Consider getting rid of Log4j because of its bad reputation by now, and technical issues with the BlackDuck integration. Proposal is to use Logback. (@porsche-rbieniek)
   - Clarified on misunderstandings about https://github.com/oss-review-toolkit/ort/issues/4519, there's still interest from Porsche to contribute this. (@porsche-rbieniek)
 - Taking scan-by-repo into use (@mnonnenmacher).
-- Replace license URLs with SWH content hashes (@sschuberth, https://github.com/oss-review-toolkit/ort/pull/5259).
+- Make use of upvoting issues.
+- Use logos of ORT users into `README.md` / a dedicated landing page.
 
 #### 2022-04-14
 
