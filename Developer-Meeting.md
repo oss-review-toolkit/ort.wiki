@@ -28,6 +28,8 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 #### 2022-04-21
 
 - [Recently merged PRs](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2022-04-14..2022-04-20+label%3A"release+notes").
+- Update on ongoing BlackDuck integration from Porsche.
+- Clarified on misunderstandings about https://github.com/oss-review-toolkit/ort/issues/4519, there's still interest from Porsche to contribute this.
 - Taking scan-by-repo into use (@mnonnenmacher).
 - Replace license URLs with SWH content hashes (@sschuberth, https://github.com/oss-review-toolkit/ort/pull/5259).
 
