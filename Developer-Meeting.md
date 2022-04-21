@@ -27,7 +27,9 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 #### 2022-04-21
 
-- Taking scan-by-repo into action.
+- [Recently merged PRs](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2022-04-14..2022-04-20+label%3A"release+notes").
+- Taking scan-by-repo into use (@mnonnenmacher).
+- Replace license URLs with SWH content hashes (@sschuberth, https://github.com/oss-review-toolkit/ort/pull/5259).
 
 #### 2022-04-14
 
@@ -36,7 +38,6 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
   - In the analyzer, we need to pass credentials to the respective package manager (e.g. to NPM via `.npmrc`)
   - In the downloader, we also need to have the same set of credentials, but for OkHttp
   - Where to store credentials in a central place, from where package manager specific / OkHttp authentication could maybe generated?
-
 
 #### 2022-04-07
 
