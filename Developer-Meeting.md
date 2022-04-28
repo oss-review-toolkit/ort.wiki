@@ -30,6 +30,11 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 #### 2022-04-28
 
 - [Recently merged PRs](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2022-04-21..2022-04-27+label%3A"release+notes").
+- Discussion about https://github.com/oss-review-toolkit/ort/pull/5285, follow-up to create something like a "*Detected*LicenseProcessor" to centralize scanner-specific license mappings.
+- Discussion about https://github.com/oss-review-toolkit/ort/pull/5012, people will add comments to PR about:
+  - State machine probably still needs to reflect the UI changes
+  - Nested filter bar should probably be removed
+  - Filtering for messages on top-level should filter also (collapse) nested messages
 
 #### 2022-04-21
 
