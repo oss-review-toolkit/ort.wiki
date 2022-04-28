@@ -35,6 +35,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
   - State machine probably still needs to reflect the UI changes
   - Nested filter bar should probably be removed
   - Filtering for messages on top-level should filter also (collapse) nested messages
+- @tsteenbe meets with SVT on 2022-04-29 to look at ORT use and GitHub integration.
 
 #### 2022-04-21
 
