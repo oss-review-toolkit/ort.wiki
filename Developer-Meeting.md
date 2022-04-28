@@ -36,6 +36,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
   - Nested filter bar should probably be removed
   - Filtering for messages on top-level should filter also (collapse) nested messages
 - @tsteenbe meets with SVT on 2022-04-29 to look at ORT use and GitHub integration.
+- Take a look at using scan results from ClearlyDefined again (and this [issue](https://github.com/oss-review-toolkit/ort/issues/4540)) as they [seem to have upgraded to ScanCode 30.1.0](https://github.com/clearlydefined/service/blob/5a0d4112df558f2cdedd9f9d92e35d96ec464330/test/providers/summary/scancode.js#L12) by now.
 
 #### 2022-04-21
 
