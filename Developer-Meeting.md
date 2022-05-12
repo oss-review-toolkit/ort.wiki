@@ -29,6 +29,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 - Update `CONTRIBUTING.md` with more edtails about PR work-flow; maybe also have a separate meeting for new / "young" contributors.
 - @pombredanne gives outlook for new ScanCode version (to be released in a month from now)
   - Ask for testing on Apple silicon (@mbochtler will do)
+- @tsteenbe has another meeting with SVT tomorrow (they have an interesting workflow)
 
 #### 2022-05-05
 
