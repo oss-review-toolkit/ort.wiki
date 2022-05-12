@@ -28,7 +28,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 - [Recently merged PRs](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2022-05-05..2022-05-11+label%3A"release+notes").
 - Update `CONTRIBUTING.md` with more details about PR workflow; maybe also have a separate meeting for new / "young" contributors.
 - @pombredanne gives outlook for new ScanCode version (to be released in a month from now)
-  - Ask for testing on Apple silicon (@mbochtler will do)
+  - Ask for testing on Apple silicon (@MarcelBochtler will do)
 - @tsteenbe has another meeting with SVT tomorrow (they have an interesting workflow)
   - Interest in OSADL-based published ORT image (also see https://github.com/oss-review-toolkit/ort/issues/2441)
   - Experiments with Tekton integration
