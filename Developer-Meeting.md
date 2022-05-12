@@ -26,6 +26,9 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 #### 2022-05-12
 
 - [Recently merged PRs](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2022-05-05..2022-05-11+label%3A"release+notes").
+- Update `CONTRIBUTING.md` with more edtails about PR work-flow; maybe also have a separate meeting for new / "young" contributors.
+- @pombredanne gives outlook for new ScanCode version (to be released in a month from now)
+  - Ask for testing on Apple silicon (@mbochtler will do)
 
 #### 2022-05-05
 
