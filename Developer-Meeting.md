@@ -26,7 +26,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 #### 2022-05-12
 
 - [Recently merged PRs](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2022-05-05..2022-05-11+label%3A"release+notes").
-- Update `CONTRIBUTING.md` with more edtails about PR work-flow; maybe also have a separate meeting for new / "young" contributors.
+- Update `CONTRIBUTING.md` with more details about PR workflow; maybe also have a separate meeting for new / "young" contributors.
 - @pombredanne gives outlook for new ScanCode version (to be released in a month from now)
   - Ask for testing on Apple silicon (@mbochtler will do)
 - @tsteenbe has another meeting with SVT tomorrow (they have an interesting workflow)
@@ -46,7 +46,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
   - State machine probably still needs to reflect the UI changes
   - Nested filter bar should probably be removed
   - Filtering for messages on top-level should filter also (collapse) nested messages
-- @tsteenbe meets with SVT on 2022-04-29 to look at ORT use and GitHub integration.
+- @tsteenbe meets with SVT (Swedish national broadcaster) on 2022-04-29 to look at ORT use and GitHub integration.
 - Take a look at using scan results from ClearlyDefined again (and this [issue](https://github.com/oss-review-toolkit/ort/issues/4540)) as they [seem to have upgraded to ScanCode 30.1.0](https://github.com/clearlydefined/service/blob/5a0d4112df558f2cdedd9f9d92e35d96ec464330/test/providers/summary/scancode.js#L12) by now.
 
 #### 2022-04-21
