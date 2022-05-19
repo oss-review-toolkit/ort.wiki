@@ -26,6 +26,9 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 #### 2022-05-19
 
 - [Recently merged PRs](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2022-05-12..2022-05-18+label%3A"release+notes").
+- [Discussion](https://github.com/oss-review-toolkit/ort/pull/5323#issuecomment-1131405506) about the PR to move away from Log4j (@porsche-rbieniek)
+- Idea to allow configurable Regex-based [rewriting of URLs in the Downloader](https://github.com/oss-review-toolkit/ort/blob/a8c5331cdb89cfbe1db410d6742ed6352d3ce77a/downloader/src/main/kotlin/Downloader.kt#L64-L85) to cope with funky corporate proxy requirements, like prefixing URLs of changing protocols (@heliocastro)
+- @sschuberth will plan for a "contributor training" meeting
 
 #### 2022-05-12
 
