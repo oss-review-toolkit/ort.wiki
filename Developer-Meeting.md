@@ -27,6 +27,8 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 - [Recently merged PRs](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2022-05-19..2022-06-01+label%3A"release+notes").
 - Agreement to add `ADOPTERS.md`, see https://github.com/oss-review-toolkit/ort/pull/5409.
+- Talk about contributing guidelines in ORT
+  - Idea: Enhance `CONTRIBUTING.md` by referring to good PR examples from ORT's own history
 
 #### 2022-05-26 (Skipped)
 
