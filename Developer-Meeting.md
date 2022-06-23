@@ -31,7 +31,8 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 - [Recently merged PRs](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2022-06-09..2022-06-15+label%3A"release+notes").
 - Announcement that @MarcelBochtler was voted to join the TSC
-- @pombredanne will talk about a new tool to detect Python dependencies that will be integrated with ORT: https://github.com/nexB/python-inspector.
+- @pombredanne introduces https://github.com/nexB/python-inspector, a new tool to detect Python dependencies
+  - will be integrated with ORT
   - Slides with current status will be shared
   - @pombredanne is aware of https://github.com/pypa/pip/pull/10771 and related upstream work
 
