@@ -26,6 +26,12 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 #### 2022-06-23
 
 - [Recently merged PRs](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2022-06-16..2022-06-22+label%3A"release+notes").
+- Ongoing work from @fviernau to improve GoMod support
+  - Almost done, some VCS path issues left
+  - Need to ensure that changes to expected results are actually correct
+- Discussion about https://github.com/oss-review-toolkit/ort/issues/5483
+  - Seems like we have conflicting use-cases for SPDX document files to define project / packages
+  - Need to rework [the logic](https://github.com/oss-review-toolkit/ort/blob/507bfad55868211a5a43d9263f1316d1a16d5f68/analyzer/src/main/kotlin/managers/SpdxDocumentFile.kt#L89-L99) that distinguishes between SPDX document files that describe a project vs. a package
 
 #### 2022-06-16
 
