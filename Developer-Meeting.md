@@ -32,6 +32,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 - Discussion about https://github.com/oss-review-toolkit/ort/issues/5483
   - Seems like we have conflicting use-cases for SPDX document files to define project / packages
   - Need to rework [the logic](https://github.com/oss-review-toolkit/ort/blob/507bfad55868211a5a43d9263f1316d1a16d5f68/analyzer/src/main/kotlin/managers/SpdxDocumentFile.kt#L89-L99) that distinguishes between SPDX document files that describe a project vs. a package
+  - @tsteenbe will come up with a list of SPDX document scenarios that ORT needs to support
 
 #### 2022-06-16
 
