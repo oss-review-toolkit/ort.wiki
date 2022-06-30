@@ -26,6 +26,14 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 #### 2022-06-30
 
 - [Recently merged PRs](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2022-06-23..2022-06-29+label%3A"release+notes").
+- Porsche PRs:
+  - https://github.com/oss-review-toolkit/ort/pull/5504 required some test updates
+  - ignore code coverage (which is wrong anyway) as these are not required checks to get things merged
+  - https://github.com/oss-review-toolkit/ort/pull/5510 has low priority for the community
+  - @porsche-rbieniek will provide more pointer to why logback is better / more performant / more lightweight
+- Discussion about https://github.com/oss-review-toolkit/ort/issues/5505
+  - Array syntax seems to be preferred, should be implemented via a backwards-compatible deserializer
+- @mnonnenmacher encourages the community to try out the "new" / "experimental" scanner interface as the legacy implementation will be removed soon-ish
 
 #### 2022-06-23
 
