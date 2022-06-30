@@ -23,6 +23,10 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 - HERE gives demo about their ORT process and technical implementation.
 
+#### 2022-06-30
+
+- [Recently merged PRs](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2022-06-23..2022-06-29+label%3A"release+notes").
+
 #### 2022-06-23
 
 - [Recently merged PRs](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2022-06-16..2022-06-22+label%3A"release+notes").
