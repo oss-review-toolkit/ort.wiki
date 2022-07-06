@@ -8,6 +8,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 - TSC decision to simplify ORT copyright statement for all files to `Copyright (C) YearOfCreation The ORT Project Authors (See <https://github.com/oss-review-toolkit/ort/blob/main/NOTICE>)`, see https://github.com/oss-review-toolkit/ort-governance/issues/6
 - Issues
+  - Merging [Update Dockerfile to use multi-stage builds](https://github.com/oss-review-toolkit/ort/pull/4746) @heliocastro.
   - Switch to OSADL's base images? (https://github.com/oss-review-toolkit/ort/issues/2441#issuecomment-940092980, @sschuberth)
 - ORT curations
   - How to deal with https://github.com/jslicense/spdx-correct.js/blob/master/test.js? (@sschuberth)
