@@ -17,6 +17,8 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
   - Agree on and document the different license types that ORT deals with, and describe workflows to explain which license to curate when. Also see [this draft PR](https://github.com/oss-review-toolkit/ort/pull/3623). (@sschuberth)
 - Pull Requests
   - Replace license URLs with SWH content hashes (@sschuberth, https://github.com/oss-review-toolkit/ort/pull/5259).
+- Developer Meeting
+  - @MarcelBochtler will create a new meeting, invite all of the existing invitees and create a new meeting link.
 
 ### Meeting minutes
 
