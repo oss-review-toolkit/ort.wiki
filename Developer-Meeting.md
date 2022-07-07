@@ -23,6 +23,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 #### 2022-MM-DD (planned)
 
 - HERE gives demo about their ORT process and technical implementation.
+- EPAM will give a demo about `orthw`.
 
 #### 2022-07-07
 
