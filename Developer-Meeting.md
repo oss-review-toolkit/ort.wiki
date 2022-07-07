@@ -6,7 +6,6 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 ### Topics
 
-- TSC decision to simplify ORT copyright statement for all files to `Copyright (C) YearOfCreation The ORT Project Authors (See <https://github.com/oss-review-toolkit/ort/blob/main/NOTICE>)`, see https://github.com/oss-review-toolkit/ort-governance/issues/6
 - Issues
   - Switch to OSADL's base images? (https://github.com/oss-review-toolkit/ort/issues/2441#issuecomment-940092980, @sschuberth)
 - ORT curations
@@ -18,8 +17,6 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 - Pull Requests
   - Merging [Update Dockerfile to use multi-stage builds](https://github.com/oss-review-toolkit/ort/pull/4746) (@heliocastro).
   - Replace license URLs with SWH content hashes (@sschuberth, https://github.com/oss-review-toolkit/ort/pull/5259).
-- Developer Meeting
-  - @MarcelBochtler will create a new meeting, invite all of the existing invitees and create a new meeting link.
 
 ### Meeting minutes
 
@@ -30,6 +27,10 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 #### 2022-07-07
 
 - [Recently merged PRs](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2022-06-30..2022-07-06+label%3A"release+notes").
+- TSC decision to simplify ORT copyright statement for all files to `Copyright (C) YearOfCreation The ORT Project Authors (See <https://github.com/oss-review-toolkit/ort/blob/main/NOTICE>)`, see https://github.com/oss-review-toolkit/ort-governance/issues/6
+- ORT developer meeting: @MarcelBochtler will add an action item to ort governance to revisit the meeting infrastructure (Jitsy / Teams / ...)
+- @tsteenbe and @fviernau will have a look at https://github.com/oss-review-toolkit/ort/pull/5504
+- @tsteenbe agreed to have a meeting with @fviernau and @heliocastro regarding https://github.com/oss-review-toolkit/ort/pull/4746.
 
 #### 2022-06-30
 
