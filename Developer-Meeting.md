@@ -27,16 +27,49 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 #### 2022-07-14
 
+*Agenda*
+
 - [Recently merged PRs](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2022-07-07..2022-07-13+label%3A"release+notes").
-- https://github.com/oss-review-toolkit/ort/pull/5504
-  Two issues in this PR:
-    - Currently authors-based copyrights can only be completely overwritten using curations instead being able to add and remove copyrights entries
-    - Existing bug scanner code assumes the addToCopyrights is provided to evaluator and reporter
+- [Separate authors and copyright holders](https://github.com/oss-review-toolkit/ort/pull/5504)
 
-detected copyrights a,b,c -> manual analysis copyright d is applicable so this PR requires create curations with copyrights a,b,c,d
+*Separate authors and copyright holders*
 
-Two ways to fix copyrights:
-A. declaredCopyrightHolders comes package metadata collected by _analyzer_ which can be fixed up using curations
+@porsche-rbieniek: Thank you @fviernau for doing a review, I see the PR is approved now what does it take to get it merged 
+@tsteenbe: I asked @fviernau not to merge it as I wanted to review the behavior/signature myself. 
+@fviernau: I see two issues with this PR but non-blocking its merger, as I presume they will be fixed in the future:
+- Currently authors-based copyrights can only be completely overwritten using curations instead being able to add and remove copyrights entries
+- Existing bug scanner code assumes the `addToCopyrights()` innnns provided to evaluator and reporter
+@tsteenbe: What I believe the workflow this PR is enabling is "detected copyrights a,b,c -> manual analysis copyright d is applicable so via this PR one enable creation to say package curations with copyrights a,b,c,d". This is inconsistent with how ORT works, curations in curations.yml are fixing package metadata only and package configurations should be used for fixing source code finding. We know concluded license is in curations.yml but we had discussion amongst ORT TSC members that we should move concluded_license out of curations to make things more consistent and easy to understand.
+@porsche-rbieniek: Below an example of curation we have:
+
+```
+- id: "NPM:estraversa:4.3.0"
+  curations:
+    comment: "Add copyrights for subfile"
+    copyright_holders:
+       - Copyright (c) 2009-2019 by the contributors listed in CREDITS.TXT
+       - Copyright (c) 2009-2014 by the contributors listed in CREDITS.TXT, see https://github.com/llvm/llvm-project/blob/main/...
+  vcs:
+    type: "git"
+    url: "https://github.com/estools/estraverse.git"
+```
+
+@tsteenbe: This estraversa curation is incorrect, the package.json per its reference only support an author field (single person) and contributors (multiple people) field see https://docs.npmjs.com/cli/v8/configuring-npm/package-json#people-fields-author-contributors
+@tsteenbe: As you can see in https://registry.npmjs.com/estraverse for this package no copyrights have been declared. The "Copyright (c) 2009-2019 by the contributors listed in CREDITS.TXT" in this curation refers a finding in source code so this should be done so adding the copyrights should be done with package configurations, not a curation
+@tsteenbe: As copyrights are associated with licenses it makes sense implementation of adding, removing, mapping, overwritting declared copyrights matches declared licenses
+@mnonnenmacher: Agree, one first step could be to update PR 5504 to rename `copyrightHolders` to `declaredCopyrightHolders` so it aligns with `declaredLicenses`
+@porsche-rbieniek: Please add a comment to PR 5504 to inform @porsche-rbieniek
+
+Discussion between @fviernau, @mnonnemacher, @tsteenbe and @porsche-rbieniek on various ideas how curating copyrights could look like that is consistent with how licenses are currently curated.
+
+Three ways to curate copyrights:
+
+**A. Use curations to fix-up curate copyrights**
+
+The declared copyrights comes package metadata collected by ORT _analyzer_ which can be fixed up using curations.
+Note that a lot of package managers do not have copyrights fields only author, contributors, developers which in some case are "mis-used" to convey copyright information. We could implement a parseCopyrights() to from parseAuthors() find copyright statements e.g. entries starting with "copyright" or "(c)"
+
+Below several ideas for how curating declared licenses in curations.yml could look like.
 
 Remove a declared copyright
 
@@ -52,7 +85,7 @@ declared_copyright_mapping:
    "": "Copyright (C) 2022 John Doe"
 ```
 
-Overwrite all declared copyrights with a single one
+Overwrite all declared copyrights with a single one:
 
 ```
 declared_copyright_mapping:
@@ -60,7 +93,7 @@ declared_copyright_mapping:
    "": "Copyright (C) 2022 John Doe"
 ```
 
-Overwrite all declared copyrights with a more than one
+Overwrite all declared copyrights with a more than one:
 
 ```
 declared_copyright_mapping:
@@ -70,7 +103,7 @@ declared_copyright_mapping:
    "": "Copyright (C) 2012 Example, Inc"
 ```
 
-Associate declared licenses with declared copyrights
+Associate declared licenses with declared copyrights:
 
 ```
 declared_license_copyrights_mapping:
@@ -79,14 +112,9 @@ declared_license_copyrights_mapping:
    "Apache-2.0": "Copyright (C) 2012 Example, Inc"
 ```
 
+**B. Use package configurations to curate detected copyrights**
 
-Concluded applicable copyright? Should we introduce this, believe `concluded_license` should be removed from curations as it applies to both declared and detected licenses
-
-```
-concluded_copyright: "Copyright (C) 2022 John Doe"
-```
-
-c. detected copyright for which we need a copyright_finding_curation in a package configuration
+Introduce a `copyright_finding_curation` in package configurations to curate detected copyrights:
 
 ```
 id: "NPM::ansi-styles:4.2.1"
@@ -110,6 +138,14 @@ license_copyright_finding_curation:
        - "Copyright (C) 2022 John Doe"
        - "Copyright (C) 2019 Jane Doe"
        - "Copyright (C) 2012 Example, Inc."
+```
+
+**Use concluded copyright to overwrite both declared and detected**
+
+Introduce the concept of a concluded copyright? Should we introduce this, believe `concluded_license` should be removed from curations as it applies to both declared and detected licenses
+
+```
+concluded_copyright: "Copyright (C) 2022 John Doe"
 ```
 
 **Conclusion of the discussion**
