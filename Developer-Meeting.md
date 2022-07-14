@@ -25,6 +25,10 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 - HERE gives demo about their ORT process and technical implementation.
 - EPAM will give a demo about `orthw`.
 
+#### 2022-07-14
+
+- [Recently merged PRs](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2022-07-07..2022-07-13+label%3A"release+notes").
+
 #### 2022-07-07
 
 - [Recently merged PRs](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2022-06-30..2022-07-06+label%3A"release+notes").
