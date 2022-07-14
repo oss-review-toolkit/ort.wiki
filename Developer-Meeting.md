@@ -140,7 +140,7 @@ license_copyright_finding_curation:
        - "Copyright (C) 2012 Example, Inc."
 ```
 
-**Use concluded copyright to overwrite both declared and detected**
+**C. Use concluded copyright to overwrite both declared and detected**
 
 Introduce the concept of a concluded copyright? Should we introduce this, believe `concluded_license` should be removed from curations as it applies to both declared and detected licenses
 
