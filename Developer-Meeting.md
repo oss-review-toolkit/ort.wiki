@@ -28,6 +28,106 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 #### 2022-07-14
 
 - [Recently merged PRs](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2022-07-07..2022-07-13+label%3A"release+notes").
+- https://github.com/oss-review-toolkit/ort/pull/5504
+  Two issues in this PR:
+    - Currently authors-based copyrights can only be completely overwritten using curations instead being able to add and remove copyrights entries
+    - Existing bug scanner code assumes the addToCopyrights is provided to evaluator and reporter
+
+detected copyrights a,b,c -> manual analysis copyright d is applicable so this PR requires create curations with copyrights a,b,c,d
+
+Two ways to fix copyrights:
+A. declaredCopyrightHolders comes package metadata collected by _analyzer_ which can be fixed up using curations
+
+Remove a declared copyright
+
+```
+declared_copyright_mapping:
+   "MIT": ""
+```
+
+Add a declared copyright
+
+```
+declared_copyright_mapping:
+   "": "Copyright (C) 2022 John Doe"
+```
+
+Overwrite all declared copyrights with a single one
+
+```
+declared_copyright_mapping:
+   "*": ""
+   "": "Copyright (C) 2022 John Doe"
+```
+
+Overwrite all declared copyrights with a more than one
+
+```
+declared_copyright_mapping:
+   "*": ""
+   "": "Copyright (C) 2022 John Doe"
+   "": "Copyright (C) 2019 Jane Doe"
+   "": "Copyright (C) 2012 Example, Inc"
+```
+
+Associate declared licenses with declared copyrights
+
+```
+declared_license_copyrights_mapping:
+   "MIT": "Copyright (C) 2022 John Doe"
+   "MIT": "Copyright (C) 2019 Jane Doe"
+   "Apache-2.0": "Copyright (C) 2012 Example, Inc"
+```
+
+
+Concluded applicable copyright? Should we introduce this, believe `concluded_license` should be removed from curations as it applies to both declared and detected licenses
+
+```
+concluded_copyright: "Copyright (C) 2022 John Doe"
+```
+
+c. detected copyright for which we need a copyright_finding_curation in a package configuration
+
+```
+id: "NPM::ansi-styles:4.2.1"
+copyright_finding_curations:
+  - path: "README.md"
+    start_lines: "3"
+    line_count: 11
+    detected_copyright: ""
+    reason: "INCORRECT"
+    comment: "Copyright only written on project website."
+    concluded_copyright: "Copyright (C) 2022 John Doe"
+```
+
+d. Associate detected licenses to detected copyrights in a package configuration
+
+```
+id: "NPM::ansi-styles:4.2.1"
+license_copyright_finding_curation:
+  - license: "MIT"
+    copyrights:
+       - "Copyright (C) 2022 John Doe"
+       - "Copyright (C) 2019 Jane Doe"
+       - "Copyright (C) 2012 Example, Inc."
+```
+
+**Conclusion of the discussion**
+
+Update the PR 5504 per below listed points, Porsche to accept signature likely will change in the future.
+
+The following action points
+1. Rename `copyrightHolders` to `declaredCopyrightHolders` so it aligns with `declaredLicenses` (@tsteenbe)
+2. Fill an issue to address the existing bug where scanner code assumes the addToCopyrights is provided to evaluator and reporter. See also https://github.com/oss-review-toolkit/ort/pull/5504#discussion_r915825030  (@fviernau)
+3. Organize a workshop to discuss curating both declared and detected copyrights, fill tickets afterwards once we agree on solution. (@tsteenbe)
+   Topics to be discussed:
+   - Signature to use to add, remove, map and overwrite declared copyrights and licenses
+   - Signature to use to add, remove, and overwrite detected copyrights
+   - Association of licenses and copyrights
+   - Add a license finding to a file using a package configuration
+4. Fill an issue to move `concluded_license` out of curations, possibly into it's own config file (@tsteenbe)
+5. Fill an issue to introduce `concluded_copyrights` to be aligned with `concluded_license`. (@tsteenbe)
+
 
 #### 2022-07-07
 
