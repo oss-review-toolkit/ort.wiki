@@ -25,6 +25,23 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 - HERE gives demo about their ORT process and technical implementation.
 - EPAM will give a demo about `orthw`.
 
+#### 2022-07-21
+- [Recently merged PRs](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2022-07-14..2022-07-21+label%3A"release+notes").
+- @tsteenbe: @heliocastro I did not work on continueing multi-stage docker [PR 4746](https://github.com/oss-review-toolkit/ort/pull/4746) as I was out with food poisoning 
+- [Separate authors and copyright holders](https://github.com/oss-review-toolkit/ort/pull/5504)
+  @tsteenbe: Set up a dedicated meeting for
+  - Curating detected copyrights in file findings: add, remove, map to license
+  - Mapping concluded copyrights to concluded licenses
+  - Deriving declared copyright holders
+- Action item for @tsteenbe Write email on @sschuberth @porsche-rbieniek @fviernau @rishi @marcelbochtler to explain option to curate copyright holders plus doodle for a meeting.
+- Question where scanning R project is supported
+  @tsteenbe: Yes, it should work but it will be listed Unmanaged, if you want to add package metadata I recommend you add package.spdx.yml to the project.
+
+
+
+
+
+
 #### 2022-07-14
 
 *Agenda*
