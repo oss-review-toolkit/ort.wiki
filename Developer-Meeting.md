@@ -25,8 +25,16 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 - HERE gives demo about their ORT process and technical implementation.
 - EPAM will give a demo about `orthw`.
 
+#### 2022-07-28
+
+- [Recently merged PRs](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2022-07-20..2022-07-27+label%3A"release+notes").
+- Discuss a new reason to eventually [switch the logging framework](https://github.com/oss-review-toolkit/ort/pull/5510): [Log4j2 does not work with Graal native-images](https://github.com/oracle/graal/issues/2008).
+  - SLF4J for the API should work.
+  - Logback for the implementation [should work](https://github.com/oracle/graalvm-reachability-metadata/tree/master/metadata/ch.qos.logback/logback-classic).
+
 #### 2022-07-21
-- [Recently merged PRs](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2022-07-14..2022-07-21+label%3A"release+notes").
+
+- [Recently merged PRs](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2022-07-14..2022-07-20+label%3A"release+notes").
 - @tsteenbe: @heliocastro I did not work on continueing multi-stage docker [PR 4746](https://github.com/oss-review-toolkit/ort/pull/4746) as I was out with food poisoning 
 - [Separate authors and copyright holders](https://github.com/oss-review-toolkit/ort/pull/5504)
   @tsteenbe: Set up a dedicated meeting for
@@ -36,11 +44,6 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 - Action item for @tsteenbe Write email on @sschuberth @porsche-rbieniek @fviernau @rishi @marcelbochtler to explain option to curate copyright holders plus doodle for a meeting.
 - Question where scanning R project is supported
   @tsteenbe: Yes, it should work but it will be listed Unmanaged, if you want to add package metadata I recommend you add package.spdx.yml to the project.
-
-
-
-
-
 
 #### 2022-07-14
 
