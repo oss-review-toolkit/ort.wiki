@@ -31,7 +31,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 - Discuss a new reason to eventually [switch the logging framework](https://github.com/oss-review-toolkit/ort/pull/5510): [Log4j2 does not work with Graal native-images](https://github.com/oracle/graal/issues/2008).
   - SLF4J for the API should work.
   - Logback for the implementation [should work](https://github.com/oracle/graalvm-reachability-metadata/tree/master/metadata/ch.qos.logback/logback-classic).
-- Consider consolidating `NOTICE_default` and `NOTICE_summary` to something that makes attorneys happy 😉 
+- Consider consolidating `NOTICE_default` and `NOTICE_summary` to something that makes @LeChasseur happy 😉 
 
 #### 2022-07-21
 
