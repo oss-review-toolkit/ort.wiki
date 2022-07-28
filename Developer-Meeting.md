@@ -27,7 +27,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 #### 2022-08-25 (next meeting after summer break)
 
-#### 2022-07-28
+#### 2022-07-28 (last meeting before summer break)
 
 - [Recently merged PRs](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2022-07-20..2022-07-27+label%3A"release+notes").
 - OSB Alliance / Sovereign Cloud Stack funding for security tooling planned
