@@ -25,18 +25,29 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 - HERE gives demo about their ORT process and technical implementation.
 - EPAM will give a demo about `orthw`.
 
+#### 2022-08-25 (next meeting after summer break)
+
 #### 2022-07-28
 
 - [Recently merged PRs](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2022-07-20..2022-07-27+label%3A"release+notes").
 - OSB Alliance / Sovereign Cloud Stack funding for security tooling planned
+  - @sschuberth will schedule a TSC meeting with @itrich if funding is indeed going to happen
 - Discuss a new reason to eventually [switch the logging framework](https://github.com/oss-review-toolkit/ort/pull/5510): [Log4j2 does not work with Graal native-images](https://github.com/oracle/graal/issues/2008).
   - SLF4J for the API should work.
   - Logback for the implementation [should work](https://github.com/oracle/graalvm-reachability-metadata/tree/master/metadata/ch.qos.logback/logback-classic).
+  - No objections from the community to move forward with a migration.
 - Consider consolidating `NOTICE_default` and `NOTICE_summary` to something that makes @LeChasseur happy 😉 
+  - @sschuberth will come up with a proposal
 - Merging of ORT results aka "I want a single report for my microservices repos"
   - https://github.com/oss-review-toolkit/ort/issues/5620
+    - This case is about merging results from different repos
   - https://github.com/oss-review-toolkit/ort/issues/4364
+    - Porsche's use-case is about results from monorepos, i.e. paths in the same repo; this could ease any merging
 - Extend the Evaluator to support "repolinter style" rules https://github.com/oss-review-toolkit/ort/issues/5621
+  - Maybe record *all* scanned files (not only those with findings) in scan results to avoid the need to clone the source code again in the evaluator stage
+    - This would also allow us to get rid of the pre-calculated SPDX package verification code if we also record the SHA1s of all scanned files
+  - Consider to first finish @mnonnenmacher's rules DSL refactoring and generalize `RuleViolation` class to not be tied to licenses
+- The ORT developer community will take a summer break until 2022-08-25 😀 
 
 #### 2022-07-21
 
