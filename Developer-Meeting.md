@@ -36,6 +36,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 - Merging of ORT results aka "I want a single report for my microservices repos"
   - https://github.com/oss-review-toolkit/ort/issues/5620
   - https://github.com/oss-review-toolkit/ort/issues/4364
+- Extend the Evaluator to support "repolinter style" rules https://github.com/oss-review-toolkit/ort/issues/5621
 
 #### 2022-07-21
 
