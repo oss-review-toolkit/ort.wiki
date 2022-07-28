@@ -28,10 +28,14 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 #### 2022-07-28
 
 - [Recently merged PRs](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2022-07-20..2022-07-27+label%3A"release+notes").
+- OSB Alliance / Sovereign Cloud Stack funding for security tooling planned
 - Discuss a new reason to eventually [switch the logging framework](https://github.com/oss-review-toolkit/ort/pull/5510): [Log4j2 does not work with Graal native-images](https://github.com/oracle/graal/issues/2008).
   - SLF4J for the API should work.
   - Logback for the implementation [should work](https://github.com/oracle/graalvm-reachability-metadata/tree/master/metadata/ch.qos.logback/logback-classic).
 - Consider consolidating `NOTICE_default` and `NOTICE_summary` to something that makes @LeChasseur happy 😉 
+- Merging of ORT results aka "I want a single report for my microservices repos"
+  - https://github.com/oss-review-toolkit/ort/issues/5620
+  - https://github.com/oss-review-toolkit/ort/issues/4364
 
 #### 2022-07-21
 
