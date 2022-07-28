@@ -42,7 +42,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
   - Curating detected copyrights in file findings: add, remove, map to license
   - Mapping concluded copyrights to concluded licenses
   - Deriving declared copyright holders
-- Action item for @tsteenbe Write email on @sschuberth @porsche-rbieniek @fviernau @rishi @marcelbochtler to explain option to curate copyright holders plus doodle for a meeting.
+- Action item for @tsteenbe Write email on @sschuberth @porsche-rbieniek @fviernau @rishi @marcelbochtler to explain option to curate copyright holders plus doodle for a meeting. Doodle link https://doodle.com/meeting/participate/id/er03A92b
 - Question where scanning R project is supported
   @tsteenbe: Yes, it should work but it will be listed Unmanaged, if you want to add package metadata I recommend you add package.spdx.yml to the project.
 
