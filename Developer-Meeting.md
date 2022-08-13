@@ -27,6 +27,8 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 #### 2022-08-25 (next meeting after summer break)
 
+- Ask the SW360 community (@helio) about a [milestone release for its client library](https://github.com/oss-review-toolkit/ort/issues/5641)
+
 #### 2022-07-28 (last meeting before summer break)
 
 - [Recently merged PRs](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2022-07-20..2022-07-27+label%3A"release+notes").
