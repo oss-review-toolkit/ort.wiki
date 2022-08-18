@@ -28,6 +28,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 #### 2022-08-25 (next meeting after summer break)
 
 - Ask the SW360 community (@heliocastro) about a [milestone release for its client library](https://github.com/oss-review-toolkit/ort/issues/5641)
+- Ask @pombredanne to introduce ScanCode 31.0.1
 
 #### 2022-07-28 (last meeting before summer break)
 
