@@ -51,7 +51,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
     - @sschuberth will still create an issue about setting up scanning ORT with ORT schedules jobs
       - We'd require a globally / publicly shared scan store then, also see https://github.com/oss-review-toolkit/ort/issues/1328
   - Switching to the [pre-cleaned OSADL base image](https://github.com/oss-review-toolkit/ort/issues/2441#issuecomment-940092980) should also be no requirement
-- Agree on a date for copyright workshop.
+- Agree on a date for [copyright workshop](https://doodle.com/meeting/participate/id/er03A92b).
 
 #### 2022-07-28 (last meeting before summer break)
 
