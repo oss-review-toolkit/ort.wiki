@@ -36,12 +36,12 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
     - Future ScanCode version will probably also be distributed as self-contained ELFs (using PyOxidizer).
   - Introduce ScanCode 31.0.1.
     - Wait for ScanCode 32, which is due to September?
-- Adopt https://github.com/alliander-opensource/ort-container to publish latest ORT Docker image resolves https://github.com/oss-review-toolkit/ort/issues/2441 but to would expand it add a sources bundle (which may be incomplete at first but that's a bug)
-- Agree on a date for copyright workshop.
-- How to deal with ORT's [ever expanding scope](https://github.com/oss-review-toolkit/ort/issues/5629#issuecomment-1203533267) for [very specific use-cases](https://github.com/oss-review-toolkit/ort/pull/5679#discussion_r954608799)?
 - ORT's example rules vs. 'ort-config' rules: How to address redundancy?
   - Wherever meaningful, "examples" from https://github.com/oss-review-toolkit/ort/tree/main/examples should be move to meaningful "default configuration" in https://github.com/oss-review-toolkit/ort-config, esp. looking at `evaluator-rules`.
   - @fviernau will file an issue about this.
+- Adopt https://github.com/alliander-opensource/ort-container to publish latest ORT Docker image resolves https://github.com/oss-review-toolkit/ort/issues/2441 but to would expand it add a sources bundle (which may be incomplete at first but that's a bug)
+- Agree on a date for copyright workshop.
+- How to deal with ORT's [ever expanding scope](https://github.com/oss-review-toolkit/ort/issues/5629#issuecomment-1203533267) for [very specific use-cases](https://github.com/oss-review-toolkit/ort/pull/5679#discussion_r954608799)?
 - Discuss https://github.com/oss-review-toolkit/ort/pull/5679
 
 #### 2022-07-28 (last meeting before summer break)
