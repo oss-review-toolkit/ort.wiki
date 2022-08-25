@@ -25,6 +25,12 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 - HERE gives demo about their ORT process and technical implementation.
 - EPAM will give a demo about `orthw`.
 
+#### 2022-09-01
+
+- [Recently merged PRs](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2022-08-25..2022-08-31+label%3A"release+notes").
+- How to deal with ORT's [ever expanding scope](https://github.com/oss-review-toolkit/ort/issues/5629#issuecomment-1203533267) for [very specific use-cases](https://github.com/oss-review-toolkit/ort/pull/5679#discussion_r954608799)?
+- Discuss making arbitrary file checks on the project's source tree in the evaluator (https://github.com/oss-review-toolkit/ort/pull/5679)
+
 #### 2022-08-25 (next meeting after summer break)
 
 - [Recently merged PRs](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2022-07-28..2022-08-24+label%3A"release+notes").
@@ -46,8 +52,6 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
       - We'd require a globally / publicly shared scan store then, also see https://github.com/oss-review-toolkit/ort/issues/1328
   - Switching to the [pre-cleaned OSADL base image](https://github.com/oss-review-toolkit/ort/issues/2441#issuecomment-940092980) should also be no requirement
 - Agree on a date for copyright workshop.
-- How to deal with ORT's [ever expanding scope](https://github.com/oss-review-toolkit/ort/issues/5629#issuecomment-1203533267) for [very specific use-cases](https://github.com/oss-review-toolkit/ort/pull/5679#discussion_r954608799)?
-- Discuss https://github.com/oss-review-toolkit/ort/pull/5679
 
 #### 2022-07-28 (last meeting before summer break)
 
