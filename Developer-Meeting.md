@@ -36,6 +36,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 - Agree on a date for copyright workshop.
 - How to deal with ORT's [ever expanding scope](https://github.com/oss-review-toolkit/ort/issues/5629#issuecomment-1203533267) for [very specific use-cases](https://github.com/oss-review-toolkit/ort/pull/5679#discussion_r954608799)?
 - ORT's example rules vs. 'ort-config' rules: How to address redundancy?
+- Discuss https://github.com/oss-review-toolkit/ort/pull/5679
 
 #### 2022-07-28 (last meeting before summer break)
 
