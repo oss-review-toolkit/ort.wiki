@@ -31,6 +31,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 - Ask the SW360 community (@heliocastro) about a [milestone release for its client library](https://github.com/oss-review-toolkit/ort/issues/5641)
 - Ask @pombredanne to introduce ScanCode 31.0.1
 - Adopt https://github.com/alliander-opensource/ort-container to publish latest ORT Docker image resolves https://github.com/oss-review-toolkit/ort/issues/2441 but to would expand it add a sources bundle (which may be incomplete at first but that's a bug)
+- Agree on a date for copyright workshop
 
 #### 2022-07-28 (last meeting before summer break)
 
