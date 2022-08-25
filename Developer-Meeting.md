@@ -33,6 +33,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 - Adopt https://github.com/alliander-opensource/ort-container to publish latest ORT Docker image resolves https://github.com/oss-review-toolkit/ort/issues/2441 but to would expand it add a sources bundle (which may be incomplete at first but that's a bug)
 - Agree on a date for copyright workshop.
 - How to deal with ORT's [ever expanding scope](https://github.com/oss-review-toolkit/ort/issues/5629#issuecomment-1203533267) for [very specific use-cases](https://github.com/oss-review-toolkit/ort/pull/5679#discussion_r954608799)?
+- ORT's example rules vs. 'ort-config' rules: How to address redundancy?
 
 #### 2022-07-28 (last meeting before summer break)
 
