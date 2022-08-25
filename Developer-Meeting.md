@@ -33,7 +33,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 - Ask @pombredanne about ScanCode topics
   - Current ScanCode issues with our Docker build.
     - @pombredanne will post code lines to address this on Slack.
-    - Future ScanCode version will probably also be distributed as self-contained ELFs (using PyOxidizer).
+    - Future ScanCode version will probably also be distributed as self-contained ELFs (using [PyOxidizer](https://github.com/indygreg/PyOxidizer)).
   - Introduce ScanCode 31.0.1.
     - Wait for ScanCode 32, which is due to September?
 - ORT's example rules vs. 'ort-config' rules: How to address redundancy?
