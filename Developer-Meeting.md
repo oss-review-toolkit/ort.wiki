@@ -45,6 +45,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 - ORT's example rules vs. 'ort-config' rules: How to address redundancy?
   - Wherever meaningful, "examples" from https://github.com/oss-review-toolkit/ort/tree/main/examples should be move to meaningful "default configuration" in https://github.com/oss-review-toolkit/ort-config, esp. looking at `evaluator-rules`.
   - @fviernau will file an issue about this.
+    - See https://github.com/oss-review-toolkit/ort/issues/5701.
 - Adopt https://github.com/alliander-opensource/ort-container to publish latest ORT Docker image resolves https://github.com/oss-review-toolkit/ort/issues/2441 but to would expand it add a sources bundle (which may be incomplete at first but that's a bug)
   - Discussion about whether scanning ORT with ORT to get compliance documents is a prerequisite
     - @tsteenbe says no, will create compliance documents / pointer to source code differently / manually
