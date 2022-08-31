@@ -28,8 +28,11 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 #### 2022-09-01
 
 - [Recently merged PRs](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2022-08-25..2022-08-31+label%3A"release+notes").
+- Let's talk about Excel reporters
+  - Do we still need the original [ExcelReporter](https://github.com/oss-review-toolkit/ort/blob/main/reporter/src/main/kotlin/reporters/ExcelReporter.kt)?
+  - If only "some" Excel report is needed (the original Excel format was "made up" after all), can we replace it with the AOSD-compatible one from https://github.com/oss-review-toolkit/ort/pull/5518?
 - How to deal with ORT's [ever expanding scope](https://github.com/oss-review-toolkit/ort/issues/5629#issuecomment-1203533267) for [very specific use-cases](https://github.com/oss-review-toolkit/ort/pull/5679#discussion_r954608799)?
-- Discuss making arbitrary file checks on the project's source tree in the evaluator (https://github.com/oss-review-toolkit/ort/pull/5679)
+- Discuss making [arbitrary file checks on the project's source tree in the evaluator](https://github.com/oss-review-toolkit/ort/pull/5679).
 
 #### 2022-08-25 (next meeting after summer break)
 
