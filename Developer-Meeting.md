@@ -33,7 +33,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
   - We are currently meeting on a weekly basis directly after ORT dev meeting
   - Our work is using https://github.com/oss-review-toolkit/ort/pull/4746 as a base
   - @marcelbochtler and @mnonnenmacher we hereby notifying Bosch of our intent to merge as agreed in earlier ORT dev meeting - please prepare Bosch infrastructure to use DockerFile from docker/legacy/Dockerfile if you wish to continue using the old image
-  - @bennati PR to update ORT for GitLab will be available soon
+  - @bennati PR to update ORT for GitLab to make Dockerfile location configurable https://github.com/oss-review-toolkit/ort-gitlab-ci/pull/23
 - Let's talk about Excel reporters
   - Do we still need the original [ExcelReporter](https://github.com/oss-review-toolkit/ort/blob/main/reporter/src/main/kotlin/reporters/ExcelReporter.kt)?
   - If only "some" Excel report is needed (the original Excel format was "made up" after all), can we replace it with the [AOSD](https://www.deutscheranwaltspiegel.de/disputeresolution/geschaeftsgeheimnis/in-a-nutshell-alles-was-fuehrende-inhouse-litigators-im-blick-haben-muessen/)-compatible one from https://github.com/oss-review-toolkit/ort/pull/5518?
