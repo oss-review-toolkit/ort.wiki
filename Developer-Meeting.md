@@ -37,6 +37,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 - Let's talk about Excel reporters
   - Do we still need the original [ExcelReporter](https://github.com/oss-review-toolkit/ort/blob/main/reporter/src/main/kotlin/reporters/ExcelReporter.kt)?
   - If only "some" Excel report is needed (the original Excel format was "made up" after all), can we replace it with the [AOSD](https://www.deutscheranwaltspiegel.de/disputeresolution/geschaeftsgeheimnis/in-a-nutshell-alles-was-fuehrende-inhouse-litigators-im-blick-haben-muessen/)-compatible one from https://github.com/oss-review-toolkit/ort/pull/5518?
+    - First investigate if there is a JSON -> Excel converter (maybe Panda) that could fulfill the same purpose, and convert an ORT analyer result in JSON format or the evaluated model format to the Excel format that AOSD expects.
 - Discuss the [draft](https://github.com/oss-review-toolkit/ort/pull/5719) to refactor `CuratedPackage`.
   - Ultimately, we should reorganize what we currently call "curations" / "package configurations" into "metadata corrections" / "legal conclusions".
 - How to deal with ORT's [ever expanding scope](https://github.com/oss-review-toolkit/ort/issues/5629#issuecomment-1203533267) for [very specific use-cases](https://github.com/oss-review-toolkit/ort/pull/5679#discussion_r954608799)?
