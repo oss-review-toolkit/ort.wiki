@@ -27,6 +27,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 #### 2022-09-08
 
+- [Recently merged PRs](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2022-09-01..2022-09-07+label%3A"release+notes").
 - Discuss the [draft](https://github.com/oss-review-toolkit/ort/pull/5719) to refactor `CuratedPackage`.
   - Ultimately, we should reorganize what we currently call "curations" / "package configurations" into "metadata corrections" / "legal conclusions".
 - How to deal with ORT's [ever expanding scope](https://github.com/oss-review-toolkit/ort/issues/5629#issuecomment-1203533267) for [very specific use-cases](https://github.com/oss-review-toolkit/ort/pull/5679#discussion_r954608799)?
