@@ -28,16 +28,18 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 #### 2022-09-08
 
 - [Recently merged PRs](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2022-09-01..2022-09-07+label%3A"release+notes").
+- Update on https://github.com/oss-review-toolkit/ort/pull/4746 by @heliocastro  and @tsteenbe
 - Discuss the [draft](https://github.com/oss-review-toolkit/ort/pull/5719) to refactor `CuratedPackage`.
   - Ultimately, we should reorganize what we currently call "curations" / "package configurations" into "metadata corrections" / "legal conclusions".
 - How to deal with ORT's [ever expanding scope](https://github.com/oss-review-toolkit/ort/issues/5629#issuecomment-1203533267) for [very specific use-cases](https://github.com/oss-review-toolkit/ort/pull/5679#discussion_r954608799)?
 - Discuss making [arbitrary file checks on the project's source tree in the evaluator](https://github.com/oss-review-toolkit/ort/pull/5679).
 
+
 #### 2022-09-01
 
 - [Recently merged PRs](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2022-08-25..2022-08-31+label%3A"release+notes").
 - Update on publishing Docker image 
-  - @nicorikken  @heliocastro  and @tsteenbe are working on creating a ORT "sources" image e.g. the complete corresponding source code to satisfy open source license obligations.
+  - @nicorikken  @heliocastro and @tsteenbe are working on creating a ORT "sources" image e.g. the complete corresponding source code to satisfy open source license obligations.
   - We are currently meeting on a weekly basis directly after ORT dev meeting
   - Our work is using https://github.com/oss-review-toolkit/ort/pull/4746 as a base
   - @marcelbochtler and @mnonnenmacher we hereby notifying Bosch of our intent to merge as agreed in earlier ORT dev meeting - please prepare Bosch infrastructure to use DockerFile from docker/legacy/Dockerfile if you wish to continue using the old image
