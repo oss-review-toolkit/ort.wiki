@@ -5,7 +5,7 @@ This is a lose (ever growing) collection of commercial tools that (partly) fulfi
 | Tool (alphabetical order) | Comment |
 | ------------------------- | ------- |
 | [Black Duck SCA] | [Supports](https://community.synopsys.com/s/article/what-are-the-differences-between-build-detectors-and-buildless-detectors-in-Detect) both "build detectors" and "buildless detectors". |
-| [BlackBerry Jarvis] | Seems to be based on [Cybellum]. |
+| [BlackBerry Jarvis] | Software composition analysis and security testing for embedded systems. |
 | [Cybellum] | |
 | [Debricked] | Uses [SCANOSS] for snippet scanning. |
 | [FOSSA] | |
