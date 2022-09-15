@@ -32,6 +32,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 - Upcoming removal of the legancy scanner infrastructure, see https://github.com/oss-review-toolkit/ort/pull/5799.
   - [Change](https://github.com/oss-review-toolkit/ort/pull/5797#discussion_r971627107) the `PackageScannerWrapper` interface?
 - Discuss the changed scope of https://github.com/oss-review-toolkit/ort/pull/5719.
+- Request from @porsche-rishisaxena to hightlight which packages have curarions (and which ones) in the web app reporter
 
 #### 2022-09-08
 
@@ -40,6 +41,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 - Discuss the [draft](https://github.com/oss-review-toolkit/ort/pull/5719) to refactor `CuratedPackage`.
   - Ultimately, we should reorganize what we currently call "curations" / "package configurations" into "metadata corrections" / "legal conclusions".
 - Discuss making [arbitrary file checks on the project's source tree in the evaluator](https://github.com/oss-review-toolkit/ort/pull/5679).
+  - Semi-related: https://github.com/oss-review-toolkit/ort/issues/1894
 
 #### 2022-09-01
 
