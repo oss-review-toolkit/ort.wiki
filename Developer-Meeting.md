@@ -30,6 +30,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 - [Recently merged PRs](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2022-09-08..2022-09-14+label%3A"release+notes").
 - Upcoming removal of the legancy scanner infrastructure, see https://github.com/oss-review-toolkit/ort/pull/5799.
+  - [Change](https://github.com/oss-review-toolkit/ort/pull/5797#discussion_r971627107) the `PackageScannerWrapper` interface?
 - Discuss the changed scope of https://github.com/oss-review-toolkit/ort/pull/5719.
 
 #### 2022-09-08
