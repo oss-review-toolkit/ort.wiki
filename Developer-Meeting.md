@@ -57,7 +57,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
   - If only "some" Excel report is needed (the original Excel format was "made up" after all), can we replace it with the [AOSD](https://www.deutscheranwaltspiegel.de/disputeresolution/geschaeftsgeheimnis/in-a-nutshell-alles-was-fuehrende-inhouse-litigators-im-blick-haben-muessen/)-compatible one from https://github.com/oss-review-toolkit/ort/pull/5518?
     - First investigate if there is a JSON -> Excel converter (maybe [Pandas](https://pandas.pydata.org/), [Dasel](https://dasel.tomwright.me/)) that could fulfill the same purpose, and convert an ORT analyer result in JSON format or the evaluated model format to the Excel format that AOSD expects.
 
-#### 2022-08-25 (next meeting after summer break)
+#### 2022-08-25 (first meeting after summer break)
 
 - [Recently merged PRs](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2022-07-28..2022-08-24+label%3A"release+notes").
 - Ask the SW360 community (@heliocastro) about a [milestone release for its client library](https://github.com/oss-review-toolkit/ort/issues/5641)
