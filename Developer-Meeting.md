@@ -17,6 +17,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 - Pull Requests
   - Merging [Update Dockerfile to use multi-stage builds](https://github.com/oss-review-toolkit/ort/pull/4746) (@heliocastro).
   - Replace license URLs with SWH content hashes (@sschuberth, https://github.com/oss-review-toolkit/ort/pull/5259).
+- How to deal with ORT's [ever expanding scope](https://github.com/oss-review-toolkit/ort/issues/5629#issuecomment-1203533267) for [very specific use-cases](https://github.com/oss-review-toolkit/ort/pull/5679#discussion_r954608799)?
 
 ### Meeting minutes
 
@@ -25,15 +26,18 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 - HERE gives demo about their ORT process and technical implementation.
 - EPAM will give a demo about `orthw`.
 
+#### 2022-09-15
+
+- [Recently merged PRs](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2022-09-08..2022-09-14+label%3A"release+notes").
+- Upcoming removal of the legancy scanner infrastructure, see https://github.com/oss-review-toolkit/ort/pull/5799.
+
 #### 2022-09-08
 
 - [Recently merged PRs](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2022-09-01..2022-09-07+label%3A"release+notes").
 - Update on https://github.com/oss-review-toolkit/ort/pull/4746 by @heliocastro  and @tsteenbe
 - Discuss the [draft](https://github.com/oss-review-toolkit/ort/pull/5719) to refactor `CuratedPackage`.
   - Ultimately, we should reorganize what we currently call "curations" / "package configurations" into "metadata corrections" / "legal conclusions".
-- How to deal with ORT's [ever expanding scope](https://github.com/oss-review-toolkit/ort/issues/5629#issuecomment-1203533267) for [very specific use-cases](https://github.com/oss-review-toolkit/ort/pull/5679#discussion_r954608799)?
 - Discuss making [arbitrary file checks on the project's source tree in the evaluator](https://github.com/oss-review-toolkit/ort/pull/5679).
-
 
 #### 2022-09-01
 
