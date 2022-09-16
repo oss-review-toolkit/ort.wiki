@@ -18,6 +18,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
   - Merging [Update Dockerfile to use multi-stage builds](https://github.com/oss-review-toolkit/ort/pull/4746) (@heliocastro).
   - Replace license URLs with SWH content hashes (@sschuberth, https://github.com/oss-review-toolkit/ort/pull/5259).
 - How to deal with ORT's [ever expanding scope](https://github.com/oss-review-toolkit/ort/issues/5629#issuecomment-1203533267) for [very specific use-cases](https://github.com/oss-review-toolkit/ort/pull/5679#discussion_r954608799)?
+- How to deal with redundancy of ORT examples vs. 'ort-config'. In a previous ORT call we agreed on https://github.com/oss-review-toolkit/ort/issues/5701. Re-visit whether this is desired.
 
 ### Meeting minutes
 
