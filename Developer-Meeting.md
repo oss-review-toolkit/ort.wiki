@@ -31,6 +31,13 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 - [Recently merged PRs](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2022-09-15..2022-09-21+label%3A"release+notes").
 - Multi-stage Docker status
+  - @mnonnemacher will take over the PR to enhance commit messages.
+- Discussion about splitting out examples to ort-config
+  - When "disconnecting" examples from ORT core they might break due to ORT changes
+  - Proposal: Keep simplifed examples in ORT core, and "real world" examples in ort-config
+  - We don't want to have redundancy between examples from different locations
+  - Proposal: Move current (simple) examples in ORT core to funTests / assets only, have "real world" examples in ort-config
+  - Keep in mind that the `evaluator-rules` and `notifications` direct set up Gradle "wrapper projects" to get auto-comnpletion in ORT scripts
 
 #### 2022-09-15
 
