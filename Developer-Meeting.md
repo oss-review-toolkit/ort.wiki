@@ -30,6 +30,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 #### 2022-09-22
 
 - [Recently merged PRs](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2022-09-15..2022-09-21+label%3A"release+notes").
+- Multi-stage Docker status
 
 #### 2022-09-15
 
