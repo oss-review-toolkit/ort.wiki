@@ -323,7 +323,7 @@ The following action points
 - Talk about contributing guidelines in ORT
   - Idea: Enhance `CONTRIBUTING.md` by referring to good PR examples from ORT's own history
 
-#### 2022-05-26 (Skipped)
+#### 2022-05-26 (skipped)
 
 - *Meeting was skipped due to a German holiday.*
 
@@ -702,7 +702,7 @@ The following action points
 - Configure the mapping of authors (https://github.com/oss-review-toolkit/ort/issues/4314, @sschuberth)
   - Basic agreement on the feature, need to configure applicable licenses.
 
-#### 2021-07-22 (Skipped)
+#### 2021-07-22 (skipped)
 
 - *Meeting was skipped due to vacation time.*
 
@@ -821,7 +821,7 @@ The following action points
   - Rename `declaredAuthors` field to `authors` and put it between `purl` and `declaredLicense`.
   - @fviernau will do follow-up PR to remove `declaredLicenses` from `PackageCurationData` as `declaredLicensesMapping` is sufficient.
 
-#### 2021-02-04 (First meeting ever)
+#### 2021-02-04 (first meeting ever)
 
 - Bosch topics:
   - Agreed to address [curating copyright holders](https://github.com/oss-review-toolkit/ort/issues/3400) for now via `PackageCurationData`, which means we need to start capturing author information from package managers.
