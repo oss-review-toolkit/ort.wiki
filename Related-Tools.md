@@ -34,6 +34,7 @@ This is a lose (ever growing) collection of Open Source tools that (partly) fulf
 | [Component Detection] | | [Dependency Analysis](https://github.com/microsoft/component-detection/blob/main/docs/feature-overview.md) |
 | [Dependency-Check] | Part of [OWASP](https://owasp.org/), [companion to Dependency-Track](https://docs.dependencytrack.org/odt-odc-comparison/).| [Dependency Analysis](https://github.com/jeremylong/DependencyCheck/tree/main/core/src/main/java/org/owasp/dependencycheck/analyzer) |
 | [FOSSA-CLI] / [Spectrometer] | Powers FOSSA. | [Dependency Analysis](https://github.com/fossas/fossa-cli/tree/4e6cced/analyzers) (also see [language strategies](https://github.com/fossas/spectrometer/tree/0ee7ea1/docs/references/strategies/languages) and [supported languages](https://docs.fossa.com/docs/supported-languages)) |
+| [FOSSLight Hub] | Originally created by LG Electronics. | [Dependency Analysis](https://github.com/fosslight/fosslight_dependency_scanner), [License Scanning](https://github.com/fosslight/fosslight_source_scanner) |
 | [it-depends] | | Dependency Analysis, Vulnerability Reporting |
 | [LicenseFinder] | Powers by default [GitLab's license management]. | [Dependency Analysis](https://github.com/pivotal/LicenseFinder/tree/02f925d/lib/license_finder/package_managers), [License Scanning](https://github.com/pivotal/LicenseFinder/tree/4dda5bc/lib/license_finder/license) |
 | [ScanCode] | ORT's default scanner. | [License Scanning](https://github.com/nexB/scancode-toolkit) |
@@ -44,9 +45,10 @@ This is a lose (ever growing) collection of Open Source tools that (partly) fulf
 
 [Bibliothecary]: https://github.com/librariesio/bibliothecary/
 [Black Duck Hub Detect]: https://github.com/blackducksoftware/hub-detect/tree/41bc385/src/main/groovy/com/blackducksoftware/integration/hub/detect/bomtool/
-[Component Detection]: https://github.com/microsoft/component-detection
-[Dependency-Check]: https://github.com/jeremylong/DependencyCheck
+[Component Detection]: https://github.com/microsoft/component-detection/
+[Dependency-Check]: https://github.com/jeremylong/DependencyCheck/
 [FOSSA-CLI]: https://github.com/fossas/fossa-cli/
+[FOSSLight Hub]: https://github.com/fosslight/fosslight/
 [GitLab's license management]: https://docs.gitlab.com/ee/user/compliance/license_compliance/
 [it-depends]: https://github.com/trailofbits/it-depends/
 [LicenseFinder]: https://github.com/pivotal/LicenseFinder/
