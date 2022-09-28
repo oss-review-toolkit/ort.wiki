@@ -28,6 +28,10 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 - EPAM will give a demo about `orthw`.
   - Will not happen before current PRs on path exclude generation are all merged. Not sure how long this will take.
 
+#### 2022-09-29
+
+- Find a better name for the project ['ort-config/tools/curations'](https://github.com/oss-review-toolkit/ort-config/tree/main/tools/curations). Motivation: Existing Gradle tasks cover more than curations.
+
 #### 2022-09-22
 
 - [Recently merged PRs](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2022-09-15..2022-09-21+label%3A"release+notes").
