@@ -30,7 +30,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 #### 2022-09-29
 
-- Find a better name for the project ['ort-config/tools/curations'](https://github.com/oss-review-toolkit/ort-config/tree/main/tools/curations). Motivation: Existing Gradle tasks cover more than curations.
+- Find a better name for the project ['ort-config/tools/curations'](https://github.com/oss-review-toolkit/ort-config/tree/main/tools/curations). Motivation: Existing Gradle tasks cover more than curations and new tasks inbound, see https://github.com/oss-review-toolkit/ort-config/issues/59 @fviernau. 
 
 #### 2022-09-22
 
