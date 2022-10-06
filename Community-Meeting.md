@@ -39,7 +39,9 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
     - Kotlin Core Developer Meeting
   - Proposed new meetings:
     - ORT Community Meeting (regular former "ORT Developer Meeting", deal with more specific topics towards the end)
+      - Agreed on the renaming
     - ORT Drop-in Hours (irregular, for users from different time zones that want to join the community)
+      - @tsteenbe will do shout-out on Social Media to figure out which hours we need
     - TSC Meeting (irregular, about every 1-2 month)
     - Kotlin Core Developer Meeting (regular, once a week)
 
