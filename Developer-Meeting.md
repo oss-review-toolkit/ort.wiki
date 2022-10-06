@@ -32,6 +32,16 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 - [Recently merged PRs](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2022-09-29..2022-10-05+label%3A"release+notes").
 - [Experimental scanner](https://github.com/oss-review-toolkit/ort/pull/5799) will be merged later today
+- Discussion about renaming the "ORT Developer Meeting" to something less developer-specific, as attendees are not exclusively developers
+  - Currently exsiting meetings:
+    - ORT Developer Meeting
+    - TSC Meeting
+    - Kotlin Core Developer Meeting
+  - Proposed new meetings:
+    - ORT Community Meeting (regular former "ORT Developer Meeting", deal with more specific topics towards the end)
+    - ORT Drop-in Hours (irregular, for users from different time zones that want to join the community)
+    - TSC Meeting (irregular, about every 1-2 month)
+    - Kotlin Core Developer Meeting (regular, once a week)
 
 #### 2022-09-29
 
