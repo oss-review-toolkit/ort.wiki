@@ -31,6 +31,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 #### 2022-10-06
 
 - [Recently merged PRs](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2022-09-29..2022-10-05+label%3A"release+notes").
+- [Experimental scanner](https://github.com/oss-review-toolkit/ort/pull/5799) will be merged later today
 
 #### 2022-09-29
 
