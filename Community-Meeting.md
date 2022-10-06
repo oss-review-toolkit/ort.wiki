@@ -44,6 +44,8 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
       - @tsteenbe will do shout-out on Social Media to figure out which hours we need
     - TSC Meeting (irregular, about every 1-2 month)
     - Kotlin Core Developer Meeting (regular, once a week)
+  - @mnonnenmacher will create a new Teams invite to rename the ORT Developer Meeting to the ORT Community Meeting
+  - Probably need to look at alternatives to Teams again, @tsteenbe already has a Jitsi channel
 
 #### 2022-09-29
 
