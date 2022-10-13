@@ -29,6 +29,9 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 #### 2022-10-13
 
 - [Recently merged PRs](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2022-10-06..2022-10-12+label%3A"release+notes").
+- Quick discussion about how to provide pip-related configuration (e.g. credentials for private package registries) with the new Dockerfile.
+  -> Make sure to use a login shell.
+- Closing early due to no more open topics.
 
 #### 2022-10-06
 
