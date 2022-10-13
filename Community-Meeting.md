@@ -15,10 +15,8 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
   - `PackageConfiguration` naming (also see the similar https://github.com/oss-review-toolkit/ort/issues/4466, @sschuberth)
   - Agree on and document the different license types that ORT deals with, and describe workflows to explain which license to curate when. Also see [this draft PR](https://github.com/oss-review-toolkit/ort/pull/3623). (@sschuberth)
 - Pull Requests
-  - Merging [Update Dockerfile to use multi-stage builds](https://github.com/oss-review-toolkit/ort/pull/4746) (@heliocastro).
   - Replace license URLs with SWH content hashes (@sschuberth, https://github.com/oss-review-toolkit/ort/pull/5259).
 - How to deal with ORT's [ever expanding scope](https://github.com/oss-review-toolkit/ort/issues/5629#issuecomment-1203533267) for [very specific use-cases](https://github.com/oss-review-toolkit/ort/pull/5679#discussion_r954608799)?
-- How to deal with redundancy of ORT examples vs. 'ort-config'. In a previous ORT call we agreed on https://github.com/oss-review-toolkit/ort/issues/5701. Re-visit whether this is desired.
 
 ### Meeting minutes
 
@@ -27,6 +25,10 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 - HERE gives demo about their ORT process and technical implementation.
 - EPAM will give a demo about `orthw`.
   - Will not happen before current PRs on path exclude generation are all merged. Not sure how long this will take.
+
+#### 2022-10-13
+
+- [Recently merged PRs](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2022-10-06..2022-10-12+label%3A"release+notes").
 
 #### 2022-10-06
 
