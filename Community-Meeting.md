@@ -29,8 +29,11 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 #### 2022-10-20
 
 - [Recently merged PRs](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2022-10-13..2022-10-19+label%3A"release+notes").
+  - Update from @mnonnenmacher about `python-inspector` state; unfortunately no successful real-life project analysis yet, still open issues
 - Filtering of environment variables: https://github.com/oss-review-toolkit/ort/issues/5973
+  - Agreement on the general feature. Discussed details about what should be the default environment, and whether includes and / or excludes should be used. @oheger-bosch will update the issue with the current proposal.
 - "Skip excludes" for the analyzer: https://github.com/oss-review-toolkit/ort/issues/5968
+  - Agreement on the general feature. However, an (important) side-discussion arose about which (if any) semantics are attached to excludes: Does excluding something always imply that it's not distributed? Will have a core developer meeting about that.
 - ScanCode messing with Umlauts in Copyrights: https://github.com/nexB/scancode-toolkit/issues/1566
 
 #### 2022-10-13
