@@ -30,6 +30,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 - [Recently merged PRs](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2022-10-13..2022-10-19+label%3A"release+notes").
 - Filtering of environment variables: https://github.com/oss-review-toolkit/ort/issues/5973
+- "Skip excludes" for the analyzer: https://github.com/oss-review-toolkit/ort/issues/5968
 
 #### 2022-10-13
 
