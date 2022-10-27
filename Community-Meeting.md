@@ -29,6 +29,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 #### 2022-10-27
 
 - [Recently merged PRs](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2022-10-20..2022-10-26+label%3A"release+notes").
+- Make [`determineParts`](https://github.com/oss-review-toolkit/ort/blob/ea6d9d9ceadde4d88b5e25940d51b849c63a5b48/utils/ort/src/main/kotlin/CopyrightStatementsProcessor.kt#L90) (and the `Parts` class) public (Porsche is interested)
 
 #### 2022-10-20
 
