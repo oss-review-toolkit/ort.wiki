@@ -32,6 +32,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 - Please test the JGit / MINA SSH migration: https://github.com/oss-review-toolkit/ort/pull/6030
 - Nico gives update on CI-related work. General goal is to make ORT easy to use in CI. Topics include:
   - Publishing a compliant Docker image
+    - Also see https://github.com/oss-review-toolkit/ort-ci-github-action/pkgs/container/ort-base
   - Improving the GitLab integration
   - Come up with an official GitHub action
   - Share common building blocks across CI systems via some sort of API
