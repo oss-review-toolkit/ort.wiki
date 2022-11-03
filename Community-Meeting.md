@@ -30,7 +30,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 - [Recently merged PRs](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2022-10-27..2022-11-02+label%3A"release+notes").
 - Please test the JGit / MINA SSH migration: https://github.com/oss-review-toolkit/ort/pull/6030
-- Nico gives update on CI-related work. General goal is to make ORT easy to use in CI. Topics include:
+- @nicorikken gives update on CI-related work. General goal is to make ORT easy to use in CI. Topics include:
   - Publishing a compliant Docker image; also see
     - https://github.com/oss-review-toolkit/ort-ci-github-action/pkgs/container/ort-base
     - https://github.com/alliander-opensource/ort-container/
@@ -38,7 +38,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
   - Come up with an official GitHub action
   - Share common building blocks across CI systems via some sort of API
   - Credential management
-- Max gives a status update on the Opossum reporter; it still works and is in use
+- @maxhbr gives a status update on the Opossum reporter; it still works and is in use :grin:
 
 #### 2022-10-27
 
