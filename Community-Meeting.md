@@ -27,8 +27,15 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
   - Will not happen before current PRs on path exclude generation are all merged. Not sure how long this will take.
 
 #### 2022-11-03
+
 - [Recently merged PRs](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2022-10-27..2022-11-02+label%3A"release+notes").
 - Please test the JGit / MINA SSH migration: https://github.com/oss-review-toolkit/ort/pull/6030
+- Nico gives update on CI-related work. General goal is to make ORT easy to use in CI. Topics include:
+  - Publishing a compliant Docker image
+  - Improving the GitLab integration
+  - Come up with an official GitHub action
+  - Share common building blocks across CI systems via some sort of API
+  - Credential management
 
 #### 2022-10-27
 
