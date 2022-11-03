@@ -36,6 +36,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
   - Come up with an official GitHub action
   - Share common building blocks across CI systems via some sort of API
   - Credential management
+- Max gives a status update on the Opossum reporter; it still works and is in use
 
 #### 2022-10-27
 
