@@ -9,10 +9,10 @@ This page hosts the agenda of Kotlin / deeply technical topics to be discussed b
 #### 2022-11-07
 
 - Ok to merge https://github.com/oss-review-toolkit/ort/pull/6030?
-  -> Yes
+  - Yes
 - Poll about [handling Copyright statements without owner as unprocessed](https://github.com/oss-review-toolkit/ort/pull/6022/commits/c2a0c198e2f6252194f7d0b5130b400ee5b547d8).
-  -> Clarify how Copyright statements without owners should legally be handled.
+  - Clarify how Copyright statements without owners should legally be handled.
 - Warn if no `provenanceStorage` is configured?
-  -> Maybe also warn / hint about local storages in general?
+  - Maybe also warn / hint about local storages in general?
 - More reviews from Bosch side needed.
-  -> Noted.
+  - Noted.
