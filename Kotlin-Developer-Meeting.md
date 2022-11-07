@@ -2,8 +2,11 @@ This page hosts the agenda of Kotlin topics to be discussed by the core develope
 
 ### Topics
 
-- Avoid the need for something like https://github.com/oss-review-toolkit/ort/pull/5996 by implementing this as post-processing for all package managers
+- Avoid the need to individually [filter out blank licenses](https://github.com/oss-review-toolkit/ort/pull/5996) or [blank authors](https://github.com/oss-review-toolkit/ort/pull/6039) by implementing this as post-processing for all package managers.
 
 ### Meeting Minutes
 
-#### 2022-MM-DD (planned)
+#### 2022-11-07
+
+- Ok to merge https://github.com/oss-review-toolkit/ort/pull/6030?
+- More reviews from Bosch side needed.
