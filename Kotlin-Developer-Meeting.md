@@ -1,4 +1,4 @@
-This page hosts the agenda of Kotlin / deeply technical topics to be discussed by the core developers in a smaller round than the [Community Meeting](https://github.com/oss-review-toolkit/ort/wiki/Community-Meeting).
+This page hosts the agenda of Kotlin / deeply technical topics to be discussed by the core developers in a smaller round than the [Community Meeting](https://github.com/oss-review-toolkit/ort/wiki/Community-Meeting). If you want to contribute and have concrete technical questions, please ping us on Slack to get invited.
 
 ### Topics
 
