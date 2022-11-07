@@ -9,4 +9,5 @@ This page hosts the agenda of Kotlin topics to be discussed by the core develope
 #### 2022-11-07
 
 - Ok to merge https://github.com/oss-review-toolkit/ort/pull/6030?
+- Poll about [handling Copyright statements without owner as unprocessed](https://github.com/oss-review-toolkit/ort/pull/6022/commits/c2a0c198e2f6252194f7d0b5130b400ee5b547d8).
 - More reviews from Bosch side needed.
