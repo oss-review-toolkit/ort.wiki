@@ -30,6 +30,9 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 - [Recently merged PRs](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2022-11-03..2022-11-09+label%3A"release+notes").
 - https://public.vulnerablecode.io/ is live now 🎉 
+- Update from @heliocastro about https://github.com/oss-review-toolkit/ort/pull/6053
+  - Runs "natively" on Apple M1 except for ScanCode
+- [act](https://github.com/nektos/act), a tool to run GitHub workflow locally, [still does not support caching actions](https://github.com/nektos/act/issues/989) (which was the original reason to take [Batect](https://github.com/batect/batect) into use)
 
 #### 2022-11-03
 
