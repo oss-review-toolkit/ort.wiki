@@ -29,6 +29,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 #### 2022-11-10
 
 - [Recently merged PRs](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2022-11-03..2022-11-09+label%3A"release+notes").
+- https://public.vulnerablecode.io/ is live now 🎉 
 
 #### 2022-11-03
 
