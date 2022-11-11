@@ -27,6 +27,8 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
   - Will not happen before current PRs on path exclude generation are all merged. Not sure how long this will take.
 
 #### 2022-11-17
+
+- [Recently merged PRs](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2022-11-10..2022-11-16+label%3A"release+notes").
 - [Possibility to exclude paths / files within a project from a scan](https://github.com/oss-review-toolkit/ort/issues/5018)
 
 #### 2022-11-10
