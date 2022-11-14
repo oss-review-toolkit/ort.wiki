@@ -6,11 +6,15 @@ This page hosts the agenda of Kotlin / deeply technical topics to be discussed b
 
 ### Meeting Minutes
 
+#### 2022-11-21
+
+- Should we do [extract conventional namespaces for NuGet](https://github.com/oss-review-toolkit/ort/pull/6046)?
+- Separate applying curations from analysis / apply curations for all package managers after all analyses finished
+
 #### 2022-11-14
 
 - Discuss how [dependency injection with Koin](https://github.com/oss-review-toolkit/ort/pull/6037) looks like
   - Should we share all of `OrtConfiguration` or only / also tool-specific config classes?
-- Should we do [extract conventional namespaces for NuGet](https://github.com/oss-review-toolkit/ort/pull/6046)?
 
 #### 2022-11-07
 
