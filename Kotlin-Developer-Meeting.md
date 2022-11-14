@@ -6,6 +6,11 @@ This page hosts the agenda of Kotlin / deeply technical topics to be discussed b
 
 ### Meeting Minutes
 
+#### 2022-11-14
+
+- Discuss how [dependency injection with Koin](https://github.com/oss-review-toolkit/ort/pull/6037) looks like
+- Should we do [extract conventional namespaces for NuGet](https://github.com/oss-review-toolkit/ort/pull/6046)?
+
 #### 2022-11-07
 
 - Ok to merge https://github.com/oss-review-toolkit/ort/pull/6030?
