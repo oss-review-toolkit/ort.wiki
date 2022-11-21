@@ -6,10 +6,14 @@ This page hosts the agenda of Kotlin / deeply technical topics to be discussed b
 
 ### Meeting Minutes
 
+#### 2022-11-28
+
+- Separate applying curations from analysis / apply curations for all package managers after all analyses finished
+
 #### 2022-11-21
 
 - Should we do [extract conventional namespaces for NuGet](https://github.com/oss-review-toolkit/ort/pull/6046)?
-- Separate applying curations from analysis / apply curations for all package managers after all analyses finished
+  -> Tendency yes, but probably use al but last component for namespace.
 
 #### 2022-11-14
 
