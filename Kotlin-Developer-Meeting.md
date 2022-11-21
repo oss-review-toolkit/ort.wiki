@@ -9,6 +9,9 @@ This page hosts the agenda of Kotlin / deeply technical topics to be discussed b
 #### 2022-11-28
 
 - Separate applying curations from analysis / apply curations for all package managers after all analyses finished
+- Release strategy
+  - Review @sschuberth's findings for automated releases.
+  - Decide for a module that can be moved to an independent repository for testing release automation.
 
 #### 2022-11-21
 
