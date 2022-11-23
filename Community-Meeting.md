@@ -26,6 +26,13 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 - EPAM will give a demo about `orthw`.
   - Will not happen before current PRs on path exclude generation are all merged. Not sure how long this will take.
 
+#### 2022-11-24
+
+- [Recently merged PRs](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2022-11-17..2022-11-23+label%3A"release+notes").
+- Declared license mappings: Only take 100% undisputable ones?
+  - https://github.com/oss-review-toolkit/ort/pull/3960
+  - https://github.com/oss-review-toolkit/ort/pull/5127
+
 #### 2022-11-17
 
 - [Recently merged PRs](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2022-11-10..2022-11-16+label%3A"release+notes").
