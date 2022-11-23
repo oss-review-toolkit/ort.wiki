@@ -29,7 +29,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 #### 2022-11-24
 
 - [Recently merged PRs](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2022-11-17..2022-11-23+label%3A"release+notes").
-- Declared license mappings: Only take 100% undisputable ones?
+- Declared license mappings: Only take 100% indisputable ones?
   - https://github.com/oss-review-toolkit/ort/pull/3960
   - https://github.com/oss-review-toolkit/ort/pull/5127
 
