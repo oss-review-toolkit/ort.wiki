@@ -32,6 +32,12 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 - Declared license mappings: Only take 100% indisputable ones?
   - https://github.com/oss-review-toolkit/ort/pull/3960
   - https://github.com/oss-review-toolkit/ort/pull/5127
+  - Conclusions:
+    - Aim to only have 100% unambiguous mappings
+    - Make exceptions only for cases where we are very certain that a specific version of a license is meant (despite it being mentioned explicitly), e.g. because other versions of that license existed only for a very short period of time (e.g. Apache-1.0, LGPL-2.0-only)
+      - All exceptions need to come with comments in the YAML file
+      - If the version is missing in the declared license, usually map to `-only`, unless the license itself defines that omission of a version means "or later"
+    - Package-specific mappings should be added as package curations with declared license mappings to the `ort-config` repository
 
 #### 2022-11-17
 
