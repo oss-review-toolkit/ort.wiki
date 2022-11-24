@@ -38,6 +38,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
       - All exceptions need to come with comments in the YAML file
       - If the version is missing in the declared license, usually map to `-only`, unless the license itself defines that omission of a version means "or later"
     - Package-specific mappings should be added as package curations with declared license mappings to the `ort-config` repository
+    - Propopsal: Create an new initial PR that just separates existing entries into sections, one for 100% unambiguous mapping, and others (for both declared license and simple mappings)
 
 #### 2022-11-17
 
