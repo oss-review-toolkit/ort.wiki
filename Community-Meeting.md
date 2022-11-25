@@ -26,6 +26,10 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 - EPAM will give a demo about `orthw`.
   - Will not happen before current PRs on path exclude generation are all merged. Not sure how long this will take.
 
+#### 2022-12-01
+
+- Show number of resolved vulnerabilities in web app report (https://github.com/oss-review-toolkit/ort/issues/5335).
+
 #### 2022-11-24
 
 - [Recently merged PRs](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2022-11-17..2022-11-23+label%3A"release+notes").
