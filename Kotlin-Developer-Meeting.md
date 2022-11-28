@@ -12,6 +12,8 @@ This page hosts the agenda of Kotlin / deeply technical topics to be discussed b
 - Release strategy
   - Review @sschuberth's findings for automated releases.
   - Decide for a module that can be moved to an independent repository for testing release automation.
+    - Let's use https://github.com/oss-review-toolkit/ort/tree/main/clients/scanoss
+    - Use [dependency substitution to substitute an external module dependency with a project dependency](https://docs.gradle.org/current/userguide/resolution_rules.html#sub:module_to_project_substitution)
 
 #### 2022-11-21
 
