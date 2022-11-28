@@ -1,9 +1,5 @@
 This page hosts the agenda of Kotlin / deeply technical topics to be discussed by the core developers in a smaller round than the [Community Meeting](https://github.com/oss-review-toolkit/ort/wiki/Community-Meeting). If you want to contribute and have concrete technical questions, please ping us on [Slack](https://join.slack.com/t/ort-talk/shared_invite/zt-1c7yi4sj6-mk7R1fAa6ZdW5MQ6DfAVRg) to get invited to the meeting.
 
-### Topics
-
-- Avoid the need to individually [filter out blank licenses](https://github.com/oss-review-toolkit/ort/pull/5996) or [blank authors](https://github.com/oss-review-toolkit/ort/pull/6039) by implementing this as post-processing for all package managers.
-
 ### Meeting Minutes
 
 #### Future
@@ -11,6 +7,7 @@ This page hosts the agenda of Kotlin / deeply technical topics to be discussed b
 - Separate applying curations from analysis / apply curations for all package managers after all analyses finished
 - Release strategy
   - Review @sschuberth's findings for automated releases.
+- Avoid the need to individually [filter out blank licenses](https://github.com/oss-review-toolkit/ort/pull/5996) or [blank authors](https://github.com/oss-review-toolkit/ort/pull/6039) by implementing this as post-processing for all package managers.
 
 #### 2022-11-28
 
