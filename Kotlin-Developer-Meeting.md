@@ -8,11 +8,13 @@ This page hosts the agenda of Kotlin / deeply technical topics to be discussed b
 
 #### Future
 
-#### 2022-11-28
-
 - Separate applying curations from analysis / apply curations for all package managers after all analyses finished
 - Release strategy
   - Review @sschuberth's findings for automated releases.
+
+#### 2022-11-28
+
+- Release strategy
   - Decide for a module that can be moved to an independent repository for testing release automation.
     - Let's use https://github.com/oss-review-toolkit/ort/tree/main/clients/scanoss
     - Use [dependency substitution to substitute an external module dependency with a project dependency](https://docs.gradle.org/current/userguide/resolution_rules.html#sub:module_to_project_substitution)
