@@ -4,8 +4,13 @@ An important goal of these meetings is to share and align on the ideas for the f
 
 To shape these meetings efficient, the aim is to have an agenda before each meeting, and stick to the agenda topics before discussing anything else. In general, for support questions please prefer to reach out to the [ORT community on Slack](https://join.slack.com/t/ort-talk/shared_invite/zt-1c7yi4sj6-mk7R1fAa6ZdW5MQ6DfAVRg).
 
-### Topics
+### Meeting Minutes
 
+#### Future
+
+- HERE gives demo about their ORT process and technical implementation.
+- EPAM will give a demo about `orthw`.
+  - Will not happen before current PRs on path exclude generation are all merged. Not sure how long this will take.
 - Issues
   - Switch to OSADL's base images? (https://github.com/oss-review-toolkit/ort/issues/2441#issuecomment-940092980, @sschuberth)
 - ORT curations
@@ -17,14 +22,6 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 - Pull Requests
   - Replace license URLs with SWH content hashes (@sschuberth, https://github.com/oss-review-toolkit/ort/pull/5259).
 - How to deal with ORT's [ever expanding scope](https://github.com/oss-review-toolkit/ort/issues/5629#issuecomment-1203533267) for [very specific use-cases](https://github.com/oss-review-toolkit/ort/pull/5679#discussion_r954608799)?
-
-### Meeting minutes
-
-#### 2022-MM-DD (planned)
-
-- HERE gives demo about their ORT process and technical implementation.
-- EPAM will give a demo about `orthw`.
-  - Will not happen before current PRs on path exclude generation are all merged. Not sure how long this will take.
 
 #### 2022-12-01
 
