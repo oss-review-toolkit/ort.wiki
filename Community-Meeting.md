@@ -28,6 +28,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 - [Weekly Release Notes](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2022-11-24..2022-11-30+label%3A"release+notes").
 - Show number of resolved vulnerabilities in web app report (https://github.com/oss-review-toolkit/ort/issues/5335).
 - Remove bootstrapping of scanners (see [this](https://github.com/oss-review-toolkit/ort/pull/6106#discussion_r1034999219) for some context)
+- Update on GitHub Action for ORT @tsteenbe
 
 #### 2022-11-24
 
