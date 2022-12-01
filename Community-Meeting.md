@@ -27,8 +27,14 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 - [Weekly Release Notes](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2022-11-24..2022-11-30+label%3A"release+notes").
 - Show number of [resolved vulnerabilities in web-app report](https://github.com/oss-review-toolkit/ort/issues/5335) (@mnonnenmacher).
+  - Discussion about whether we should keep the feature to resolve vulnerabilities independently of rule violations at all
+    - Yes, because
+      - people might use ORT without the evaluator
+      - want to have a way to resolve unapplicable vulnerabilities even if they don't trigger rule violations
 - Remove bootstrapping of scanners (see [this](https://github.com/oss-review-toolkit/ort/pull/6106#discussion_r1034999219) for some context, @sschuberth)
+  - Let's do it. For running funTests, scanners need to be either installed on the GitHub action runner, or in the Docker image and also *scanner* funTests need to use Batect to run against the Docker image.
 - Update on [GitHub Action for ORT](https://github.com/oss-review-toolkit/ort/issues/3512) (@tsteenbe)
+  - It's [public](https://github.com/oss-review-toolkit/ort-ci-github-action) now
 
 #### 2022-11-24
 
