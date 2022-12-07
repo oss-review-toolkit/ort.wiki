@@ -23,6 +23,9 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
   - Replace license URLs with SWH content hashes (@sschuberth, https://github.com/oss-review-toolkit/ort/pull/5259).
 - How to deal with ORT's [ever expanding scope](https://github.com/oss-review-toolkit/ort/issues/5629#issuecomment-1203533267) for [very specific use-cases](https://github.com/oss-review-toolkit/ort/pull/5679#discussion_r954608799)?
 
+#### 2022-12-08
+- Status of Java 17 in ORT (@oheger-bosch)
+
 #### 2022-12-01
 
 - [Weekly Release Notes](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2022-11-24..2022-11-30+label%3A"release+notes").
