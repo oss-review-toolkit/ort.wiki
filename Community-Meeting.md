@@ -32,6 +32,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
     - Use custom Docker images
     - Tell the Gradle tooling API to use a different JDK than the one running ORT
     - Just try analyzing the project with a newer version of Gradle than specified in the wrapper
+    - Projects should be able to specific their required JDK via Gradle's toolchain mechanism
 
 #### 2022-12-01
 
