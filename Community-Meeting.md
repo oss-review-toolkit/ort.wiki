@@ -28,6 +28,10 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 - [Weekly Release Notes](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2022-12-01..2022-12-07+label%3A"release+notes").
 - Status of Java 17 in ORT (@oheger-bosch)
   - Also the revert at https://github.com/oss-review-toolkit/ort/pull/4948
+  - Ideas:
+    - Use custom Docker images
+    - Tell the Gradle tooling API to use a different JDK than the one running ORT
+    - Just try analyzing the project with a newer version of Gradle than specified in the wrapper
 
 #### 2022-12-01
 
