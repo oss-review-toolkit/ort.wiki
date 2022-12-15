@@ -36,6 +36,9 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 - Python analysis might be affected by `python-inspector` issues currently
   - https://github.com/nexB/python-inspector/issues/106
   - https://github.com/nexB/python-inspector/issues/105
+- Discussion about simplifying scan storage configuration
+  - We'd like to have a simpler way to switch between storages, e.g. in the context of the GitHub action
+  - Also see the ongoing work in https://github.com/oss-review-toolkit/ort/pull/5516
 
 #### 2022-12-08
 
