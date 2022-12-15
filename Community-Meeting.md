@@ -26,6 +26,12 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 #### 2022-12-15
 
 - [Weekly Release Notes](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2022-12-08..2022-12-14+label%3A"release+notes").
+- Discussion about Java 11 vs 17 again: Which should be the default in ORT Dockerfile?
+  - It works to use Docker build args to customize the base image.
+  - Agreement to use a build arg which default to Java 17.
+- Questions about ongoing Dockerfile changes
+  - Long term goal
+  - Caching issues
 
 #### 2022-12-08
 
