@@ -32,6 +32,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 - Questions about ongoing Dockerfile changes
   - Long term goal
   - Caching issues
+    - Also see experiments at https://github.com/oss-review-toolkit/ort/pull/5070
 
 #### 2022-12-08
 
