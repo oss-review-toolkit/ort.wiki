@@ -26,6 +26,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 #### 2023-01-05 (first meeting after holiday season)
 
 - [Weekly Release Notes](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2022-12-15..2023-01-04+label%3A"release+notes").
+- Listing of [Copyright statement "stubs"](https://github.com/oss-review-toolkit/ort/pull/6022) without a real holder.
 
 #### 2022-12-15 (last meeting before holiday season)
 
