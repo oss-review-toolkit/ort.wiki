@@ -11,7 +11,7 @@ This page hosts the agenda of Kotlin / deeply technical topics to be discussed b
 
 #### 2022-12-19
 
-- https://github.com/oss-review-toolkit/ort/pull/6244
+- Stop using a `SortedSet` in `ProjectAnalyzerResult` (https://github.com/oss-review-toolkit/ort/pull/6244)
 
 #### 2022-12-12
 
