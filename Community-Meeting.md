@@ -27,6 +27,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 - [Weekly Release Notes](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2022-12-15..2023-01-04+label%3A"release+notes").
 - Listing of [Copyright statement "stubs"](https://github.com/oss-review-toolkit/ort/pull/6022) without a real holder.
+- [Switch to the Semver4j fork](https://github.com/oss-review-toolkit/ort/pull/6154).
 
 #### 2022-12-15 (last meeting before holiday season)
 
