@@ -11,6 +11,7 @@ This page hosts the agenda of Kotlin / deeply technical topics to be discussed b
 
 #### 2022-01-09
 
+- Enable conventional commits (via https://github.com/conventional-changelog/commitlint)
 - Discuss curation provider configuration (https://github.com/oss-review-toolkit/ort/pull/6308)
 
 #### 2022-12-19
