@@ -27,6 +27,12 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 - [Weekly Release Notes](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2023-01-05..2023-01-11+label%3A"release+notes").
 - Switch to / enforce [Conventional Commits](https://www.conventionalcommits.org/) (via [commitlint](https://github.com/conventional-changelog/commitlint))
+- Other News
+  - Upcoming Events:
+    - https://opencollective.com/aboutcode/events/fosdem-2023-fringe-event-foss-license-and-security-compliance-tools-developers-and-users-workshop-bruxelles-2023-02-03-159433c1 @tsteenbe attend
+    - https://fosdem.org/2023/schedule/event/sbom_ort/
+  - ORT video by @tsteenbe for FINOS: https://youtu.be/mqoW9sfTrqw 
+  
 
 #### 2023-01-05 (first meeting after holiday season)
 
