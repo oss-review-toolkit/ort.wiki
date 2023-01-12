@@ -23,6 +23,10 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
   - Replace license URLs with SWH content hashes (@sschuberth, https://github.com/oss-review-toolkit/ort/pull/5259).
 - How to deal with ORT's [ever expanding scope](https://github.com/oss-review-toolkit/ort/issues/5629#issuecomment-1203533267) for [very specific use-cases](https://github.com/oss-review-toolkit/ort/pull/5679#discussion_r954608799)?
 
+#### 2023-01-12
+
+- [Weekly Release Notes](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2023-01-05..2023-01-11+label%3A"release+notes").
+
 #### 2023-01-05 (first meeting after holiday season)
 
 - [Weekly Release Notes](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2022-12-15..2023-01-04+label%3A"release+notes").
