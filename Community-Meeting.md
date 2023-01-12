@@ -26,6 +26,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 #### 2023-01-12
 
 - [Weekly Release Notes](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2023-01-05..2023-01-11+label%3A"release+notes").
+- Switch to / enforce [Conventional Commits](https://www.conventionalcommits.org/) (via [commitlint](https://github.com/conventional-changelog/commitlint))
 
 #### 2023-01-05 (first meeting after holiday season)
 
