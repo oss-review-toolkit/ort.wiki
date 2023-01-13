@@ -8,6 +8,7 @@ This page hosts the agenda of Kotlin / deeply technical topics to be discussed b
 - Release strategy
   - Review @sschuberth's findings for automated releases.
 - Avoid the need to individually [filter out blank licenses](https://github.com/oss-review-toolkit/ort/pull/5996) or [blank authors](https://github.com/oss-review-toolkit/ort/pull/6039) by implementing this as post-processing for all package managers.
+- Separating & Re-applying curations for specific providers: https://github.com/oss-review-toolkit/ort/issues/6188#issuecomment-1382005232
 
 #### 2022-01-09
 
