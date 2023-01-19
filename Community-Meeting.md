@@ -23,7 +23,10 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 #### 2023-01-19
 
 - [Weekly Release Notes](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2023-01-12..2023-01-18+label%3A"release+notes").
-- Could we remove CVS support? Please run SQL query `SELECT vcs_type, COUNT(*) FROM scan_storage.package_provenances GROUP BY vcs_type;` (for provenance-based storage).
+- Could we remove CVS support?
+  - Please run SQL query `SELECT vcs_type, COUNT(*) FROM scan_storage.package_provenances GROUP BY vcs_type;` (for provenance-based storage).
+  - Probably add a deprecation warning.
+  - Do not address https://github.com/oss-review-toolkit/ort/issues/1998 anymore.
 
 #### 2023-01-12
 
@@ -34,7 +37,6 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
     - https://opencollective.com/aboutcode/events/fosdem-2023-fringe-event-foss-license-and-security-compliance-tools-developers-and-users-workshop-bruxelles-2023-02-03-159433c1 @tsteenbe attend
     - https://fosdem.org/2023/schedule/event/sbom_ort/
   - ORT video by @tsteenbe for FINOS: https://youtu.be/mqoW9sfTrqw 
-  
 
 #### 2023-01-05 (first meeting after holiday season)
 
