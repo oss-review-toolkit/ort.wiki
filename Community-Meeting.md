@@ -23,7 +23,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 #### 2023-01-19
 
 - [Weekly Release Notes](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2023-01-12..2023-01-18+label%3A"release+notes").
-- Could we remove CVS support? Please run SQL query `SELECT vcs_type, COUNT(*) FROM scan_storage.package_provenances GROUP BY vcs_type;`.
+- Could we remove CVS support? Please run SQL query `SELECT vcs_type, COUNT(*) FROM scan_storage.package_provenances GROUP BY vcs_type;` (for provenance-based storage).
 
 #### 2023-01-12
 
