@@ -5,13 +5,11 @@ This page hosts the agenda of Kotlin / deeply technical topics to be discussed b
 #### Future
 
 - [Separate applying curations from analysis](https://github.com/oss-review-toolkit/ort/issues/6188) / apply curations for all package managers after all analyses finished
-- Release strategy
-  - Review @sschuberth's findings for automated releases.
 - Avoid the need to individually [filter out blank licenses](https://github.com/oss-review-toolkit/ort/pull/5996) or [blank authors](https://github.com/oss-review-toolkit/ort/pull/6039) by implementing this as post-processing for all package managers.
 
 #### 2022-01-16
 
-- Separating & Re-applying curations for specific providers: https://github.com/oss-review-toolkit/ort/issues/6188#issuecomment-1382005232
+- Separating & Re-applying curations for specific providers (see this [comment](https://github.com/oss-review-toolkit/ort/issues/6188#issuecomment-1382005232))
 - Automated releases
 
 #### 2022-01-09
