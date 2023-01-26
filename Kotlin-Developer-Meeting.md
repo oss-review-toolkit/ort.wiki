@@ -10,6 +10,7 @@ This page hosts the agenda of Kotlin / deeply technical topics to be discussed b
 #### 2022-01-30
 
 - Give curation providers access to more metadata than just the package's `Identifier`: https://github.com/oss-review-toolkit/ort/pull/6387
+- Agree on how to fix https://github.com/oss-review-toolkit/ort/issues/3289.
 
 #### 2022-01-23
 
