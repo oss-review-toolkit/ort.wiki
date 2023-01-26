@@ -23,6 +23,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 - [Weekly Release Notes](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2023-01-19..2023-01-25+label%3A"release+notes").
 - Is [#5629](https://github.com/oss-review-toolkit/ort/issues/5629) already sufficiently covered by `ProjectSourceRule`s now?
+- Discuss [giving advice about package health](https://github.com/oss-review-toolkit/ort/issues/3317).
 
 #### 2023-01-19
 
