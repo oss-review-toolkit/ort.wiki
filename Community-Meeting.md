@@ -19,6 +19,10 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 - Pull Requests
   - Replace license URLs with SWH content hashes (@sschuberth, https://github.com/oss-review-toolkit/ort/pull/5259).
 
+#### 2023-02-02
+
+- [Weekly Release Notes](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2023-01-26..2023-02-01+label%3A"release+notes").
+
 #### 2023-01-26
 
 - [Weekly Release Notes](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2023-01-19..2023-01-25+label%3A"release+notes").
