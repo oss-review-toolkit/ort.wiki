@@ -7,10 +7,14 @@ This page hosts the agenda of Kotlin / deeply technical topics to be discussed b
 - [Separate applying curations from analysis](https://github.com/oss-review-toolkit/ort/issues/6188) / apply curations for all package managers after all analyses finished
 - Avoid the need to individually [filter out blank licenses](https://github.com/oss-review-toolkit/ort/pull/5996) or [blank authors](https://github.com/oss-review-toolkit/ort/pull/6039) by implementing this as post-processing for all package managers.
 
-#### 2022-01-30
+#### 2022-02-06
 
 - Give curation providers access to more metadata than just the package's `Identifier`: https://github.com/oss-review-toolkit/ort/pull/6387
 - Agree on how to fix https://github.com/oss-review-toolkit/ort/issues/3289.
+
+#### 2022-01-30
+
+Forgot to take notes (which probably means nothing really important was discussed / decided) 😆 
 
 #### 2022-01-23
 
