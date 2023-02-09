@@ -22,6 +22,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 #### 2023-02-09
 
 - [Weekly Release Notes](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2023-02-02..2023-02-08+label%3A"release+notes").
+- Please participate in the discission / poll about our first [ORT Community Day](https://github.com/oss-review-toolkit/ort/issues/6464)!
 
 #### 2023-02-02
 
