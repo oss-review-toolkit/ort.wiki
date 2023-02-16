@@ -8,8 +8,6 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 #### Future
 
-- EPAM will give a demo about `orthw`.
-  - Will not happen before current PRs on path exclude generation are all merged. Not sure how long this will take.
 - Issues
   - Switch to OSADL's base images? (https://github.com/oss-review-toolkit/ort/issues/2441#issuecomment-940092980, @sschuberth)
 - ORT curations
