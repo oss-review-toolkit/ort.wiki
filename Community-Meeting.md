@@ -8,7 +8,6 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 #### Future
 
-- HERE gives demo about their ORT process and technical implementation.
 - EPAM will give a demo about `orthw`.
   - Will not happen before current PRs on path exclude generation are all merged. Not sure how long this will take.
 - Issues
