@@ -10,6 +10,7 @@ This page hosts the agenda of Kotlin / deeply technical topics to be discussed b
 #### 2022-02-20
 
 * Allow to [limit scan storage providers to packages](https://github.com/oss-review-toolkit/ort/issues/6460#issuecomment-1423253834) (not projects)
+* How to proceed with failing CI in https://github.com/oss-review-toolkit/ort/pull/6489?
 
 #### 2022-02-13
 
