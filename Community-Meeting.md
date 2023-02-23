@@ -20,8 +20,9 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 - Status update on the [ORT Community Day](https://github.com/oss-review-toolkit/ort/issues/6464).
 - How to deal with question-type issues?
   - Enable GitHub discussions? Needs to be maintained! (By the community?)
+    - Let's go for it as question-type issues can easily be moved to discussions.
   - Redirect via issue templates to discussions / Slack?
-- Try out Elements again as a replacement for Slack? (Threaded conversations were missing so far.)
+- Try out [Elements](https://chat.lfx.linuxfoundation.org/#/room/#ort-general:chat.lfx.linuxfoundation.org) (provided by LF) again as a replacement for Slack? ([Threaded conversations](https://element.io/blog/introducing-threads-in-beta/) were missing so far.)
 
 #### 2023-02-16
 
