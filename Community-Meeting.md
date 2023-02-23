@@ -18,6 +18,9 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 - [Weekly Release Notes](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2023-02-16..2023-02-22+label%3A"release+notes").
 - Status update on the [ORT Community Day](https://github.com/oss-review-toolkit/ort/issues/6464).
+- How to deal with question-type issues?
+  - Enable GitHub discussions? Needs to be maintained! (By the community?)
+  - Redirect via issue templates to discussions / Slack?
 
 #### 2023-02-16
 
