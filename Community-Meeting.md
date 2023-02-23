@@ -21,7 +21,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 - How to deal with question-type issues?
   - Enable GitHub discussions? Needs to be maintained! (By the community?)
     - Let's go for it as question-type issues can easily be moved to discussions.
-  - Redirect via issue templates to discussions / Slack?
+  - Redirect via [issue template choosers](https://docs.github.com/en/github/building-a-strong-community/configuring-issue-templates-for-your-repository#configuring-the-template-chooser) to discussions / Slack?
 - Try out [Elements](https://chat.lfx.linuxfoundation.org/#/room/#ort-general:chat.lfx.linuxfoundation.org) (provided by LF) again as a replacement for Slack? ([Threaded conversations](https://element.io/blog/introducing-threads-in-beta/) were missing so far.)
 
 #### 2023-02-16
