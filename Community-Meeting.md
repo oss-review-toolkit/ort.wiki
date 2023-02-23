@@ -21,6 +21,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 - How to deal with question-type issues?
   - Enable GitHub discussions? Needs to be maintained! (By the community?)
   - Redirect via issue templates to discussions / Slack?
+- Try out Elements again as a replacement for Slack? (Threaded conversations were missing so far.)
 
 #### 2023-02-16
 
