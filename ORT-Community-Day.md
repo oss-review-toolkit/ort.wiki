@@ -19,7 +19,7 @@ Interested in presenting how ORT is used your organization? Or want to propose a
 |Break | 10:15 - 10:30 | | 
 |Update on upcoming ORT Server | 10:30 - 11:00 | Martin Nonnenmacher | 
 |Free speaker slot | 11:00 - 11:30 | | 
-|Free speaker slot | 11:30 - 12:00 | | 
+|Fireside chat with ORT Technical Steering Committee | 11:30 - 12:00 | Informal interview / Q&A session moderated by Surya Santhi | 
 |Lunch | 12:00 - 13:00 | | 
 |Issues and desired features | 13:00 - 14:15 | Group discussion | 
 |Break | 14:15 - 14:30 | |
