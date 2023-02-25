@@ -8,7 +8,7 @@ ORT Community Day is free to attend but as seats will be limited so we kindly as
 
 Below you find a **preliminary agenda**, we hope to be able to present a more complete schedule by March 4th.
 
-Interested to present how you use ORT in your organization? Please reach to [us](#Contact) to claim your speaker slot.
+Interested to present how ORT is used your organization? or propose a hackathon topic? Please reach out to [us](#Contact).
 
 ### Day 1, March 15 - Talks & Evening Social
 
@@ -16,13 +16,22 @@ Interested to present how you use ORT in your organization? Please reach to [us]
 | ----------- | ----------- | ----------- |
 |Doors open and hallway track | 08:30 - 09:00 | | 
 |Welcome | 09:00 - 09:15| Community Day organizers |  
-|How we use ORT - Bosch | 09:20 - 09:55 | Marcel Kurzmann| 
-|All you need to know about ORTHW | 10:00 - 10:35 |  Frank Viernau and Helio Castro| 
-|Mini break | 10:35 - 10:45 | | 
-|Free speaker slot | 10:45 - 11:20 | | 
-|Free speaker slot | 11:25 - 12:00 | | 
+|ORT within Bosch | 09:15 - 09:45 | Marcel Kurzmann| 
+|All you need to know about ORTHW | 09:45 - 10:15 |  Frank Viernau and Helio Castro| 
+|Break | 10:15 - 10:30 | | 
+|Free speaker slot | 10:30 - 11:00 | | 
+|Free speaker slot | 11:00 - 11:30 | | 
+|Free speaker slot | 11:30 - 12:00 | | 
 |Lunch | 12:00 - 13:00 | | 
-|Afternoon program | 13:00 - 17:30 | |   
+|Issues and desired features | 13:00 - 14:15 | Group discussion | 
+|Break | 14:15 - 14:30 | |
+|ORT within EPAM | 14:30 - 15:00 | Thomas Steenbergen| 
+|Free speaker slot | 15:00 - 15:30 | | 
+|Free speaker slot | 15:30 - 16:00 | | 
+|Break | 16:00 - 16:15 | |
+|Free speaker slot | 16:15 - 16:45 | |  
+|Free speaker slot | 16:45 - 17:15 | | 
+|Closing words Day 1 | 17:15 - 17:30 | Community Day organizers |  
 
 ### Day 2, March 16 - Hackathon
 
@@ -30,10 +39,11 @@ Interested to present how you use ORT in your organization? Please reach to [us]
 | ----------- | ----------- | ----------- |
 |Doors open and hallway track | 08:30 - 09:00 | | 
 |Welcome | 09:00 - 09:15 | Community Day organizers |  
-|Morning Program | 09:15 - 12:00 | -  Hack on [initial Bazel support](https://github.com/oss-review-toolkit/ort/issues/264) | 
+|Morning Program | 09:15 - 12:00 | - Improving ORT's ways of working | 
 || | - Building an ORT website | 
+|| | - Hack on [initial Bazel support](https://github.com/oss-review-toolkit/ort/issues/264)| 
 |Lunch | 12:00 - 13:00 |  | 
-|Afternoon program | 13:00 - 17:00 | |  
+|Afternoon program | 13:00 - 17:00 | Continuation of hackathon|  
 |Event closing words | 17:00 - 17:15 | Community Day organizers | 
 
 ## Venue
