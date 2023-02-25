@@ -63,8 +63,7 @@ You can register via this [LinkedIn event][ort-cd-linkedin] page.
 
 ### Is there option to register without using LinkedIn?
 
-Although Community Day organizer prefer you use LinkedIN, you can also register via [e-mail](mailto:events@oss-review-toolkit.org)
-
+Although Community Day organizers prefer you use LinkedIn, you can also register via [e-mail](mailto:events@oss-review-toolkit.org)
 
 ### Will there be an option to join remotely?
 
