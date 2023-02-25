@@ -93,6 +93,10 @@ Simply email [events@oss-review-toolkit.org](mailto:events@oss-review-toolkit.or
 
 You can reach the ORT Community Day organizers at [events@oss-review-toolkit.org](mailto:events@oss-review-toolkit.org) or on the [#events Slack channel][ort-slack].
 
+ORT Community Day team:
+* Surya Santhi
+* Thomas Steenbergen
+
 [chatham-house-rule]: https://en.wikipedia.org/wiki/Chatham_House_Rule
 [ort]: https://github.com/oss-review-toolkit/ort
 [ort-code-of-conduct]:https://github.com/oss-review-toolkit/.github/blob/main/CODE_OF_CONDUCT.md
