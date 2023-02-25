@@ -52,6 +52,24 @@ Venue location will be announced soon, we have multiple options but it will defi
 
 The Community Day will be under [Chatham House Rule][chatham-house-rule], ORT's [Code of Conduct][ort-code-of-conduct] and the [Linux Foundation's antitrust policy][lf-antitrust-policy].
 
+## FAQ
+
+### Will there be an option to join remotely?
+
+We are looking into options, once the venue is known we will provide an update 
+
+### Is there option to register without using EventBrite?
+
+Although Community Day organizer prefer you use EventBrite, you can also register via [e-mail](mailto:events@oss-review-toolkit.org)
+
+### Is there option to sponsor the ORT Community Day?
+
+At this moment we do not see the need for sponsors but this may change, feel free to drop us an [e-mail](mailto:events@oss-review-toolkit.org).
+
+### How can my organization host an ORT Community Day?
+
+Simply email[events@oss-review-toolkit.org](mailto:events@oss-review-toolkit.org) to get the ball rolling.
+
 ## Contact
 
 You can reach the ORT Community Day organizers at [events@oss-review-toolkit.org](mailto:events@oss-review-toolkit.org) or on the [#events Slack channel][ort-slack].
