@@ -1,5 +1,3 @@
-# ORT Community Day
-
 Join us on March 15 & 16th, 2023 in Berlin Germany for an two-day workshop to learn and collaborate with [OSS Review Toolkit (ORT)](ort) users from a variety of organizations.
 
 ORT Community Day is free to attend but as seats will be limited so we kindly ask you to register for a ticket via our [EventBrite][eventbrite] page.
