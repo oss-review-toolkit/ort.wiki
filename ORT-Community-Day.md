@@ -1,12 +1,12 @@
-Join us on March 15 & 16th, 2023 in Berlin Germany for an two-day workshop to learn and collaborate with [OSS Review Toolkit (ORT)](ort) users from a variety of organizations.
+Join us at the ORT Community Day, on 15 & 16 March 2023 in Berlin, Germany for a two-day workshop to learn and collaborate with [OSS Review Toolkit (ORT)](ort) users from a variety of organizations.
 
-ORT Community Day is free to attend but as seats will be limited so we kindly ask you to register for a ticket via our [EventBrite][eventbrite] page.
+ORT Community Day is free to attend but as seats will be limited we kindly ask you to register for a ticket via our [EventBrite][eventbrite] page.
 
 ## Schedule 
 
-Below you find a **preliminary agenda**, we hope to be able to present a more complete schedule by March 4th.
+You can find a **preliminary agenda** below. We will be able to share a more complete schedule by March 4.
 
-Interested to present how ORT is used your organization? or propose a hackathon topic? Please reach out to [us](#Contact).
+Interested in presenting how ORT is used your organization? Or want to propose a different hackathon topic? Please reach out to [us](#Contact).
 
 ### Day 1, March 15 - Talks & Evening Social
 
@@ -23,7 +23,7 @@ Interested to present how ORT is used your organization? or propose a hackathon 
 |Lunch | 12:00 - 13:00 | | 
 |Issues and desired features | 13:00 - 14:15 | Group discussion | 
 |Break | 14:15 - 14:30 | |
-|ORT within EPAM | 14:30 - 15:00 | Thomas Steenbergen| 
+|ORT within EPAM | 14:30 - 15:00 | Thomas Steenbergen | 
 |Free speaker slot | 15:00 - 15:30 | | 
 |Free speaker slot | 15:30 - 16:00 | | 
 |Break | 16:00 - 16:15 | |
@@ -37,38 +37,53 @@ Interested to present how ORT is used your organization? or propose a hackathon 
 | ----------- | ----------- | ----------- |
 |Doors open and hallway track | 08:30 - 09:00 | | 
 |Welcome | 09:00 - 09:15 | Community Day organizers |  
-|Morning Program | 09:15 - 12:00 | - Improving ORT's ways of working | 
+|Hackathon | 09:15 - 12:00 | Proposed topics:|
+|| | - Improving ORT's ways of working |  
 || | - Building an ORT website | 
 || | - Hack on [initial Bazel support](https://github.com/oss-review-toolkit/ort/issues/264)| 
 |Lunch | 12:00 - 13:00 |  | 
-|Afternoon program | 13:00 - 17:00 | Continuation of hackathon|  
+|Hackathon | 13:00 - 17:00 | Continuation|  
 |Closing words Day 2 | 17:00 - 17:15 | Community Day organizers |  
 
 ## Venue
 
-Venue location will be announced soon, we have multiple options but it will definitely be in Berlin, Germany.
+Venue location will be announced soon, it will definitely be in Berlin, Germany.
 
 ## Event Policies
 
 The Community Day will be under [Chatham House Rule][chatham-house-rule], ORT's [Code of Conduct][ort-code-of-conduct] and the [Linux Foundation's antitrust policy][lf-antitrust-policy].
 
+Note that photographs and video recordings may be taken at the event for publicity purposes by the ORT project. By attending this event you consent to being included in photographs and video recordings, if you do not wish to be included you must [contact the community day organizers](#Contact) prior to the event.
+
 ## FAQ
 
 ### Will there be an option to join remotely?
 
-We are looking into options, once the venue is known we will provide an update 
+Once the venue is known and facilities confirmed, we will provide an update. We would prefer if those who can make it in person do so.
 
 ### Is there option to register without using EventBrite?
 
 Although Community Day organizer prefer you use EventBrite, you can also register via [e-mail](mailto:events@oss-review-toolkit.org)
 
+### How can I be a speaker at the event?
+
+Simply email an abstract of your talk to [events@oss-review-toolkit.org](mailto:events@oss-review-toolkit.org) to get the ball rolling.
+
+### How long are the speaker slots?
+
+You have 30 minutes to present, including a minimum 5 minutes Q&A session. 
+
+### I would like to propose a different Hackathon topic. How do I do that?
+
+Simply email a proposal of the Hackathon topic and why you find it interesting to [events@oss-review-toolkit.org](mailto:events@oss-review-toolkit.org) to get the ball rolling.
+
 ### Is there option to sponsor the ORT Community Day?
 
-At this moment we do not see the need for sponsors but this may change, feel free to drop us an [e-mail](mailto:events@oss-review-toolkit.org).
+Currently we don't need sponsors but this may change in the future. Feel free to drop us an [e-mail](mailto:events@oss-review-toolkit.org) if you are interested in sponsoring or want to provide swag. 
 
 ### How can my organization host an ORT Community Day?
 
-Simply email[events@oss-review-toolkit.org](mailto:events@oss-review-toolkit.org) to get the ball rolling.
+Simply email [events@oss-review-toolkit.org](mailto:events@oss-review-toolkit.org) to get the ball rolling.
 
 ## Contact
 
