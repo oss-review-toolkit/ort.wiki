@@ -44,7 +44,7 @@ Interested to present how ORT is used your organization? or propose a hackathon 
 || | - Hack on [initial Bazel support](https://github.com/oss-review-toolkit/ort/issues/264)| 
 |Lunch | 12:00 - 13:00 |  | 
 |Afternoon program | 13:00 - 17:00 | Continuation of hackathon|  
-|Event closing words | 17:00 - 17:15 | Community Day organizers | 
+|Closing words Day 2 | 17:00 - 17:15 | Community Day organizers |  
 
 ## Venue
 
