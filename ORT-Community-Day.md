@@ -1,6 +1,6 @@
 Join us at the ORT Community Day, on 15 & 16 March 2023 in Berlin, Germany for a two-day workshop to learn and collaborate with [OSS Review Toolkit (ORT)](ort) users from a variety of organizations.
 
-ORT Community Day is free to attend but as seats will be limited we kindly ask you to register for a ticket via our [EventBrite][eventbrite] page.
+ORT Community Day is free to attend but as seats will be limited we kindly ask you to register for a ticket via our [LinkedIn event][ort-cd-linkedin] page.
 
 ## Schedule 
 
@@ -57,13 +57,18 @@ Note that photographs and video recordings may be taken at the event for publici
 
 ## FAQ
 
+### How can I register?
+
+You can register via this [LinkedIn event][ort-cd-linkedin] page.
+
+### Is there option to register without using LinkedIn?
+
+Although Community Day organizer prefer you use LinkedIN, you can also register via [e-mail](mailto:events@oss-review-toolkit.org)
+
+
 ### Will there be an option to join remotely?
 
 Once the venue is known and facilities confirmed, we will provide an update. We would prefer if those who can make it in person do so.
-
-### Is there option to register without using EventBrite?
-
-Although Community Day organizer prefer you use EventBrite, you can also register via [e-mail](mailto:events@oss-review-toolkit.org)
 
 ### How can I be a speaker at the event?
 
@@ -90,8 +95,8 @@ Simply email [events@oss-review-toolkit.org](mailto:events@oss-review-toolkit.or
 You can reach the ORT Community Day organizers at [events@oss-review-toolkit.org](mailto:events@oss-review-toolkit.org) or on the [#events Slack channel][ort-slack].
 
 [chatham-house-rule]: https://en.wikipedia.org/wiki/Chatham_House_Rule
-[eventbrite]: https://www.eventbrite.com/
 [ort]: https://github.com/oss-review-toolkit/ort
 [ort-code-of-conduct]:https://github.com/oss-review-toolkit/.github/blob/main/CODE_OF_CONDUCT.md
+[ort-cd-linkedin]: https://www.linkedin.com/events/ortcommunityday7035294699800129536/
 [ort-slack]: https://join.slack.com/t/ort-talk/shared_invite/zt-1c7yi4sj6-mk7R1fAa6ZdW5MQ6DfAVRg
 [lf-antitrust-policy]: https://www.linuxfoundation.org/legal/antitrust-policy
