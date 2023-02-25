@@ -17,7 +17,7 @@ Interested in presenting how ORT is used your organization? Or want to propose a
 |ORT within Bosch | 09:15 - 09:45 | Marcel Kurzmann| 
 |All you need to know about ORTHW | 09:45 - 10:15 |  Frank Viernau and Helio Castro| 
 |Break | 10:15 - 10:30 | | 
-|Free speaker slot | 10:30 - 11:00 | | 
+|Update on upcoming ORT Server | 10:30 - 11:00 | Martin Nonnenmacher | 
 |Free speaker slot | 11:00 - 11:30 | | 
 |Free speaker slot | 11:30 - 12:00 | | 
 |Lunch | 12:00 - 13:00 | | 
