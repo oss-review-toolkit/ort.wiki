@@ -1,3 +1,5 @@
+![ORT Community Day Banner](https://user-images.githubusercontent.com/435781/221375014-1631cb8f-2660-4341-852b-a4d3c4a4a138.jpg)
+
 Join us at the ORT Community Day, on 15 & 16 March 2023 in Berlin, Germany for a two-day in-person workshop to learn and collaborate with [OSS Review Toolkit (ORT)](ort) users from a variety of organizations.
 
 If you want to learn how other organizations are using ORT to manage their open source licensing, security, SBOMs or engineering ways of workings / InnerSource, colloborate on new features, talk to its maintainers or getting started, then this is the event for you.
@@ -105,3 +107,4 @@ ORT Community Day team:
 [ort-cd-linkedin]: https://www.linkedin.com/events/ortcommunityday7035294699800129536/
 [ort-slack]: https://join.slack.com/t/ort-talk/shared_invite/zt-1c7yi4sj6-mk7R1fAa6ZdW5MQ6DfAVRg
 [lf-antitrust-policy]: https://www.linuxfoundation.org/legal/antitrust-policy
+
