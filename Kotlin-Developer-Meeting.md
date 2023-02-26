@@ -7,34 +7,38 @@ This page hosts the agenda of Kotlin / deeply technical topics to be discussed b
 - [Separate applying curations from analysis](https://github.com/oss-review-toolkit/ort/issues/6188) / apply curations for all package managers after all analyses finished
 - Avoid the need to individually [filter out blank licenses](https://github.com/oss-review-toolkit/ort/pull/5996) or [blank authors](https://github.com/oss-review-toolkit/ort/pull/6039) by implementing this as post-processing for all package managers.
 
-#### 2022-02-20
+#### 2023-02-26
+
+* [Allow project / package "duplicates" with the same VCS location](https://github.com/oss-review-toolkit/ort/pull/6533)
+
+#### 2023-02-20
 
 * Allow to [limit scan storage providers to packages](https://github.com/oss-review-toolkit/ort/issues/6460#issuecomment-1423253834) (not projects)
 * How to proceed with failing CI in https://github.com/oss-review-toolkit/ort/pull/6489?
 
-#### 2022-02-13
+#### 2023-02-13
 
 Forgot to take notes (which probably means nothing really important was discussed / decided) 😆 
 
-#### 2022-02-06
+#### 2023-02-06
 
 - Give curation providers access to more metadata than just the package's `Identifier`: https://github.com/oss-review-toolkit/ort/pull/6387
 - Agree on how to fix https://github.com/oss-review-toolkit/ort/issues/3289.
 
-#### 2022-01-30
+#### 2023-01-30
 
 Forgot to take notes (which probably means nothing really important was discussed / decided) 😆 
 
-#### 2022-01-23
+#### 2023-01-23
 
 Forgot to take notes (which probably means nothing really important was discussed / decided) 😆 
 
-#### 2022-01-16
+#### 2023-01-16
 
 - Separating & Re-applying curations for specific providers (see this [comment](https://github.com/oss-review-toolkit/ort/issues/6188#issuecomment-1382005232))
 - Automated releases
 
-#### 2022-01-09
+#### 2023-01-09
 
 - Enable conventional commits (via https://github.com/conventional-changelog/commitlint)
 - Discuss curation provider configuration (https://github.com/oss-review-toolkit/ort/pull/6308)
