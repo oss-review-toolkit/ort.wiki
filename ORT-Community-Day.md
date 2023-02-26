@@ -4,11 +4,11 @@ Join us at the ORT Community Day, on 15 & 16 March 2023 in Berlin, Germany for a
 
 If you want to learn how other organizations are using ORT to manage their open source licensing, security, SBOMs or engineering ways of workings / InnerSource, colloborate on new features, talk to its maintainers or getting started, then this is the event for you.
 
-ORT Community Day is free to attend but as seats will be limited we kindly ask you to register for a ticket via this [LinkedIn event][ort-cd-linkedin] page.
+ORT Community Day is free to attend but as seats will be limited so we kindly ask you to register for a ticket via this [LinkedIn event][ort-cd-linkedin] page.
 
 ## Schedule 
 
-You can find a **preliminary agenda** below. We will be able to share a more complete schedule by March 4.
+You can find a **preliminary agenda** below. We hope to be able to share a more complete schedule by March 4.
 
 Interested in presenting how ORT is used your organization? Or want to propose a different hackathon topic? Please reach out to [us](#Contact).
 
