@@ -17,7 +17,9 @@ This page hosts the agenda of Kotlin / deeply technical topics to be discussed b
 #### 2023-02-20
 
 * Allow to [limit scan storage providers to packages](https://github.com/oss-review-toolkit/ort/issues/6460#issuecomment-1423253834) (not projects)
+  * Make scan storage providers take an "entitity" enum similar to like the `ScannerCommand` used to
 * How to proceed with failing CI in https://github.com/oss-review-toolkit/ort/pull/6489?
+  * Maven artifact caching issues were found and fixed
 
 #### 2023-02-13
 
