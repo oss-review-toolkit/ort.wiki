@@ -9,6 +9,9 @@ This page hosts the agenda of Kotlin / deeply technical topics to be discussed b
 
 #### 2023-02-26
 
+* Maven caching needs fixing
+  * Consider changes to `init.gradle`
+  * Do not cache remote artifacts for unknown extensions
 * [Allow project / package "duplicates" with the same VCS location](https://github.com/oss-review-toolkit/ort/pull/6533)
 
 #### 2023-02-20
