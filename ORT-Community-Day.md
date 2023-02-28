@@ -19,10 +19,10 @@ Interested in presenting how ORT is used your organization? Or want to propose a
 |Doors open and hallway track | 08:30 - 09:00 | | 
 |Welcome | 09:00 - 09:15| Community Day organizers |  
 |ORT within Bosch | 09:15 - 09:45 | Marcel Kurzmann| 
-|All you need to know about ORTHW | 09:45 - 10:15 |  Frank Viernau and Helio Castro| 
+|All you need to know about ORTHW | 09:45 - 10:15 | Frank Viernau and Helio Castro| 
 |Break | 10:15 - 10:30 | | 
 |Update on upcoming ORT Server | 10:30 - 11:00 | Martin Nonnenmacher | 
-|Free speaker slot | 11:00 - 11:30 | | 
+|ScanCode and MatchCode | 11:00 - 11:45 | Philippe Ombredanne | 
 |Fireside chat with ORT Technical Steering Committee | 11:30 - 12:00 | Informal interview / Q&A session moderated by Surya Santhi | 
 |Lunch | 12:00 - 13:00 | | 
 |How can we improve ORT? | 13:00 - 14:15 | Group discussion moderated by Thomas Steenbergen | 
