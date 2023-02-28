@@ -98,6 +98,7 @@ Simply email [events@oss-review-toolkit.org](mailto:events@oss-review-toolkit.or
 You can reach the ORT Community Day organizers at [events@oss-review-toolkit.org](mailto:events@oss-review-toolkit.org) or on the [#events Slack channel][ort-slack].
 
 ORT Community Day team:
+* Marcel Kurzmann
 * Surya Santhi
 * Thomas Steenbergen
 
