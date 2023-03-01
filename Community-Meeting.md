@@ -17,7 +17,9 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 #### 2023-03-02
 
 - [Weekly Release Notes](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2023-02-22..2023-03-02+label%3A"release+notes").
-- Status update on the [ORT Community Day](https://github.com/oss-review-toolkit/ort/issues/6464). (@tsteenbe)
+- Status update on the [ORT Community Day](https://github.com/oss-review-toolkit/ort/wiki/ORT-Community-Day). (@tsteenbe)
+  - Venue will likely be Bosch IoT Campus, Ullsteinstraße 128, Tempelhof, 12109 Berlin, Germany.
+  - Need to agree on the schedule, which type of talks or group discussion would people like to see?
 
 #### 2023-02-23
 
