@@ -41,7 +41,7 @@ Interested in presenting how ORT is used your organization? Or want to propose a
 | Agenda | Time | Session Details | 
 | ----------- | ----------- | ----------- |
 |Doors open and hallway track | 08:30 - 09:00 | | 
-|Welcome and Day 1 retrospective | 09:00 - 09:30 | [Community Day organizers][[ort-community-day-organizers] |  
+|Welcome and Day 1 retrospective | 09:00 - 09:30 | [Community Day organizers][ort-community-day-organizers] |  
 |Hackathon /  Community discussion | 09:30 - 12:00 | Community discussion will be moderated by [Sebastian Schuberth][sebastian-schuberth]|
 || | Proposed topics:|
 || | - Improving ORT's ways of working |  
