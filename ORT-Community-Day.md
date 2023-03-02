@@ -24,7 +24,7 @@ Interested in presenting how ORT is used your organization? Or want to propose a
 |Update on upcoming ORT Server | 10:30 - 11:00 | Martin Nonnenmacher | 
 |ScanCode and MatchCode | 11:00 - 11:45 | Philippe Ombredanne | 
 |Fireside chat with ORT Technical Steering Committee | 11:30 - 12:00 | Informal interview / Q&A session moderated by Surya Santhi | 
-|Lunch | 12:00 - 13:00 | | 
+|Lunch | 12:00 - 13:00 | In a nearby restaurant, participants are expect to pay on their own| 
 |How can we improve ORT? | 13:00 - 14:15 | Group discussion moderated by Thomas Steenbergen | 
 |Break | 14:15 - 14:30 | |
 |ORT within EPAM | 14:30 - 15:00 | Thomas Steenbergen | 
@@ -45,7 +45,7 @@ Interested in presenting how ORT is used your organization? Or want to propose a
 || | - Improving ORT's ways of working |  
 || | - Building an ORT website | 
 || | - Hack on [initial Bazel support](https://github.com/oss-review-toolkit/ort/issues/264)| 
-|Lunch | 12:00 - 13:00 |  | 
+|Lunch | 12:00 - 13:00 | In a nearby restaurant, participants are expect to pay on their own | 
 |Hackathon | 13:00 - 17:00 | Continuation|  
 |Closing words Day 2 | 17:00 - 17:15 | Community Day organizers |  
 
