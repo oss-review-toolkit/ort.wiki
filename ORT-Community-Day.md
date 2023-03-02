@@ -29,7 +29,7 @@ Interested in presenting how ORT is used your organization? Or want to propose a
 |How can we improve ORT? | 13:00 - 14:15 | Community discussion moderated by [Thomas Steenbergen][thomas-steenbergen] | 
 |Break | 14:15 - 14:30 | |
 |ORT within EPAM | 14:30 - 15:00 | [Thomas Steenbergen][thomas-steenbergen] (EPAM) will share details about its ORT setup and commercial support offering | 
-|Free speaker slot | 15:00 - 15:30 | | 
+|Free speaker slot | 15:00 - 15:30 | _Would you like share your ORT experience/use, please reach out to [us](#Contact)._ | 
 |Free speaker slot | 15:30 - 16:00 | | 
 |Break | 16:00 - 16:15 | |
 |Free speaker slot | 16:15 - 16:45 | |  
