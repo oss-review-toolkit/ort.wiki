@@ -10,46 +10,49 @@ ORT Community Day is free to attend but as seats will be limited so we kindly as
 
 You can find a **preliminary agenda** below. We hope to be able to share a more complete schedule by March 4.
 
-Interested in presenting how ORT is used your organization? Or want to propose a different hackathon topic? Please reach out to [us](#Contact).
+Interested in presenting how ORT is used your organization? Or want to propose a different community discussion or hackathon topic? Please reach out to [us](#Contact).
 
 ### Day 1, March 15 - Talks & Evening Social
 
-| Agenda | Time | Speaker | 
+| Agenda | Time | Session Details | 
 | ----------- | ----------- | ----------- |
 |Doors open and hallway track | 08:30 - 09:00 | | 
-|Welcome | 09:00 - 09:15| Community Day organizers |  
-|ORT within Bosch | 09:15 - 09:45 | Marcel Kurzmann| 
-|All you need to know about ORTHW | 09:45 - 10:15 | Frank Viernau and Helio Castro| 
-|Break | 10:15 - 10:30 | | 
-|Update on upcoming ORT Server | 10:30 - 11:00 | Martin Nonnenmacher | 
-|ScanCode and MatchCode | 11:00 - 11:45 | Philippe Ombredanne | 
-|Fireside chat with ORT Technical Steering Committee | 11:30 - 12:00 | Informal interview / Q&A session moderated by Surya Santhi | 
+|Welcome | 09:00 - 09:15| [Community Day organizers][ort-community-day-organizers] |  
+|ORT Community in Numbers | 09:15 - 09:30| [Surya Santhi][surya-santhi] will provide some quick facts on the ORT Community |  
+|ORT within Bosch | 09:30 - 10:00 | [Marcel Kurzmann][marcel-kurzmann] (Bosch) will present their Open Source management setup and ORT's role within it| 
+|All you need to know about ORTHW | 10:00 - 10:30 | [Frank Viernau][frank-viernau] (EPAM) and [Helio Castro][helio-castro] (CARIAD) will talk about [ORTHW](https://github.com/oss-review-toolkit/orthw/), a tool ORT users can use to simplify and speed up common tasks performed when processing [ORT](https://github.com/oss-review-toolkit/ort) scan results| 
+|Break | 10:30 - 10:45 | | 
+|Update on ORT server | 10:45 - 11:15 | [Martin Nonnenmacher][martin-nonnenmacher] (Bosch) will share an update on the upcoming ORT server - a way to scale ORT using Kubernetes | 
+|ScanCode and MatchCode | 11:15 - 12:00 | [Philippe Ombredanne][philippe-ombredanne] (NexB) will provide an update on the [ScanCode][scancode], a copyright & license scanner that can be used in combination with ORT. He will also share details about the new [MatchCode Toolkit][matchcode] a ScanCode post-scan plugin that fingerprints the directories to find package matches | 
+|Fireside chat with ORT Technical Steering Committee | 11:30 - 12:00 | Informal interview / Q&A session moderated by [Surya Santhi][surya-santhi] | 
 |Lunch | 12:00 - 13:00 | In a nearby restaurant, participants are expect to pay on their own| 
-|How can we improve ORT? | 13:00 - 14:15 | Group discussion moderated by Thomas Steenbergen | 
+|How can we improve ORT? | 13:00 - 14:15 | Community discussion moderated by [Thomas Steenbergen][thomas-steenbergen] | 
 |Break | 14:15 - 14:30 | |
-|ORT within EPAM | 14:30 - 15:00 | Thomas Steenbergen | 
+|ORT within EPAM | 14:30 - 15:00 | [Thomas Steenbergen][thomas-steenbergen] (EPAM) will share details about its ORT setup and commercial support offering | 
 |Free speaker slot | 15:00 - 15:30 | | 
 |Free speaker slot | 15:30 - 16:00 | | 
 |Break | 16:00 - 16:15 | |
 |Free speaker slot | 16:15 - 16:45 | |  
 |Free speaker slot | 16:45 - 17:15 | | 
-|Closing words Day 1 | 17:15 - 17:30 | Community Day organizers |  
+|Closing words Day 1 | 17:15 - 17:30 | [Community Day organizers][ort-community-day-organizers] |  
 
-### Day 2, March 16 - Hackathon
+### Day 2, March 16 - Community Discussions / Hackathon
 
-| Agenda | Time | Speaker | 
+| Agenda | Time | Session Details | 
 | ----------- | ----------- | ----------- |
 |Doors open and hallway track | 08:30 - 09:00 | | 
-|Welcome | 09:00 - 09:15 | Community Day organizers |  
-|Hackathon | 09:15 - 12:00 | Proposed topics:|
+|Welcome and Day 1 retrospective | 09:00 - 09:30 | [Community Day organizers][[ort-community-day-organizers] |  
+|Hackathon /  Community discussion | 09:30 - 12:00 | Community discussion will be moderated by [Sebastian Schuberth][sebastian-schuberth]|
+|| | Proposed topics:|
 || | - Improving ORT's ways of working |  
 || | - Building an ORT website | 
+|| | - API for curating copyrights | 
 || | - Hack on [initial Bazel support](https://github.com/oss-review-toolkit/ort/issues/264) |
-|| | - Discuss [roadmap](https://github.com/orgs/oss-review-toolkit/projects/3) with "strategic" contributors that have mid- to long-term goals (to identify conflicts and synergies) |
+|| | - Discuss [roadmap](https://github.com/orgs/oss-review-toolkit/projects/3) with "strategic" contributors that have mid-to-long-term goals (to identify conflicts and synergies) |
 || | - How to handle discrepancy between ORT capabilities / available metadata and what's displayed in any of the report formats? | 
 |Lunch | 12:00 - 13:00 | In a nearby restaurant, participants are expect to pay on their own | 
-|Hackathon | 13:00 - 17:00 | Continuation|  
-|Closing words Day 2 | 17:00 - 17:15 | Community Day organizers |  
+|Hackathon / Community discussion| 13:00 - 17:00 | Continuation|  
+|Closing words Day 2 | 17:00 - 17:15 | [Community Day organizers][ort-community-day-organizers] |  
 
 ## Venue
 
@@ -83,9 +86,9 @@ Simply email an abstract of your talk to [events@oss-review-toolkit.org](mailto:
 
 You have 30 minutes to present, including a minimum 5 minutes Q&A session. 
 
-### I would like to propose a different Hackathon topic. How do I do that?
+### I would like to propose a different hackathon or roundtable topic. How do I do that?
 
-Simply email a proposal of the Hackathon topic and why you find it interesting to [events@oss-review-toolkit.org](mailto:events@oss-review-toolkit.org) to get the ball rolling.
+Simply email your proposal for a hackathon / roundtable topic and why you find it interesting to [events@oss-review-toolkit.org](mailto:events@oss-review-toolkit.org) to get the ball rolling.
 
 ### Is there option to sponsor the ORT Community Day?
 
@@ -95,19 +98,33 @@ Currently we don't need sponsors but this may change in the future. Feel free to
 
 Simply email [events@oss-review-toolkit.org](mailto:events@oss-review-toolkit.org) to get the ball rolling.
 
+### Why is a 2-day event called ORT Community Day?
+
+Orginally ORT Community Day was suppose to be a 1 day event but we as community had so many great topics to discuss that we added another day ;-)
+
 ## Contact
 
 You can reach the ORT Community Day organizers at [events@oss-review-toolkit.org](mailto:events@oss-review-toolkit.org) or on the [#events Slack channel][ort-slack].
 
-ORT Community Day team:
+### ORT Community Day Organizers
 * Marcel Kurzmann
 * Surya Santhi
 * Thomas Steenbergen
 
 [chatham-house-rule]: https://en.wikipedia.org/wiki/Chatham_House_Rule
+[frank-viernau]: https://github.com/fviernau
+[helio-castro]: https://github.com/heliocastro
+[lf-antitrust-policy]: https://www.linuxfoundation.org/legal/antitrust-policy
+[marcel-kurzmann]: https://www.linkedin.com/in/marcel-kurzmann/
+[martin-nonnenmacher]: https://github.com/mnonnenmacher
+[matchcode]: https://github.com/nexB/purldb/tree/main/matchcode-toolkit
 [ort]: https://github.com/oss-review-toolkit/ort
 [ort-code-of-conduct]:https://github.com/oss-review-toolkit/.github/blob/main/CODE_OF_CONDUCT.md
 [ort-cd-linkedin]: https://www.linkedin.com/events/ortcommunityday7035294699800129536/
+[ort-community-day-organizers]: #ort-community-day-organizers
 [ort-slack]: https://join.slack.com/t/ort-talk/shared_invite/zt-1c7yi4sj6-mk7R1fAa6ZdW5MQ6DfAVRg
-[lf-antitrust-policy]: https://www.linuxfoundation.org/legal/antitrust-policy
-
+[philippe-ombredanne]: https://github.com/pombredanne
+[scancode]: https://github.com/nexB/scancode-toolkit
+[sebastian-schuberth]: https://github.com/sschuberth
+[surya-santhi]: https://www.linkedin.com/in/suryas/
+[thomas-steenbergen]: https://github.com/tsteenbe
