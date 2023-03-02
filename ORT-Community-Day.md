@@ -44,8 +44,9 @@ Interested in presenting how ORT is used your organization? Or want to propose a
 |Hackathon | 09:15 - 12:00 | Proposed topics:|
 || | - Improving ORT's ways of working |  
 || | - Building an ORT website | 
-|| | - Hack on [initial Bazel support](https://github.com/oss-review-toolkit/ort/issues/264)| 
-|| | - Discuss [roadmap](https://github.com/orgs/oss-review-toolkit/projects/3) with "strategic" contributors | 
+|| | - Hack on [initial Bazel support](https://github.com/oss-review-toolkit/ort/issues/264) |
+|| | - Discuss [roadmap](https://github.com/orgs/oss-review-toolkit/projects/3) with "strategic" contributors that have mid- to long-term goals |
+|| | - How to handle discrepancy between ORT capabilities / available metadata and what's displayed in any of the report formats? | 
 |Lunch | 12:00 - 13:00 | In a nearby restaurant, participants are expect to pay on their own | 
 |Hackathon | 13:00 - 17:00 | Continuation|  
 |Closing words Day 2 | 17:00 - 17:15 | Community Day organizers |  
