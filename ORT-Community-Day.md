@@ -22,19 +22,18 @@ Interested in presenting how ORT is used your organization? Or want to propose a
 |ORT within Bosch | 09:30 - 10:00 | [Marcel Kurzmann][marcel-kurzmann] (Bosch) will present their Open Source management setup and ORT's role within it| 
 |All you need to know about ORTHW | 10:00 - 10:30 | [Frank Viernau][frank-viernau] (EPAM) and [Helio Castro][helio-castro] (CARIAD) will talk about [ORTHW](https://github.com/oss-review-toolkit/orthw/), a tool ORT users can use to simplify and speed up common tasks performed when processing [ORT](https://github.com/oss-review-toolkit/ort) scan results| 
 |Break | 10:30 - 10:45 | | 
-|ORT within Hella | 10:45 - 11:15 | [Jens Erdmann][jens-erdmann] (Hella): How we started with [Scancode-Toolkit][scancode] and ORT and were we struggle. |
-|ScanCode and MatchCode | 11:15 - 12:00 | [Philippe Ombredanne][philippe-ombredanne] (NexB) will provide an update on the [ScanCode][scancode], a copyright & license scanner that can be used in combination with ORT. He will also share details about the new [MatchCode Toolkit][matchcode] a ScanCode post-scan plugin that fingerprints the directories to find package matches | 
-|Fireside chat with ORT Technical Steering Committee | 11:30 - 12:00 | Informal interview / Q&A session moderated by [Surya Santhi][surya-santhi] | 
-|Lunch | 12:00 - 13:15 | In a nearby restaurant, participants are expect to pay on their own| 
-|How can we improve ORT? | 13:15 - 14:15 | Community discussion moderated by [Thomas Steenbergen][thomas-steenbergen] | 
-|Break | 14:15 - 14:30 | |
-|Update on ORT server | 14:30 - 15:00 | [Martin Nonnenmacher][martin-nonnenmacher] (Bosch) will share an update on the upcoming ORT server - a way to scale ORT using Kubernetes | 
-|ORT within EPAM | 15:00 - 15:30 | [Thomas Steenbergen][thomas-steenbergen] (EPAM) will share details about its ORT setup and commercial support offering | 
-|Free speaker slot | 15:30 - 16:00 | _Would you like share your ORT experience/use, please reach out to [us](#Contact)._ | 
-|Break | 16:00 - 16:15 | |
-|Free speaker slot | 16:15 - 16:45  | | 
-|Free speaker slot | 16:45 - 17:15 | | 
+|ORT within Hella | 10:45 - 11:15 | [Jens Erdmann][jens-erdmann] (Hella): How we started with [ScanCode][scancode] and ORT and were we struggle. |
+|Fireside chat with ORT Technical Steering Committee | 11:15 - 11:45 | Informal interview / Q&A session moderated by [Surya Santhi][surya-santhi] | 
+|Lunch | 11:45 - 13:15 | In a nearby restaurant, participants are expect to pay on their own| 
+|ScanCode and MatchCode |  13:15 - 14:00 | [Philippe Ombredanne][philippe-ombredanne] (NexB) will provide an update on the [ScanCode][scancode], a copyright & license scanner that can be used in combination with ORT. He will also share details about the new [MatchCode Toolkit][matchcode] a ScanCode post-scan plugin that fingerprints the directories to find package matches | 
+| ClearlyDefined | 14:00 - 14:30 | Nick Vidal Talk abstract following | 
+|Break | 14:30 - 14:45 | |
+|Update on ORT server | 14:45 - 15:15 | [Martin Nonnenmacher][martin-nonnenmacher] (Bosch) will share an update on the upcoming ORT server - a way to scale ORT using Kubernetes | 
+|ORT within EPAM | 15:15 - 15:45 | [Thomas Steenbergen][thomas-steenbergen] (EPAM) will share details about its ORT setup and commercial support offering |
+|Break | 15:45 - 16:00 | |
+|ORT role within ecosystem | 16:00 - 17:15 | Community discussion moderated by [Marcel Kurzmann][marcel-kurzmann] and [Thomas Steenbergen][thomas-steenbergen]. ORT is part of a larger ecosystem of best practices, tools and capabilities. What ORT role within this ecosystem. What should ORT do, stop doing, start doing? | 
 |Closing words Day 1 | 17:15 - 17:30 | [Community Day organizers][ort-community-day-organizers] |  
+|Evening Social| 18:00 - 21:00 | Restaurant to be announced, participants pay for themselves |  
 
 ### Day 2, March 16 - Community Discussions / Hackathon
 
@@ -54,6 +53,7 @@ Interested in presenting how ORT is used your organization? Or want to propose a
 |Lunch | 12:00 - 13:00 | In a nearby restaurant, participants are expect to pay on their own | 
 |Hackathon / Community discussion| 13:00 - 17:00 | Continuation|  
 |Closing words Day 2 | 17:00 - 17:15 | [Community Day organizers][ort-community-day-organizers] |  
+
 
 ## Venue
 
