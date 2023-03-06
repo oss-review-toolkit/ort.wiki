@@ -9,6 +9,7 @@ This page hosts the agenda of Kotlin / deeply technical topics to be discussed b
 
 #### 2023-03-06
 
+* New GoMod [issue](https://github.com/oss-review-toolkit/ort/issues/6615) to look at.
 * How to move forward with (configurable advisor plugins)[https://github.com/oss-review-toolkit/ort/pull/6613]?
 
 #### 2023-02-26
