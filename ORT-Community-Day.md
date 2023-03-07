@@ -55,9 +55,21 @@ Interested in presenting how ORT is used your organization? Or want to propose a
 |Closing words Day 2 | 17:00 - 17:15 | [Community Day organizers][ort-community-day-organizers] |  
 
 
-## Venue
+## Venue and Travel
 
-Venue location will be announced soon, it will definitely be in Berlin, Germany.
+The ORT Community Day will held _Ullsteinstraße 128 12109 Berlin_, on Day 1 will be in the office from Hella Aglaia and Day 2 in the Bosch IoT campus. 
+
+![ort-community-day-event-map](https://user-images.githubusercontent.com/435781/223445014-e35ffd7c-3d1e-4f90-996f-7a9810c3a42b.jpg)
+
+### Public Transport
+
+From the Berlin airport (~45 mins): Take the S45 train direction S-Bahnhof Südkreuz, change at Tempelhof station to the U6 underground direction Alt-Mariendorf and get out Ullsteinstraße station.
+From the Berlin central train station (~30 mins): Take the S3, S5, S7 or S75 from platform 15 and change after 1 stop at Friedrichstraße station to the U6 underground direction Alt-Mariendorf and get out Ullsteinstraße station.
+
+### Car
+
+There is street parking available around the Ullsteinstraße for which you may need to pay.
+
 
 ## Event Policies
 
@@ -77,7 +89,9 @@ Although Community Day organizers prefer you use LinkedIn, you can also register
 
 ### Will there be an option to join remotely?
 
-Once the venue is known and facilities confirmed, we will provide an update. We would prefer if those who can make it in person do so.
+Yes, a Microsoft Teams session will be shared to registered attendees via a meeting invite for the talks on Day 1 - as Day 2 is community discussion / hackathon we are still evaluating if live streaming it is practical.
+
+Note that the event will not be recorded as it's under Chatham house rule. We do our best to share online what happening in the room using our own laptops.
 
 ### How can I be a speaker at the event?
 
