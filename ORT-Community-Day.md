@@ -63,8 +63,8 @@ The ORT Community Day will held _Ullsteinstraße 128 12109 Berlin_, on Day 1 wil
 
 ### Public Transport
 
-From the Berlin airport (~45 mins): Take the S45 train direction S-Bahnhof Südkreuz, change at Tempelhof station to the U6 underground direction Alt-Mariendorf and get out Ullsteinstraße station.
-From the Berlin central train station (~30 mins): Take the S3, S5, S7 or S75 from platform 15 and change after 1 stop at Friedrichstraße station to the U6 underground direction Alt-Mariendorf and get out Ullsteinstraße station.
+* **From the Berlin airport** (~45 mins): Take the S45 train direction S-Bahnhof Südkreuz, change at Tempelhof station to the U6 underground direction Alt-Mariendorf and disembark the train at Ullsteinstraße station.
+* **From the Berlin central train station** (~30 mins): Take the S3, S5, S7 or S75 from platform 15 and change after 1 stop at Friedrichstraße station to the U6 underground direction Alt-Mariendorf and disembark the train at Ullsteinstraße station.
 
 ### Car
 
