@@ -26,7 +26,7 @@ Interested in presenting how ORT is used your organization? Or want to propose a
 |Fireside chat with ORT Technical Steering Committee | 11:15 - 11:45 | Informal interview / Q&A session moderated by [Surya Santhi][surya-santhi] | 
 |Lunch | 11:45 - 13:15 | In a nearby restaurant, participants are expect to pay on their own| 
 |ScanCode and MatchCode |  13:15 - 14:00 | [Philippe Ombredanne][philippe-ombredanne] (NexB) will provide an update on the [ScanCode][scancode], a copyright & license scanner that can be used in combination with ORT. He will also share details about the new [MatchCode Toolkit][matchcode] a ScanCode post-scan plugin that fingerprints the directories to find package matches | 
-| ClearlyDefined | 14:00 - 14:30 | Nick Vidal Talk abstract following | 
+| ClearlyDefined | 14:00 - 14:30 | [Nick Vidal][nick-vidal], the new community manager for ClearlyDefined, will provide a brief background on the project and later focus on gathering feedback from the audience as to the next steps for how ClearlyDefined can best serve the community. | 
 |Break | 14:30 - 14:45 | |
 |Update on ORT server | 14:45 - 15:15 | [Martin Nonnenmacher][martin-nonnenmacher] (Bosch) will share an update on the upcoming ORT server - a way to scale ORT using Kubernetes | 
 |ORT within EPAM | 15:15 - 15:45 | [Thomas Steenbergen][thomas-steenbergen] (EPAM) will share details about its ORT setup and commercial support offering |
@@ -47,7 +47,7 @@ Interested in presenting how ORT is used your organization? Or want to propose a
 || | - Building an ORT website | 
 || | - API for curating copyrights | 
 || | - Hack on [initial Bazel support](https://github.com/oss-review-toolkit/ort/issues/264) |
-|| | - Discuss [roadmap](https://github.com/orgs/oss-review-toolkit/projects/3) with "strategic" contributors that have mid-to-long-term goals (to identify conflicts and synergies) |
+|| | - Discuss [roadmap](https://github.com/orgs/oss-review-toolkit/projects/3) with regular contributors that have mid-to-long-term goals (to identify conflicts and synergies) |
 || | - How to handle discrepancy between ORT capabilities / available metadata and what's displayed in any of the report formats? | 
 || | - [Sebastian Schuberth][sebastian-schuberth] to share some personal thoughts on the future of the technologies to be used in ORT (aka "crazy ideas") | 
 |Lunch | 12:00 - 13:00 | In a nearby restaurant, participants are expect to pay on their own | 
@@ -134,6 +134,7 @@ You can reach the ORT Community Day organizers at [events@oss-review-toolkit.org
 [marcel-kurzmann]: https://www.linkedin.com/in/marcel-kurzmann/
 [martin-nonnenmacher]: https://github.com/mnonnenmacher
 [matchcode]: https://github.com/nexB/purldb/tree/main/matchcode-toolkit
+[nick-vidal]: https://linkedin.com/in/nickvidal
 [ort]: https://github.com/oss-review-toolkit/ort
 [ort-code-of-conduct]:https://github.com/oss-review-toolkit/.github/blob/main/CODE_OF_CONDUCT.md
 [ort-cd-linkedin]: https://www.linkedin.com/events/ortcommunityday7035294699800129536/
