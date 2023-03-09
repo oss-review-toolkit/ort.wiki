@@ -26,7 +26,7 @@ Interested in presenting how ORT is used your organization? Or want to propose a
 |Fireside chat with ORT Technical Steering Committee | 11:15 - 11:45 | Informal interview / Q&A session moderated by [Surya Santhi][surya-santhi] | 
 |Lunch | 11:45 - 13:15 | In a nearby restaurant, participants are expect to pay on their own| 
 |ScanCode and MatchCode |  13:15 - 14:00 | [Philippe Ombredanne][philippe-ombredanne] (NexB) will provide an update on the [ScanCode][scancode], a copyright & license scanner that can be used in combination with ORT. He will also share details about the new [MatchCode Toolkit][matchcode] a ScanCode post-scan plugin that fingerprints the directories to find package matches | 
-| ClearlyDefined | 14:00 - 14:30 | [Nick Vidal][nick-vidal], the new community manager for ClearlyDefined, will provide a brief background on the project and later focus on gathering feedback from the audience as to the next steps for how ClearlyDefined can best serve the community. | 
+| ClearlyDefined | 14:00 - 14:30 | [Nick Vidal][nick-vidal], the new community manager for [ClearlyDefined][clearlydefined], will provide a brief background on the project and later focus on gathering feedback from the audience as to the next steps for how ClearlyDefined can best serve the community. | 
 |Break | 14:30 - 14:45 | |
 |Update on ORT server | 14:45 - 15:15 | [Martin Nonnenmacher][martin-nonnenmacher] (Bosch) will share an update on the upcoming ORT server - a way to scale ORT using Kubernetes | 
 |ORT within EPAM | 15:15 - 15:45 | [Thomas Steenbergen][thomas-steenbergen] (EPAM) will share details about its ORT setup and commercial support offering |
@@ -57,7 +57,7 @@ Interested in presenting how ORT is used your organization? Or want to propose a
 
 ## Venue and Travel
 
-The ORT Community Day will held _Ullsteinstraße 128 12109 Berlin_, on Day 1 will be in the office from Hella Aglaia and Day 2 in the Bosch IoT campus. 
+The ORT Community Day will held _Ullsteinstraße 128 12109 Berlin_, on Day 1 will be in the office from Hella Aglaia and Day 2 in the Bosch IoT campus - both rooms are in the _same building_. 
 
 ![ort-community-day-event-map](https://user-images.githubusercontent.com/435781/223445014-e35ffd7c-3d1e-4f90-996f-7a9810c3a42b.jpg)
 
@@ -127,6 +127,7 @@ You can reach the ORT Community Day organizers at [events@oss-review-toolkit.org
 * Thomas Steenbergen
 
 [chatham-house-rule]: https://en.wikipedia.org/wiki/Chatham_House_Rule
+[clearlydefined]: https://clearlydefined.io/
 [frank-viernau]: https://github.com/fviernau
 [helio-castro]: https://github.com/heliocastro
 [jens-erdmann]: https://github.com/jens-erdmann
