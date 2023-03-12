@@ -4,7 +4,7 @@ Join us at the ORT Community Day, on 15 & 16 March 2023 in Berlin, Germany for a
 
 If you want to learn how other organizations are using ORT to manage their open source licensing, security, SBOMs or engineering ways of workings / InnerSource, colloborate on new features, talk to its maintainers or getting started, then this is the event for you.
 
-ORT Community Day is free to attend but as seats will be limited so we kindly ask you to [register for a ticket via this LinkedIn event][ort-cd-linkedin] page.
+To join the ORT Community Day remotely, [register for a ticket via this LinkedIn event][ort-cd-linkedin] page, if you want to attend in-person please [e-mail us](mailto:events@oss-review-toolkit.org) and we try to get you a seat.
 
 ## Schedule 
 
@@ -24,7 +24,7 @@ Interested in presenting how ORT is used your organization? Or want to propose a
 |Break | 10:30 - 10:45 | | 
 |ORT within Hella | 10:45 - 11:15 | [Jens Erdmann][jens-erdmann] (Hella): How we started with [ScanCode][scancode] and ORT and were we struggle. |
 |Fireside chat with ORT Technical Steering Committee | 11:15 - 11:45 | Informal interview / Q&A session moderated by [Surya Santhi][surya-santhi] | 
-|Lunch | 11:45 - 13:15 | In a nearby restaurant, participants are expect to pay on their own| 
+|Lunch | 11:45 - 13:15 | Find yourself a nice restaurant nearby (you pay for your own meal)| 
 |ScanCode and MatchCode |  13:15 - 14:00 | [Philippe Ombredanne][philippe-ombredanne] (NexB) will provide an update on the [ScanCode][scancode], a copyright & license scanner that can be used in combination with ORT. He will also share details about the new [MatchCode Toolkit][matchcode] a ScanCode post-scan plugin that fingerprints the directories to find package matches | 
 | ClearlyDefined | 14:00 - 14:30 | [Nick Vidal][nick-vidal], the new community manager for [ClearlyDefined][clearlydefined], will provide a brief background on the project and later focus on gathering feedback from the audience as to the next steps for how ClearlyDefined can best serve the community. | 
 |Break | 14:30 - 14:45 | |
@@ -50,7 +50,7 @@ Interested in presenting how ORT is used your organization? Or want to propose a
 || | - Discuss [roadmap](https://github.com/orgs/oss-review-toolkit/projects/3) with regular contributors that have mid-to-long-term goals (to identify conflicts and synergies) |
 || | - How to handle discrepancy between ORT capabilities / available metadata and what's displayed in any of the report formats? | 
 || | - [Sebastian Schuberth][sebastian-schuberth] to share some personal thoughts on the future of the technologies to be used in ORT (aka "crazy ideas") | 
-|Lunch | 12:00 - 13:00 | In a nearby restaurant, participants are expect to pay on their own | 
+|Lunch | 12:00 - 13:00 | Find yourself a nice restaurant nearby (you pay for your own meal) | 
 |Hackathon / Community discussion| 13:00 - 17:00 | Continuation|  
 |Closing words Day 2 | 17:00 - 17:15 | [Community Day organizers][ort-community-day-organizers] |  
 
@@ -81,7 +81,8 @@ Note that photographs and video recordings may be taken at the event for publici
 
 ### How can I register?
 
-You can register via this [LinkedIn event][ort-cd-linkedin] page.
+You can register via this [LinkedIn event][ort-cd-linkedin] page to join the ORT Community Day remotely.
+If you want to attend in-person please [e-mail us](mailto:events@oss-review-toolkit.org).
 
 ### Is there option to register without using LinkedIn?
 
