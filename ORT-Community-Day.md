@@ -16,7 +16,7 @@ Interested in presenting how ORT is used your organization? Or want to propose a
 
 | Agenda | Time | Session Details | 
 | ----------- | ----------- | ----------- |
-|Doors open and hallway track | 08:30 - 09:00 | | 
+|Doors open and hallway track | 08:45 - 09:00 | | 
 |Welcome | 09:00 - 09:15| [Community Day organizers][ort-community-day-organizers] |  
 |ORT Community in Numbers | 09:15 - 09:30| [Surya Santhi][surya-santhi] will provide some quick facts on the ORT Community |  
 |ORT within Bosch | 09:30 - 10:00 | [Marcel Kurzmann][marcel-kurzmann] (Bosch) will present their Open Source management setup and ORT's role within it| 
