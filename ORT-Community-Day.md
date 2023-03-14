@@ -29,7 +29,8 @@ Interested in presenting how ORT is used your organization? Or want to propose a
 | ClearlyDefined | 14:00 - 14:30 | [Nick Vidal][nick-vidal], the new community manager for [ClearlyDefined][clearlydefined], will provide a brief background on the project and later focus on gathering feedback from the audience as to the next steps for how ClearlyDefined can best serve the community. | 
 |Break | 14:30 - 14:45 | |
 |Update on ORT server | 14:45 - 15:15 | [Martin Nonnenmacher][martin-nonnenmacher] (Bosch) will share an update on the upcoming ORT server - a way to scale ORT using Kubernetes | 
-|ORT within EPAM | 15:15 - 15:45 | [Thomas Steenbergen][thomas-steenbergen] (EPAM) will share details about its ORT setup and commercial support offering |
+|ORT within the Eclipse Foundation | 15:15 - 15:30 | [Boris Baldassari][boris-baldassari] will share details about Eclipse Foundation adoption of ORT within its IP clearance process |
+|ORT within EPAM | 15:30 - 15:45 | [Thomas Steenbergen][thomas-steenbergen] (EPAM) will share details about its ORT setup and commercial support offering |
 |Break | 15:45 - 16:00 | |
 |ORT role within ecosystem | 16:00 - 17:15 | Community discussion moderated by [Marcel Kurzmann][marcel-kurzmann] and [Thomas Steenbergen][thomas-steenbergen]. ORT is part of a larger ecosystem of best practices, tools and capabilities. What ORT role within this ecosystem. What should ORT do, stop doing, start doing? | 
 |Closing words Day 1 | 17:15 - 17:30 | [Community Day organizers][ort-community-day-organizers] |  
@@ -127,6 +128,7 @@ You can reach the ORT Community Day organizers at [events@oss-review-toolkit.org
 * Surya Santhi
 * Thomas Steenbergen
 
+[boris-baldassari]: https://github.com/borisbaldassari
 [chatham-house-rule]: https://en.wikipedia.org/wiki/Chatham_House_Rule
 [clearlydefined]: https://clearlydefined.io/
 [frank-viernau]: https://github.com/fviernau
