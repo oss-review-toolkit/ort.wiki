@@ -18,7 +18,7 @@ Interested in presenting how ORT is used your organization? Or want to propose a
 | ----------- | ----------- | ----------- |
 |Doors open and hallway track | 08:45 - 09:00 | | 
 |Welcome | 09:00 - 09:15| [Community Day organizers][ort-community-day-organizers] |  
-|ORT Community in Numbers | 09:15 - 09:30| [Surya Santhi][surya-santhi] will provide some quick facts on the ORT Community |  
+|Community Poll | 09:15 - 09:30| A quick poll of attendees expectations and their #1 hot topic |  
 |ORT within Bosch | 09:30 - 10:00 | [Marcel Kurzmann][marcel-kurzmann] (Bosch) will present their Open Source management setup and ORT's role within it| 
 |All you need to know about ORTHW | 10:00 - 10:30 | [Frank Viernau][frank-viernau] (EPAM) and [Helio Castro][helio-castro] (CARIAD) will talk about [ORTHW](https://github.com/oss-review-toolkit/orthw/), a tool ORT users can use to simplify and speed up common tasks performed when processing [ORT](https://github.com/oss-review-toolkit/ort) scan results| 
 |Break | 10:30 - 10:45 | | 
