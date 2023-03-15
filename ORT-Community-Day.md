@@ -97,7 +97,8 @@ Although Community Day organizers prefer you use LinkedIn, you can also register
 
 ### Will there be an option to join remotely?
 
-Yes, a Microsoft Teams session will be shared to registered attendees via a meeting invite for the talks on Day 1 - as Day 2 is community discussion / hackathon we are still evaluating if live streaming it is practical.
+Yes, a Microsoft Teams session will be shared to registered attendees via a meeting invite for the talks on Day 1.
+For Day 2 the schedule include links to Jitsi rooms for the various tracks.
 
 Note that the event will not be recorded as it's under Chatham house rule. We do our best to share online what happening in the room using our own laptops.
 
