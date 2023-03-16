@@ -132,6 +132,7 @@ Orginally ORT Community Day was suppose to be a 1 day event but we as community 
 You can reach the ORT Community Day organizers at [events@oss-review-toolkit.org](mailto:events@oss-review-toolkit.org) or on the [#events Slack channel][ort-slack].
 
 ### ORT Community Day Organizers
+* Jens Erdmann
 * Marcel Kurzmann
 * Surya Santhi
 * Thomas Steenbergen
