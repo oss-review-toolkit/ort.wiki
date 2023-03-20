@@ -9,7 +9,8 @@ This page hosts the agenda of Kotlin / deeply technical topics to be discussed b
 
 #### 2022-12-20
 
-- ORT Result API
+- ORT Result API / [abstraction](https://github.com/oss-review-toolkit/ort/issues/5991)
+  - Dependency Tree vs. Graph (https://github.com/oss-review-toolkit/ort/issues/3825)
 
 #### 2022-12-13 (skipped)
 
