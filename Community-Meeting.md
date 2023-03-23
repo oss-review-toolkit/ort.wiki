@@ -16,11 +16,12 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 #### 2023-03-23
 
-- [Weekly Release Notes](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2023-03-02..2023-03-08+label%3A"release+notes").
+- [Weekly Release Notes](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2023-03-09..2023-03-22+label%3A"release+notes").
+- Feedback on the ORT COmmunity Day.
 
 #### 2023-03-16 (skipped)
 
-- [Weekly Release Notes](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2023-03-02..2023-03-08+label%3A"release+notes").
+- Skipped due to the [ORT Community Day](https://github.com/oss-review-toolkit/ort/wiki/ORT-Community-Day).
 
 #### 2023-03-09
 
