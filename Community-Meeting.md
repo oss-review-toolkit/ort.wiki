@@ -17,7 +17,10 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 #### 2023-03-23
 
 - [Weekly Release Notes](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2023-03-09..2023-03-22+label%3A"release+notes").
-- Feedback on the ORT Community Day.
+- Feedback on the ORT Community Day:
+  - Have dedicated moderation to avoid people taking up too much speaking time / have a more structured discussion
+  - Thursday discussion were hard to follow remotely (mixed Jitsi / Teams experience)
+  - It was nice to meet people in person / good number of (international) attendees
 
 #### 2023-03-16 (skipped)
 
