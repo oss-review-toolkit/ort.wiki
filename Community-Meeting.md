@@ -8,11 +8,10 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 #### Future
 
-- ORT curations
-  - How to deal with https://github.com/jslicense/spdx-correct.js/blob/master/test.js? (@sschuberth)
-  - Allowing curating of copyright holders https://github.com/oss-review-toolkit/ort/issues/4519 (@tsteenbe)
-- Pull Requests
-  - Replace license URLs with SWH content hashes (@sschuberth, https://github.com/oss-review-toolkit/ort/pull/5259).
+- Set processed declared licenses to NONE instead of empty. (https://github.com/oss-review-toolkit/ort/issues/2852, @sschuberth)
+- How to deal with https://github.com/jslicense/spdx-correct.js/blob/master/test.js? (@sschuberth)
+- Allowing curating of copyright holders. (https://github.com/oss-review-toolkit/ort/issues/4519, @tsteenbe)
+- Replace license URLs with SWH content hashes. (https://github.com/oss-review-toolkit/ort/pull/5259, @sschuberth)
 
 #### 2023-04-06
 
