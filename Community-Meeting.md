@@ -19,6 +19,10 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 - Updates to the web-app reporter
   - https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+is%3Aopen+reporter-web-app
   - Blocking Kotlin 1.8.20 due to outdated webpack
+- Discussion about how to check modified license texts to judge how big the deviations are
+  - Scancode's ... otpion does not give you the *full* license text, but only the matched part
+  - Embedding all found license texts would blow up ORT's scan result too much
+  - Probably looking at archived licenses is enough
 
 #### 2023-04-06
 
