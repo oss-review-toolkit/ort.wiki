@@ -16,6 +16,9 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 #### 2023-04-13
 
 - [Weekly Release Notes](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2023-04-06..2023-04-12+label%3A"release+notes").
+- Updates to the web-app reporter
+  - https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+is%3Aopen+reporter-web-app
+  - Blocking Kotlin 1.8.20 due to outdated webpack
 
 #### 2023-04-06
 
