@@ -22,8 +22,8 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 - Discussion about how to check modified license texts to judge how big the deviations are
   - Scancode's [`--license-text` option](https://scancode-toolkit.readthedocs.io/en/stable/cli-reference/basic-options.html#license-text-options) does not give you the *full* license text, but only the matched part
   - Embedding all found license texts would blow up ORT's scan result too much
-  - Probably looking at archived licenses is enough
-- Scanning ORT with ORT should be done via the GitHub action for dogfeeding and identifying breaking changes early
+  - Probably looking at [archived licenses](https://github.com/oss-review-toolkit/ort/blob/7df497b47b76d599fe2f68a68c43fc319103f81b/model/src/main/resources/reference.yml#L150) is enough
+- Scanning ORT with ORT should be done via the GitHub action for dogfooding and identifying breaking changes early
 
 #### 2023-04-06
 
