@@ -8,13 +8,15 @@ This page hosts the agenda of Kotlin / deeply technical topics to be discussed b
 - Avoid the need to individually [filter out blank licenses](https://github.com/oss-review-toolkit/ort/pull/5996) or [blank authors](https://github.com/oss-review-toolkit/ort/pull/6039) by implementing this as post-processing for all package managers.
 - Code style: Discuss nesting function inside functions. I hope we may end-up with a rule when it's ok / not ok to do.
 
-#### 2023-04-17 (planned)
+#### 2023-04-17
 
 - Snippet scanner model changes (https://github.com/oss-review-toolkit/ort/pull/6791)
 
-#### 2023-04-10 (planned)
+#### 2023-04-10 (Easter holiday)
 
-#### 2023-04-03
+Forgot to take notes (which probably means nothing really important was discussed / decided) 😆 
+
+#### 2023-04-03 (Easter holiday)
 
 Forgot to take notes (which probably means nothing really important was discussed / decided) 😆 
 
