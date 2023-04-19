@@ -16,12 +16,12 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 #### 2023-04-20
 
 - [Weekly Release Notes](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2023-04-13..2023-04-19+label%3A"release+notes").
+- Add [ORT adopters](https://github.com/oss-review-toolkit/ort/issues?q=is%3Aissue+is%3Aopen+add+to+ort+adopters+)
 - Review of https://github.com/oss-review-toolkit/ort/pull/6837.
 - Reporter clean-ups (in context of https://github.com/oss-review-toolkit/ort/issues/6602)
   - Can we remove the Excel reporter?
     - Maybe use a `PlainTextTemplateReporter` instead that writes out a CSV?
   - Do we still need the Static HTML reporter?
-- Add [ORT adopters](https://github.com/oss-review-toolkit/ort/issues?q=is%3Aissue+is%3Aopen+add+to+ort+adopters+)
 
 #### 2023-04-13
 
