@@ -17,7 +17,10 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 - [Weekly Release Notes](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2023-04-13..2023-04-19+label%3A"release+notes").
 - Add [ORT adopters](https://github.com/oss-review-toolkit/ort/issues?q=is%3Aissue+is%3Aopen+add+to+ort+adopters+)
+  - Internal clearance processes take on.
+  - Add CARIAD as well.
 - Review of https://github.com/oss-review-toolkit/ort/pull/6837.
+  -> Done.
 - Reporter clean-ups (in context of https://github.com/oss-review-toolkit/ort/issues/6602)
   - Can we remove the Excel reporter? -> Yes
     - Maybe use a `PlainTextTemplateReporter` instead that writes out CSV?
