@@ -19,9 +19,11 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 - Add [ORT adopters](https://github.com/oss-review-toolkit/ort/issues?q=is%3Aissue+is%3Aopen+add+to+ort+adopters+)
 - Review of https://github.com/oss-review-toolkit/ort/pull/6837.
 - Reporter clean-ups (in context of https://github.com/oss-review-toolkit/ort/issues/6602)
-  - Can we remove the Excel reporter?
-    - Maybe use a `PlainTextTemplateReporter` instead that writes out a CSV?
-  - Do we still need the Static HTML reporter?
+  - Can we remove the Excel reporter? -> Yes
+    - Maybe use a `PlainTextTemplateReporter` instead that writes out CSV?
+  - Can we remove the Static HTML reporter? -> No
+    - It still has the unique (but rudimentary) feature of linking to source locations.
+    - Can have deep / direct links to specific violations.
 
 #### 2023-04-13
 
