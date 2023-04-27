@@ -19,6 +19,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 - [Support for .yaml file endings](https://github.com/oss-review-toolkit/ort/issues/6848)
 - [Parallelize python-inspector during analyzer execution](https://github.com/oss-review-toolkit/ort/issues/6206)
 - [Resolution: Expiration Date](https://github.com/oss-review-toolkit/ort/issues/5204)
+- [Add `color` property to the categories in `license-classifications.yml`](https://github.com/oss-review-toolkit/ort/issues/4150)
 
 #### 2023-04-20
 
