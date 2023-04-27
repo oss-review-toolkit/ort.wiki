@@ -17,6 +17,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 - [Weekly Release Notes](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2023-04-20..2023-04-26+label%3A"release+notes").
 - [Support for .yaml file endings](https://github.com/oss-review-toolkit/ort/issues/6848)
+  - General agreement to not support another file extension by default but add a warning in this case. Also, there is already the `--repository-configuration-file` option.
 - [Parallelize python-inspector during analyzer execution](https://github.com/oss-review-toolkit/ort/issues/6206)
 - [Resolution: Expiration Date](https://github.com/oss-review-toolkit/ort/issues/5204)
 - [Add `color` property to the categories in `license-classifications.yml`](https://github.com/oss-review-toolkit/ort/issues/4150)
