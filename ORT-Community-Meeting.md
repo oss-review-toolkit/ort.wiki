@@ -23,9 +23,14 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 - [Add `color` property to the categories in `license-classifications.yml`](https://github.com/oss-review-toolkit/ort/issues/4150)
 - [Allow user to pass their own CSS file to the WebApp reporter](https://github.com/oss-review-toolkit/ort/issues/2643)
 - Drop CVS support?
+  - Out of 350000 packages, 1 is hosted in CVS (at Bosch, who have configured ORT to try source artifact first).
+  - Tag last version with CVS support and create a Q&A discussion entry about it, for people who might want to pick it up again (as an third-party plugin).
 - [Add support for darcs VCS](https://github.com/oss-review-toolkit/ort/issues/675)
+  - Similar to above, encourage people to write their own plugin if needed instead.
 - [Add Raco (Racket) as supported package manager](https://github.com/oss-review-toolkit/ort/issues/1326)
+  - Won't be done be the core maintainers -> closing
 - [Add shards (Crystal) as supported package manager](https://github.com/oss-review-toolkit/ort/issues/756)
+  - Won't be done be the core maintainers -> closing
 
 #### 2023-04-20
 
