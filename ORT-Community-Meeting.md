@@ -28,9 +28,9 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 - [Add support for darcs VCS](https://github.com/oss-review-toolkit/ort/issues/675)
   - Similar to above, encourage people to write their own plugin if needed instead.
 - [Add Raco (Racket) as supported package manager](https://github.com/oss-review-toolkit/ort/issues/1326)
-  - Won't be done be the core maintainers -> closing
+  - No follow-ups since the issue was filed in 2019 -> closing
 - [Add shards (Crystal) as supported package manager](https://github.com/oss-review-toolkit/ort/issues/756)
-  - Won't be done be the core maintainers -> closing
+  - No follow-ups since the issue was filed in 2018 -> closing
 
 #### 2023-04-20
 
