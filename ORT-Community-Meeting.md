@@ -8,6 +8,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 #### Future
 
+- Short talk from @vw-anton about their current and future use of ORT, and their use of custom curation providers.
 - Set processed declared licenses to NONE instead of empty. (https://github.com/oss-review-toolkit/ort/issues/2852, @sschuberth)
 - How to deal with https://github.com/jslicense/spdx-correct.js/blob/master/test.js? (@sschuberth)
 - Allowing curating of copyright holders. (https://github.com/oss-review-toolkit/ort/issues/4519, @tsteenbe)
