@@ -16,7 +16,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 #### 2023-05-04
 
 - [Weekly Release Notes](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2023-04-27..2023-05-03+label%3A"release+notes").
-- Merge https://github.com/oss-review-toolkit/ort/pull/6552?
+- Merge [Update antd package](https://github.com/oss-review-toolkit/ort/pull/6552)?
   - @jens-erdmann and @tsteenbe will follow-up.
 - Discussion about reoccurring use-cases for [Configurable URL replacements for the analyzer](https://github.com/oss-review-toolkit/ort/issues/6698).
   - Idea: Implement as a curation provider.
