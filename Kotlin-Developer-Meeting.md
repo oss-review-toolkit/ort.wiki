@@ -8,7 +8,11 @@ This page hosts the agenda of Kotlin / deeply technical topics to be discussed b
 - Avoid the need to individually [filter out blank licenses](https://github.com/oss-review-toolkit/ort/pull/5996) or [blank authors](https://github.com/oss-review-toolkit/ort/pull/6039) by implementing this as post-processing for all package managers.
 - Code style: Discuss nesting function inside functions. I hope we may end-up with a rule when it's ok / not ok to do.
 
-2023-04-24 (skipped)
+#### 2023-05-08
+
+#### 2023-05-01 (skipped due to German holiday)
+
+#### 2023-04-24 (skipped)
 
 Skipped due to general unavailability of participants.
 
