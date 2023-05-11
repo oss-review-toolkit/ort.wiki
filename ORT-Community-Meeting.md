@@ -20,6 +20,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 - [Weekly Release Notes](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2023-05-04..2023-05-10+label%3A"release+notes").
 - [WebApp report: wrong scope](https://github.com/oss-review-toolkit/ort/issues/6239)
 - @maxhbr suffers from a side-effect of [NoticeTemplate reporter fails if no scanner archive storage is configured](https://github.com/oss-review-toolkit/ort/issues/3121) as reports are different on different machines depending on whether the license file archives are present or not
+- Basic agreement that license file archives should become mandatory like file listings will be
 
 #### 2023-05-04
 
