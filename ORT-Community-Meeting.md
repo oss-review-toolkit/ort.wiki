@@ -15,6 +15,10 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 - Allowing curating of copyright holders. (https://github.com/oss-review-toolkit/ort/issues/4519, @tsteenbe)
 - Replace license URLs with SWH content hashes. (https://github.com/oss-review-toolkit/ort/pull/5259, @sschuberth)
 
+#### 2023-05-25
+
+- Enable the ORT config curation provider by default? (Also see [this comment](https://github.com/oss-review-toolkit/ort/pull/7013#issuecomment-1551443715).)
+
 #### 2023-05-18 (skipped)
 
 Public holiday in Germany.
