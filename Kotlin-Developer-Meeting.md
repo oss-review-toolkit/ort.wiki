@@ -11,6 +11,7 @@ This page hosts the agenda of Kotlin / deeply technical topics to be discussed b
 #### 2023-05-22
 
 - Style: `fromUrl()` vs `forUrl()`
+- Serialize resolved curation providers with empty curations? https://github.com/oss-review-toolkit/ort/blob/c14dee77330585cbcc41ce62a43d9e3a85ada07c/model/src/main/kotlin/ResolvedConfiguration.kt#L84
 
 #### 2023-05-15
 
