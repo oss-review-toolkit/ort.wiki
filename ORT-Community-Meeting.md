@@ -22,6 +22,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
   - Ok, if ensured that no legally relevant properties are curated (e.g. no "concluded_license") / only "technical" curations are done.
   - Need to take care to disable the `OrtConfig` provider in places where [ort-config](https://github.com/oss-review-toolkit/ort-config) is cloned to the default location.
 - Rewritten [GitLab job for ORT](https://github.com/oss-review-toolkit/ort-gitlab-ci) (@tsteenbe)
+  - Wil probably go to https://github.com/oss-review-toolkit/ort-ci-gitlab and flipped public
 - Diff command for ORT result files (to compare end-to-end runs of ORT pipelines, e.g. for acceptance tests)
 
 #### 2023-05-18 (skipped)
