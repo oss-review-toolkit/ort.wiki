@@ -17,6 +17,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 #### 2023-05-25
 
+- [Release Notes](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2023-05-11..2023-05-24+label%3A"release+notes").
 - Enable the ORT config curation provider by default? (Also see [this comment](https://github.com/oss-review-toolkit/ort/pull/7013#issuecomment-1551443715).)
 
 #### 2023-05-18 (skipped)
