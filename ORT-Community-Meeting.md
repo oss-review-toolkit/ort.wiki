@@ -24,6 +24,8 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 - Rewritten [GitLab job for ORT](https://github.com/oss-review-toolkit/ort-gitlab-ci) (@tsteenbe)
   - Will probably go to https://github.com/oss-review-toolkit/ort-ci-gitlab and flipped public
 - Diff command for ORT result files (to compare end-to-end runs of ORT pipelines, e.g. for acceptance tests)
+  - Agreed to be useful
+  - No strong opinion whether it should be a main or helper-cli command
 
 #### 2023-05-18 (skipped)
 
