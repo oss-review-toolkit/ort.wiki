@@ -10,7 +10,7 @@ This page hosts the agenda of Kotlin / deeply technical topics to be discussed b
 
 #### 2023-06-05
 
-- CI fails due to insufficient disk space for Docker runs
+- CI fails due to [insufficient disk space for Docker runs](https://github.com/oss-review-toolkit/ort/actions/runs/5174108875/jobs/9320056553#step:1:41)
 - Review of https://github.com/oss-review-toolkit/ort/pull/7068
 
 #### 2023-05-22
