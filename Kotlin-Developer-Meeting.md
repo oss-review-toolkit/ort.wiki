@@ -11,6 +11,10 @@ This page hosts the agenda of Kotlin / deeply technical topics to be discussed b
 #### 2023-06-12
 
 - Try to switch to the legacy Docker again in order to work around the current disk space issues in the functional tests.
+- Ideas for an Amazon S3-based (scan) storage implementation
+  - Probably requires code clean-ups first
+    - Configure storages only once
+    - https://github.com/oss-review-toolkit/ort/issues/6603
 
 #### 2023-06-05
 
