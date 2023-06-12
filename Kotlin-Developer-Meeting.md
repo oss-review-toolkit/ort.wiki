@@ -8,6 +8,10 @@ This page hosts the agenda of Kotlin / deeply technical topics to be discussed b
 - Avoid the need to individually [filter out blank licenses](https://github.com/oss-review-toolkit/ort/pull/5996) or [blank authors](https://github.com/oss-review-toolkit/ort/pull/6039) by implementing this as post-processing for all package managers.
 - Code style: Discuss nesting function inside functions. I hope we may end-up with a rule when it's ok / not ok to do.
 
+#### 2023-06-12
+
+- Try to switch to the legacy Docker again in order to work around the current disk space issues in the functional tests.
+
 #### 2023-06-05
 
 - CI fails due to [insufficient disk space for Docker runs](https://github.com/oss-review-toolkit/ort/actions/runs/5174108875/jobs/9320056553#step:1:41)
