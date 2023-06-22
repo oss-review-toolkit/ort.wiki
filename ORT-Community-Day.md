@@ -28,7 +28,7 @@ Interested in presenting how ORT is used your organization? Or want to propose a
 |ScanCode and MatchCode |  13:15 - 14:00 | [Philippe Ombredanne][philippe-ombredanne] (NexB) will provide an update on the [ScanCode][scancode], a copyright & license scanner that can be used in combination with ORT. He will also share details about the new [MatchCode Toolkit][matchcode] a ScanCode post-scan plugin that fingerprints the directories to find package matches | 
 | ClearlyDefined | 14:00 - 14:30 | [Nick Vidal][nick-vidal], the new community manager for [ClearlyDefined][clearlydefined], will provide a brief background on the project and later focus on gathering feedback from the audience as to the next steps for how ClearlyDefined can best serve the community. | 
 |Break | 14:30 - 14:45 | |
-|Update on ORT server | 14:45 - 15:15 | [Martin Nonnenmacher][martin-nonnenmacher] (Bosch) will share an update on the upcoming ORT server - a way to scale ORT using Kubernetes | 
+|Update on ORT server | 14:45 - 15:15 | [Martin Nonnenmacher][martin-nonnenmacher] (Bosch) will share an update on the upcoming ORT server - a way to scale ORT using Kubernetes [ORT Server - ORT Community Day.pdf](https://github.com/oss-review-toolkit/ort/files/11832813/ORT.Server.-.ORT.Community.Day.pdf) | 
 |ORT within the Eclipse Foundation | 15:15 - 15:30 | [Boris Baldassari][boris-baldassari] will share details about Eclipse Foundation adoption of ORT within its IP clearance process |
 |ORT within EPAM | 15:30 - 15:45 | [Thomas Steenbergen][thomas-steenbergen] (EPAM) will share details about its ORT setup and commercial support offering |
 |Break | 15:45 - 16:00 | |
