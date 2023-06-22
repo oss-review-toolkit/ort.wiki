@@ -27,6 +27,8 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
   - https://github.com/oss-review-toolkit/ort/issues/3230
   - Idea: Install third-party CLI tools required e.g. by the analyzer dynamically at runtime of ORT in the Docker container.
     - Will be added to https://github.com/oss-review-toolkit/ort/pull/7112.
+- Discussion about [always showing the issue tab](https://github.com/oss-review-toolkit/ort/pull/7171) in the web-app reporter
+  - Please "vote" on the underlying [issue](https://github.com/oss-review-toolkit/ort/issues/6232), and comment e.g. on whether this needs to be hidden behind a feature flag / reporter-sopecific option etc.
 
 #### 2023-06-15
 
