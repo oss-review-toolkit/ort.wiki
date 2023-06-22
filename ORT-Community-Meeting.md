@@ -19,6 +19,8 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 - [Release Notes](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2023-06-15..2023-06-21+label%3A"release+notes").
 - Update on adding [Bosch](https://github.com/oss-review-toolkit/ort/issues/6701) and [CARIAD](https://github.com/oss-review-toolkit/ort/issues/6888) as adopters?
+  - CARIAD: Mid-September
+  - Bosch: PR will come soon
 - Can @mmurto tell us something about the [Double Open Server](https://github.com/doubleopen-project/dos) (and the [ORT fork](https://github.com/doubleopen-project/dos-ort) for it)?
 
 #### 2023-06-15
