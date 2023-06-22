@@ -18,6 +18,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 #### 2023-06-22
 
 - [Release Notes](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2023-06-15..2023-06-21+label%3A"release+notes").
+- Update on [Add CARIAD to ORT adopters](https://github.com/oss-review-toolkit/ort/issues/6888)?
 
 #### 2023-06-15
 
