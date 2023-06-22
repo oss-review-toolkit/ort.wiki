@@ -26,6 +26,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 - Docker size / build time issues
   - https://github.com/oss-review-toolkit/ort/issues/3230
   - Idea: Install third-party CLI tools required e.g. by the analyzer dynamically at runtime of ORT in the Docker container.
+    - Will be added to https://github.com/oss-review-toolkit/ort/pull/7112.
 
 #### 2023-06-15
 
