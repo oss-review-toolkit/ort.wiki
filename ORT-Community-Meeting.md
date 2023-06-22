@@ -22,7 +22,9 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
   - CARIAD: Mid-September
   - Bosch: PR will come soon
 - Can @mmurto tell us something about the [Double Open Server](https://github.com/doubleopen-project/dos) (and the [ORT fork](https://github.com/doubleopen-project/dos-ort) for it)?
-- Work ongoing to [support ScanCode 32.x.y](https://github.com/oss-review-toolkit/ort/issues/6617)
+- Work ongoing to [support ScanCode 32.x.y](https://github.com/oss-review-toolkit/ort/issues/6617).
+- Docker size / build time issues
+ - https://github.com/oss-review-toolkit/ort/issues/3230
 
 #### 2023-06-15
 
