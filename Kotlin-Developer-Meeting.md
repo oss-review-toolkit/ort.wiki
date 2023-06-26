@@ -11,6 +11,7 @@ This page hosts the agenda of Kotlin / deeply technical topics to be discussed b
 #### 2023-06-26
 
 - Where to put extension functions? https://github.com/oss-review-toolkit/ort/pull/7180#discussion_r1238376009
+- Should we explicitly return empty vulnerabilities? https://github.com/oss-review-toolkit/ort/pull/7196#discussion_r1241260223
 
 #### 2023-06-19
 
