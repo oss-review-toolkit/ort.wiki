@@ -20,6 +20,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 - [Release Notes](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2023-06-22..2023-06-28+label%3A"release+notes").
 - Anyone having [issues](https://github.com/oss-review-toolkit/ort/issues/7219) using `yq` on ORT result files?
+  - No issues with parsing YAML; e.g. Porsche is using a custom reporter anyway to not rely on ORT's internal result file format :+1:
 
 #### 2023-06-22
 
