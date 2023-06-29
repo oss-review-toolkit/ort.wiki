@@ -18,6 +18,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 #### 2023-06-29
 
 - [Release Notes](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2023-06-22..2023-06-28+label%3A"release+notes").
+- Anyone having [issues](https://github.com/oss-review-toolkit/ort/issues/7219) using `yq` on ORT result files?
 
 #### 2023-06-22
 
