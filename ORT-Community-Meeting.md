@@ -19,6 +19,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 #### 2023-07-06
 
 - [Release Notes](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2023-06-29..2023-07-05+label%3A"release+notes").
+- Are people still there next Thursday? -> @mmurto could give a presentation about dos(-ort).
 
 #### 2023-06-29
 
