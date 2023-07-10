@@ -11,7 +11,7 @@ This page hosts the agenda of Kotlin / deeply technical topics to be discussed b
 
 #### 2023-07-17
 
-- Consolidate the (semantics of) the `` and `` interfaces
+- Consolidate the the `FileStorage` and `ProvenanceFileStorage` interfaces (`null` vs exception semantics)
 
 #### 2023-07-10
 
