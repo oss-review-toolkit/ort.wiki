@@ -15,6 +15,8 @@ This page hosts the agenda of Kotlin / deeply technical topics to be discussed b
 
 #### 2023-07-10
 
+- To be filled by @mnonnenmacher.
+
 #### 2023-07-03
 
 - Use https://github.com/kopykat-kt/kopykat?
