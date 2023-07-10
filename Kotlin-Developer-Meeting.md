@@ -15,7 +15,8 @@ This page hosts the agenda of Kotlin / deeply technical topics to be discussed b
 
 #### 2023-07-10
 
-- To be filled by @mnonnenmacher.
+- [To be filled by @mnonnenmacher.](https://github.com/oss-review-toolkit/ort/issues/7231)
+  - See https://github.com/oss-review-toolkit/ort/issues/7231#issuecomment-1629577276 for a summary of the issue and the proposed solution.
 
 #### 2023-07-03
 
