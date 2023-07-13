@@ -10,7 +10,6 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 - Short talk from @vw-anton about their current and future use of ORT, and their use of custom curation providers.
   - Second half of the year.
-- Can @mmurto tell us something about the [Double Open Server](https://github.com/doubleopen-project/dos) (and the [ORT fork](https://github.com/doubleopen-project/dos-ort) for it)?
 - Set processed declared licenses to NONE instead of empty. (https://github.com/oss-review-toolkit/ort/issues/2852, @sschuberth)
 - How to deal with https://github.com/jslicense/spdx-correct.js/blob/master/test.js? (@sschuberth)
 - Allowing curating of copyright holders. (https://github.com/oss-review-toolkit/ort/issues/4519, @tsteenbe)
@@ -23,7 +22,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
   - @heliocastro is working on it, expects progress this week
   - Scanning ORT with ORT is not part of the topic
 - Presentation about [Double Open Server](https://github.com/doubleopen-project/dos) by @mmurto
-  - Main goals are to scan and share results on the server side, plus a UI for curations (similar of FOSSOLOGY)
+  - Main goals are to scan and share results on the server side, plus a UI for curations (similar of [FOSSology](https://github.com/fossology/fossology))
   - [Fork of ORT](https://github.com/doubleopen-project/ort/tree/door) basically just constain a [client](https://github.com/doubleopen-project/ort/tree/door/clients/dos) plus [scanner plugin](https://github.com/doubleopen-project/ort/tree/door/plugins/scanners/dos) which could eventually be hosted separately
 
 #### 2023-07-06
