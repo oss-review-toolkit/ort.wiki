@@ -24,6 +24,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 - Presentation about [Double Open Server](https://github.com/doubleopen-project/dos) by @mmurto
   - Main goals are to scan and share results on the server side, plus a UI for curations (similar of [FOSSology](https://github.com/fossology/fossology))
   - [Fork of ORT](https://github.com/doubleopen-project/ort/tree/door) basically just constain a [client](https://github.com/doubleopen-project/ort/tree/door/clients/dos) plus [scanner plugin](https://github.com/doubleopen-project/ort/tree/door/plugins/scanners/dos) which could eventually be hosted separately
+- Idea to list related projects similar to [adopters](https://github.com/oss-review-toolkit/ort/blob/main/ADOPTERS.md)
 
 #### 2023-07-06
 
