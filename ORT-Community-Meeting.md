@@ -19,6 +19,9 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 #### 2023-07-13
 
 - [Release Notes](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2023-07-06..2023-07-12+label%3A"release+notes").
+- Quick update on [Publish the Docker image to a public repository](https://github.com/oss-review-toolkit/ort/issues/2441)
+  - @heliocastro is working on it, expects progress this week
+  - Scanning ORT with ORT is not part of the topic
 - Presentation about [Double Open Server](https://github.com/doubleopen-project/dos) by @mmurto
 
 #### 2023-07-06
