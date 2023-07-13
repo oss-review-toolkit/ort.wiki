@@ -23,6 +23,8 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
   - @heliocastro is working on it, expects progress this week
   - Scanning ORT with ORT is not part of the topic
 - Presentation about [Double Open Server](https://github.com/doubleopen-project/dos) by @mmurto
+  - Main goals are to scan and share results on the server side, plus a UI for curations (similar of FOSSOLOGY)
+  - [Fork of ORT](https://github.com/doubleopen-project/ort/tree/door) basically just constain a [client](https://github.com/doubleopen-project/ort/tree/door/clients/dos) plus [scanner plugin](https://github.com/doubleopen-project/ort/tree/door/plugins/scanners/dos) which could eventually be hosted separately
 
 #### 2023-07-06
 
