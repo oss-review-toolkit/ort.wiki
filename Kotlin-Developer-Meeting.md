@@ -15,12 +15,13 @@ This page hosts the agenda of Kotlin / deeply technical topics to be discussed b
 
 #### 2023-07-10
 
-- https://github.com/oss-review-toolkit/ort/issues/7231
+- [New detected licenses appears for SPDX project with submodule](https://github.com/oss-review-toolkit/ort/issues/7231)
   - See https://github.com/oss-review-toolkit/ort/issues/7231#issuecomment-1629577276 for a summary of the issue and the proposed solution.
 
 #### 2023-07-03
 
 - Use https://github.com/kopykat-kt/kopykat?
+  -> No general objections.
 
 #### 2023-06-26
 
