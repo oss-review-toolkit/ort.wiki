@@ -12,7 +12,8 @@ This page hosts the agenda of Kotlin / deeply technical topics to be discussed b
 #### 2023-07-17
 
 - Review PRs that migrate scanner results parsers to kotlinx-serialization
-- Consolidate the the `FileStorage` and `ProvenanceFileStorage` interfaces (`null` vs exception semantics)
+- Consolidate the `FileStorage` and `ProvenanceFileStorage` interfaces (`null` vs exception semantics)
+  - Probably becomes void with https://github.com/oss-review-toolkit/ort/pull/7292
 - Implementing [snippet choice](https://github.com/bosch-io/oss-review-toolkit/blob/nnobelis/snippet_choice/docs/snippet-choice.md)
 
 #### 2023-07-10
