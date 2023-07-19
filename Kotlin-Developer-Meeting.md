@@ -9,6 +9,10 @@ This page hosts the agenda of Kotlin / deeply technical topics to be discussed b
 - Code style: Discuss nesting function inside functions. I hope we may end-up with a rule when it's ok / not ok to do.
 - Find solution for: https://github.com/oss-review-toolkit/ort/issues/7231
 
+#### 2023-07-24
+
+- Can https://github.com/oss-review-toolkit/ort/issues/5681 be closed?
+
 #### 2023-07-17
 
 - Review PRs that migrate scanner results parsers to kotlinx-serialization
