@@ -15,7 +15,9 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 - Allowing curating of copyright holders. (https://github.com/oss-review-toolkit/ort/issues/4519, @tsteenbe)
 - Replace license URLs with SWH content hashes. (https://github.com/oss-review-toolkit/ort/pull/5259, @sschuberth)
 
-#### 2023-07-20
+#### 2023-08-17 (first meeting after summer break)
+
+#### 2023-07-20 (last meeting before summer break)
 
 - [Release Notes](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2023-07-13..2023-07-19+label%3A"release+notes").
 - Discussion about [versioning for releases](https://github.com/oss-review-toolkit/ort/issues/1901#issuecomment-1642058874)
