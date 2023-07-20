@@ -19,7 +19,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 - [Release Notes](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2023-07-13..2023-07-19+label%3A"release+notes").
 - Discussion about [versioning for releases](https://github.com/oss-review-toolkit/ort/issues/1901#issuecomment-1642058874)
-  -> Stick with plain SemVer
+  - Stick with plain SemVer for simplicity (remembering the date as part of a version if you want to upgrade is hard)
 - Summer break after today's meeting
 - Note about DNF / licnese choise performance issues, see [#6721](https://github.com/oss-review-toolkit/ort/pull/6721) and [#7316](https://github.com/oss-review-toolkit/ort/pull/7316)
 
