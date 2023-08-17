@@ -17,6 +17,8 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 #### 2023-08-17 (first meeting after summer break)
 
+- ScanCode license exception pairs: https://github.com/oss-review-toolkit/ort/issues/7384
+
 #### 2023-07-20 (last meeting before summer break)
 
 - [Release Notes](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2023-07-13..2023-07-19+label%3A"release+notes").
