@@ -19,6 +19,8 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 - [Release Notes](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2023-07-20..2023-08-16+label%3A"release+notes").
 - ScanCode license exception pairs: https://github.com/oss-review-toolkit/ort/issues/7384
+  - SPDX currently does not allow *any* custom exceptions for licenses; for SPDX 3, the [proposal](https://github.com/spdx/change-proposal/issues/4) is to introduce `AdditionRef-`
+- ORT currently does not build due to a reincarantion of https://github.com/eclipse-sw360/sw360/issues/1259
 
 #### 2023-07-20 (last meeting before summer break)
 
