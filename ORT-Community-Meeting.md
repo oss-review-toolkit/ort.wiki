@@ -15,6 +15,14 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 - Allowing curating of copyright holders. (https://github.com/oss-review-toolkit/ort/issues/4519, @tsteenbe)
 - Replace license URLs with SWH content hashes. (https://github.com/oss-review-toolkit/ort/pull/5259, @sschuberth)
 
+#### 2023-08-24
+
+- [Release Notes](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2023-08-17..2023-08-23+label%3A"release+notes").
+- ORT is now [listed](https://github.com/interlynk-io/sbombenchmark.dev/issues/11) at https://sbombenchmark.dev/
+  - Working on improving the [sbomqs](https://github.com/interlynk-io/sbomqs) score
+    - https://github.com/oss-review-toolkit/ort/pull/7405
+    - https://github.com/oss-review-toolkit/ort/pull/7410
+
 #### 2023-08-17 (first meeting after summer break)
 
 - [Release Notes](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2023-07-20..2023-08-16+label%3A"release+notes").
