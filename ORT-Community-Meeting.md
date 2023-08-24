@@ -22,7 +22,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
   - Working on improving the [sbomqs](https://github.com/interlynk-io/sbomqs) score
     - https://github.com/oss-review-toolkit/ort/pull/7405
     - https://github.com/oss-review-toolkit/ort/pull/7410
-- Following an Slack conversation, a scanner option to take only existing scan result, but not actually perform a new scan was discussed; an issue will be created for this
+- Following an [Slack conversation](https://ort-talk.slack.com/archives/C9NNJ54B1/p1690881364616719), a scanner option to take only existing scan result, but not actually perform a new scan was discussed; an issue will be created for this
 
 #### 2023-08-17 (first meeting after summer break)
 
