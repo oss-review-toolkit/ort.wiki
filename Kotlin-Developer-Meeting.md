@@ -9,6 +9,12 @@ This page hosts the agenda of Kotlin / deeply technical topics to be discussed b
 - Code style: Discuss nesting function inside functions. I hope we may end-up with a rule when it's ok / not ok to do.
 - Find solution for: https://github.com/oss-review-toolkit/ort/issues/7231
 
+#### 2023-08-30
+
+- What should be the first SemVer of ORT (1.0.0 vs. 0.0.1)? Any particular commit to tag?
+- How to proceed with unit test failure in https://github.com/oss-review-toolkit/ort/pull/7397 due to conditional ScanCode CLI options?
+- Discuss command to create a "flat" analyzer result: https://github.com/oss-review-toolkit/ort/pull/7305
+
 #### 2023-08-21
 
 - Heads up for https://github.com/oss-review-toolkit/ort/pull/7331; basically no objections, but send notice to HERE who might be affected via license curations.
