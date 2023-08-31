@@ -20,9 +20,9 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 - [Release Notes](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2023-08-24..2023-08-30+label%3A"release+notes").
 - Plans to soon-ish tag version 1.0.0 of ORT and have weekly releases to Maven Central from then on.
   - There's demand to keep the JitPack releases.
-  - JARs go to maven Central (no wrapper shell scripts there)
-  - Distribution archive (incl. wrapper shell scripts) should get attached to GitHub releases
-  - Any Docker image would get published to the GitHub container regsitry
+  - JARs go to maven Central (no wrapper shell scripts there).
+  - Distribution archive (incl. wrapper shell scripts) should get attached to GitHub releases.
+  - Any Docker image would get published to the GitHub container registry.
 
 #### 2023-08-24
 
