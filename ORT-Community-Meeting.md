@@ -18,6 +18,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 #### 2023-08-31
 
 - [Release Notes](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2023-08-24..2023-08-30+label%3A"release+notes").
+- Plans to soon-ish tag version 1.0.0 of ORT and have weekly releases to Maven Central from then on.
 
 #### 2023-08-24
 
