@@ -24,6 +24,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
   - Distribution archive (incl. wrapper shell scripts) should get attached to GitHub releases.
   - Any Docker image would get published to the GitHub container registry.
 - The community should have a look at https://github.com/oss-review-toolkit/ort-config/issues/132 and chime in on upcoming rules.
+- Initial discussion about how to improve performance for applying license choices
 
 #### 2023-08-24
 
