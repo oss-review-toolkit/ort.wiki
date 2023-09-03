@@ -7,11 +7,16 @@ This page hosts the agenda of Kotlin / deeply technical topics to be discussed b
 - [Separate applying curations from analysis](https://github.com/oss-review-toolkit/ort/issues/6188) / apply curations for all package managers after all analyses finished
 - Avoid the need to individually [filter out blank licenses](https://github.com/oss-review-toolkit/ort/pull/5996) or [blank authors](https://github.com/oss-review-toolkit/ort/pull/6039) by implementing this as post-processing for all package managers.
 - Code style: Discuss nesting function inside functions. I hope we may end-up with a rule when it's ok / not ok to do.
-- Find solution for: https://github.com/oss-review-toolkit/ort/issues/7231
+
+#### 2023-09-04
+
+- How to [proceed with VCS location duplicates](https://github.com/oss-review-toolkit/ort/pull/6533)?
+- How to [proceed with NuGet namespace generation](https://github.com/oss-review-toolkit/ort/pull/6046)?
 
 #### 2023-08-30
 
 - What should be the first SemVer of ORT (1.0.0 vs. 0.0.1)? Any particular commit to tag?
+  - Go for "1.0.0", tag a recent commit, like the last one from the "release notes" in the [last Community Meeting](https://github.com/oss-review-toolkit/ort/wiki/ORT-Community-Meeting#2023-08-31)
 - How to proceed with unit test failure in https://github.com/oss-review-toolkit/ort/pull/7397 due to conditional ScanCode CLI options?
 - Discuss command to create a "flat" analyzer result: https://github.com/oss-review-toolkit/ort/pull/7305
 
