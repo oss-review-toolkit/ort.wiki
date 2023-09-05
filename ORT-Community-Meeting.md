@@ -17,6 +17,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 #### 2023-09-07
 
+- [Release Notes](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2023-08-31..2023-09-06+label%3A"release+notes").
 - New teams within oss-review-toolkit have been set up - we now have contributors, committers and technical steering committee teams who respectively have read, write and admin rights. Set up aligned with [ORT's Charter](https://github.com/oss-review-toolkit/ort-governance/blob/main/CHARTER.md), simplifies permissions and should enable any community member to show they are part of ORT community on their GitHub profile. (@tsteenbe)
 
 #### 2023-08-31
@@ -28,7 +29,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
   - Distribution archive (incl. wrapper shell scripts) should get attached to GitHub releases.
   - Any Docker image would get published to the GitHub container registry.
 - The community should have a look at https://github.com/oss-review-toolkit/ort-config/issues/132 and chime in on upcoming rules.
-- Initial discussion about how to improve performance for applying license choices
+- Initial discussion about how to improve performance for applying license choices.
 
 #### 2023-08-24
 
