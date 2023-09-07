@@ -22,6 +22,9 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 #### 2023-08-31
 
+- Version 1.0.0 was tagged, points at [9d022a47b87c74b95021722b3d812c31f621d9e7](https://github.com/oss-review-toolkit/ort/commit/9d022a47b87c74b95021722b3d812c31f621d9e7)
+  - No artifacts published yet, will be done
+  - Tag new version 1.1.0 today
 - [Release Notes](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2023-08-24..2023-08-30+label%3A"release+notes").
 - Plans to soon-ish tag version 1.0.0 of ORT and have weekly releases to Maven Central from then on.
   - There's demand to keep the JitPack releases.
