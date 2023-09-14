@@ -19,6 +19,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 - [Release Notes](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2023-09-07..2023-09-13+label%3A"release+notes").
 - Need to re-tag version 1.0.0 due to bugs in the release process.
+- Present updated documentation website based on https://github.com/oss-review-toolkit/ort/pull/6705.
 
 #### 2023-09-07
 
