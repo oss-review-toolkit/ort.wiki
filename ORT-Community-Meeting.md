@@ -26,7 +26,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 - Version 1.0.0 was tagged, points at [9d022a47b87c74b95021722b3d812c31f621d9e7](https://github.com/oss-review-toolkit/ort/commit/9d022a47b87c74b95021722b3d812c31f621d9e7).
   - No artifacts published yet, will be done.
-  - Tag new version 1.1.0 today.
+  - ~Tag new version 1.1.0 today~ Postponed, see notes of next meeting.
 - [Release Notes](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2023-08-31..2023-09-06+label%3A"release+notes").
 - New teams within oss-review-toolkit have been set up - we now have contributors, committers and technical steering committee teams who respectively have read, write and admin rights. Set up aligned with [ORT's Charter](https://github.com/oss-review-toolkit/ort-governance/blob/main/CHARTER.md), simplifies permissions and should enable any community member to show they are part of ORT community on their GitHub profile. (@tsteenbe)
 - Clarify rules for curations and package configurations https://github.com/oss-review-toolkit/ort-config/issues/132. (@tsteenbe)
