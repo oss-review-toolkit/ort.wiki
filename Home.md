@@ -1,1 +1,1 @@
-The documentation for ORT is avaiable [here](https://oss-review-toolkit.org/ort/).
+The documentation for ORT is available [here](https://oss-review-toolkit.org/ort/).
