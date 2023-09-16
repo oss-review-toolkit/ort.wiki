@@ -1,1 +1,1 @@
-Please navigate to one of the pages from the sidebar.
+The documentation for ORT is avaiable [here](https://oss-review-toolkit.org/ort/).
