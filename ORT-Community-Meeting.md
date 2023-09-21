@@ -36,6 +36,8 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 - Move more (currently duplicate) parts out of the main `README.md` to the docs site
   - @mnonnenmacher will prepare a PR
 - Have a look at @fviernau's PR: https://github.com/oss-review-toolkit/ort/pull/7488
+- Brainstorming how to deal with generic-LicenseRef findings from ScanCode that do not have a concrete license text associated
+  - Probably filter those out from reports via license classifications
 
 #### 2023-09-14
 
