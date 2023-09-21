@@ -20,7 +20,11 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 - [Release Notes](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2023-09-14..2023-09-20+label%3A"release+notes").
 - Sneak peek for new [auto-generated release notes](https://github.com/sschuberth/ort/releases/tag/untagged-4f4a6bb2a766a1b54bf3).
   - How should release notes be presented going forward?
+    - Focus on Breaking Changes, Bug fixes and Features; skip the rest
   - When should weekly releases be tagged?
+    - Let's start with tagging on Thursdays before the Community Meeting
+- Discussion about taking new features without also taking breaking changes
+  - Mostly a resource issue, we'd need something like a "Release Manager" position; maybe funding from the ORT community would be possible?
 - Host docs directly at https://oss-review-toolkit.org/ instead of https://oss-review-toolkit.org/ort/?
 - Update from @vw-anton about the ORT talk.
 
