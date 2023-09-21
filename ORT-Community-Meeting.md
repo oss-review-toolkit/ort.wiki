@@ -26,6 +26,8 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 - Discussion about taking new features without also taking breaking changes
   - Mostly a resource issue, we'd need something like a "Release Manager" position; maybe funding from the ORT community would be possible?
 - Host docs directly at https://oss-review-toolkit.org/ instead of https://oss-review-toolkit.org/ort/?
+  - Maybe simply let https://oss-review-toolkit.org/ forward to https://oss-review-toolkit.org/ort/?
+  - Is https://docs.oss-review-toolkit.org/ also an option?
 - Update from @vw-anton about the ORT talk.
 
 #### 2023-09-14
