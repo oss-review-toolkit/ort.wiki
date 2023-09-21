@@ -35,6 +35,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
   - Is https://docs.oss-review-toolkit.org/ also an option?
 - Move more (currently duplicate) parts out of the main `README.md` to the docs site
   - @mnonnenmacher will prepare a PR
+- Have a look at @fviernau's PR: https://github.com/oss-review-toolkit/ort/pull/7488
 
 #### 2023-09-14
 
