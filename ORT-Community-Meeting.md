@@ -15,6 +15,12 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 - Allowing curating of copyright holders. (https://github.com/oss-review-toolkit/ort/issues/4519, @tsteenbe)
 - Replace license URLs with SWH content hashes. (https://github.com/oss-review-toolkit/ort/pull/5259, @sschuberth)
 
+#### 2023-09-21
+
+- [Release Notes](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2023-09-14..2023-09-20+label%3A"release+notes").
+- Sneak peek for new [auto-generated release notes](https://github.com/sschuberth/ort/releases/tag/untagged-4f4a6bb2a766a1b54bf3).
+- Update from @vw-anton about the ORT talk.
+
 #### 2023-09-14
 
 - [Release Notes](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2023-09-07..2023-09-13+label%3A"release+notes").
