@@ -8,6 +8,6 @@
     * Go to the *Staging Repositories* (select on the left-hand side under *Build Promotion*).
     * If no staging repository is shown, click on *Refresh* in the top bar.
     * Click on the staging repository, and use *Content* tab in the bottom area to inspect the artifacts for completeness and consistency.
-    * *Close* the staging repository.
-    * *Release* the closed staging repository.
+    * From the top bar, *Close* the staging repository.
+    * *Release* the closed staging repository (click on *Refresh* again if the button is grayed out).
   * Wait for artifacts to get [published on Maven Central](https://mvnrepository.com/artifact/org.ossreviewtoolkit).
