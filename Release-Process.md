@@ -4,7 +4,7 @@
   * `git push origin <tag>` (to push the created `<tag>` and trigger the release workflow on GitHub)
   * Wait for the [release workflow](https://github.com/oss-review-toolkit/ort/actions/workflows/release.yml) to succeed.
   * Inspect the [releases page](https://github.com/oss-review-toolkit/ort/releases).
-  * Go to the [OSSRH](https://oss.sonatype.org/) *staging repository* and:
+  * Go to the [OSSRH](https://oss.sonatype.org/) *Staging Repositories* (select on the left-hand side under *Build Promotion*) and:
     * Inspect the artifacts for completeness and consistency.
     * *Close* the staging repository.
     * *Release* the closed staging repository.
