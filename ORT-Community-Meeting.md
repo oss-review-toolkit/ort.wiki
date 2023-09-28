@@ -22,7 +22,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 #### 2023-09-28
 
 - [Release Notes](https://github.com/oss-review-toolkit/ort/releases/tag/2.0.0).
-- ORT Docker images published. Align on next steps.
+- ORT Docker images [published](https://github.com/orgs/oss-review-toolkit/packages). Align on next steps.
 - Update from @vw-anton about the ORT talk. -> Next week, 🎉!
 - ORT Community Day(s) planned for 6th & 7th of March 2024 at Bosch.IO Campus in Berlin-Tempelhof (FOSS Backstage is 4th & 5th of March 2024)
 
