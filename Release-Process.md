@@ -2,6 +2,7 @@
 * Once a week, before the [ORT Community Meeting](https://github.com/oss-review-toolkit/ort/wiki/ORT-Community-Meeting), the *core-dev* checks out the latest `main` and runs these commands locally:
   * `./gradlew releaseVersion` (to create a local release tag in Git)
   * `git push origin <tag>` (to push the created `<tag>` and trigger the release workflow on GitHub)
+* Then remotely:
   * Wait for the [release workflow](https://github.com/oss-review-toolkit/ort/actions/workflows/release.yml) to succeed.
   * Inspect the [releases page](https://github.com/oss-review-toolkit/ort/releases).
   * Login at [OSSRH](https://oss.sonatype.org/) and:
