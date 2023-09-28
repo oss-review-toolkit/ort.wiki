@@ -1,0 +1,1 @@
+Save the date for 6th & 7th of March 2024, directly following [FOSS Backstage 2024](https://24.foss-backstage.de/) on 4th & 5th of March, all in Berlin, Germany!
