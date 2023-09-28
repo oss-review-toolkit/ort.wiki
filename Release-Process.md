@@ -1,0 +1,11 @@
+* Any [*core-dev*](https://github.com/orgs/oss-review-toolkit/teams/core-devs) can technically do releases. So far, only @sschuberth has done releases, so ask him in case of questions.
+* Once a week, before the [ORT Community Meeting](https://github.com/oss-review-toolkit/ort/wiki/ORT-Community-Meeting), the *core-dev* checks out the latest `main` and runs these commands locally:
+  * `./gradlew releaseVersion` (to create a local release tag in Git)
+  * `git push origin <tag>` (to push the created `<tag>` and trigger the release workflow on GitHub)
+  * Wait for the [release workflow](https://github.com/oss-review-toolkit/ort/actions/workflows/release.yml) to succeed.
+  * Inspect the [releases page](https://github.com/oss-review-toolkit/ort/releases).
+  * Go to the [OSSRH](https://oss.sonatype.org/) *staging repository* and:
+    * Inspect the artifacts for completeness and consistency.
+    * *Close* the staging repository.
+    * *Release* the closed staging repository.
+  * Wait for artifacts to get [published on Maven Central](https://mvnrepository.com/artifact/org.ossreviewtoolkit).
