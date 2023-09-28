@@ -18,6 +18,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 #### 2023-09-28
 
 - [Release Notes](https://github.com/oss-review-toolkit/ort/releases/tag/2.0.0).
+- ORT Docker images published. Align on next steps.
 - Align work in docs.
 - Update from @vw-anton about the ORT talk.
 
