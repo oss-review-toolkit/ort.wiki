@@ -15,7 +15,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 #### 2023-10-05
 
-- [Release Notes](https://github.com/oss-review-toolkit/ort/releases).
+- [Release Notes](https://github.com/oss-review-toolkit/ort/releases/tag/3.0.0).
 - Talk from @vw-anton about Volkswagen's current and future use of ORT.
 - Align work in docs.
 
