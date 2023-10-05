@@ -8,16 +8,20 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 #### Future
 
+- Align work in docs.
 - Set processed declared licenses to NONE instead of empty. (https://github.com/oss-review-toolkit/ort/issues/2852, @sschuberth)
 - How to deal with https://github.com/jslicense/spdx-correct.js/blob/master/test.js? (@sschuberth)
 - Allowing curating of copyright holders. (https://github.com/oss-review-toolkit/ort/issues/4519, @tsteenbe)
 - Replace license URLs with SWH content hashes. (https://github.com/oss-review-toolkit/ort/pull/5259, @sschuberth)
 
+#### 2023-10-12
+
+- [Release Notes](https://github.com/oss-review-toolkit/ort/releases).
+
 #### 2023-10-05
 
 - [Release Notes](https://github.com/oss-review-toolkit/ort/releases/tag/3.0.0).
 - Talk from @vw-anton about Volkswagen's current and future use of ORT.
-- Align work in docs.
 
 #### 2023-09-28
 
