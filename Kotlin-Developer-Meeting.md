@@ -12,6 +12,7 @@ This page hosts the agenda of Kotlin / deeply technical topics to be discussed b
 
 - Consider replacing `SourceCodeOrigin` with `List<KnownProvenance>`.
   - No, probably better to separate configuration names from class hierarchies.
+- Discussion about Package manager implementations to [expose the types of packages they create as part of the API](https://github.com/oss-review-toolkit/ort/pull/7620#discussion_r1345450686).
 
 #### 2023-10-02
 
