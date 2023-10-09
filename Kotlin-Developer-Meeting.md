@@ -11,6 +11,7 @@ This page hosts the agenda of Kotlin / deeply technical topics to be discussed b
 #### 2023-10-09
 
 - Consider replacing `SourceCodeOrigin` with `List<KnownProvenance>`.
+  - No, probably better to separate configuration names from class hierarchies.
 
 #### 2023-10-02
 
