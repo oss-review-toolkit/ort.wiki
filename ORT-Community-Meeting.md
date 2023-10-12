@@ -16,7 +16,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 #### 2023-10-12
 
-- [Release Notes](https://github.com/oss-review-toolkit/ort/releases).
+- [Release Notes](https://github.com/oss-review-toolkit/ort/releases/tag/4.0.0).
 
 #### 2023-10-05
 
