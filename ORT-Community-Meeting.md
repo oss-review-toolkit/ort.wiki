@@ -17,6 +17,10 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 #### 2023-10-12
 
 - [Release Notes](https://github.com/oss-review-toolkit/ort/releases/tag/4.0.0).
+- Discussion about recent major version bumps and how to avoid breaking changes
+  - Split out code that is not core to ORT and version it independently (clients)
+  - Make more code internal so that API changes are not public / breaking
+  - Better document the area of breakage (API, configuration, etc.) similar to like we had for PRs
 - Contiune with [moving the docs and toturial directories to the root](https://github.com/oss-review-toolkit/ort/pull/7518)?
 
 #### 2023-10-05
