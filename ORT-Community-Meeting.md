@@ -8,7 +8,6 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 #### Future
 
-- Align work in docs.
 - Set processed declared licenses to NONE instead of empty. (https://github.com/oss-review-toolkit/ort/issues/2852, @sschuberth)
 - How to deal with https://github.com/jslicense/spdx-correct.js/blob/master/test.js? (@sschuberth)
 - Allowing curating of copyright holders. (https://github.com/oss-review-toolkit/ort/issues/4519, @tsteenbe)
@@ -21,7 +20,9 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
   - Split out code that is not core to ORT and version it independently (clients)
   - Make more code internal so that API changes are not public / breaking
   - Better document the area of breakage (API, configuration, etc.) similar to like we had for PRs
-- Contiune with [moving the docs and toturial directories to the root](https://github.com/oss-review-toolkit/ort/pull/7518)?
+- Continue with [moving the docs and tutorial directories to the root](https://github.com/oss-review-toolkit/ort/pull/7518)?
+  - @mnonnemacher and @tsteenbe will catch up with each other.
+- People who want to help with organizing the [ORT Community Day(s) 2024](https://github.com/oss-review-toolkit/ort/wiki/ORT-Community-Day(s)-2024), reach out to @tsteenbe.
 
 #### 2023-10-05
 
