@@ -9,6 +9,7 @@ This page hosts the agenda of Kotlin / deeply technical topics to be discussed b
 - Code style: Discuss nesting function inside functions. I hope we may end-up with a rule when it's ok / not ok to do.
 - Align on an approach of where plugin options should be parsed, see: https://github.com/oss-review-toolkit/ort/pull/7673#discussion_r1354273339
 - Should we support different configurations for the same scanner or different matchers for different storages? (https://github.com/oss-review-toolkit/ort/pull/7673#discussion_r1354338264)
+- Decide which content should stay in the README as most of it is currently duplicated in the docs.
 
 #### 2023-10-09
 
