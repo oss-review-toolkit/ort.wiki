@@ -15,12 +15,11 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 #### 2023-10-26 (skipped)
 
-- General unavailability of participants.
+- General unavailability of participants (vacation, conferences).
 
 #### 2023-10-19
 
 - [Release Notes](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2023-10-12..2023-10-18+label%3A"release+notes").
-- Skip next meeting due to autumn vacation in Germany (Berlin).
 
 #### 2023-10-12
 
