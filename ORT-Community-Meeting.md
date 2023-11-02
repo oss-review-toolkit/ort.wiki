@@ -13,6 +13,12 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 - Allowing curating of copyright holders. (https://github.com/oss-review-toolkit/ort/issues/4519, @tsteenbe)
 - Replace license URLs with SWH content hashes. (https://github.com/oss-review-toolkit/ort/pull/5259, @sschuberth)
 
+#### 2023-11-02 (skipped)
+
+- Creation of new ORT subdomain for Slack http://slack.oss-review-toolkit.org. Issue is that invite link is expired although it shouldn't, instead of updating the invite link into multiple places proposal is to include subdomain everywhere so we only have to update the link in one place. Also subdomain is easier to communicate (@tsteenbe)
+- Epic created to improve ORT's docs https://github.com/oss-review-toolkit/ort/issues/7793 (@tsteenbe)
+
+
 #### 2023-10-26 (skipped)
 
 - General unavailability of participants (vacation, conferences).
