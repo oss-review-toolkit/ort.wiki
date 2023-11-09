@@ -1,5 +1,12 @@
-## Save the date for 6th & 7th of March 2024, directly following [FOSS Backstage 2024](https://24.foss-backstage.de/) on 4th & 5th of March, both in Berlin, Germany!
+**Save the date for 6th & 7th of March 2024**
 
+Directly following [FOSS Backstage 2024](https://24.foss-backstage.de/) on 4th & 5th of March, we are organizing ORT Community Days 2024, both in Berlin, Germany!
+
+## Tickets
+
+Registration for ORT Community Days is not yet open, we recommend follow the [project's LinkedIn page][ort-linkedin] to stay up-to-date of community developments including Community Days tickets.
+
+You can already buy your tickets for [FOSS Backstage 2024](https://24.foss-backstage.de/) to learn more about what goes on behind the stages of Free and Open Source Software!
 
 ## Venue and Travel
 
@@ -27,7 +34,7 @@ Note that photographs and video recordings may be taken at the event for publici
 
 ### How can I register?
 
-Registration for ORT Community Days is not yet opened, we recommend you follow the [project's LinkedIn page][ort-linkedin] to stay up-to-date.
+Registration for ORT Community Days is not yet opened, we recommend you follow the [project's LinkedIn page][ort-linkedin] to stay up-to-date of community developments including Community Days tickets.
 
 ### How can I be a speaker at the event?
 
