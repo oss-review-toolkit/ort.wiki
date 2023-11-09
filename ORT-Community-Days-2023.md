@@ -69,7 +69,7 @@ Interested in presenting how ORT is used your organization? Or want to propose a
 
 The ORT Community Day will held _Ullsteinstraße 128 12109 Berlin_, on Day 1 will be in the office from Hella Aglaia and Day 2 in the Bosch IoT campus - both rooms are in the _same building_. 
 
-![ort-community-day-event-map](https://user-images.githubusercontent.com/435781/223445014-e35ffd7c-3d1e-4f90-996f-7a9810c3a42b.jpg)
+![ort-community-days-event-map](https://user-images.githubusercontent.com/435781/223445014-e35ffd7c-3d1e-4f90-996f-7a9810c3a42b.jpg)
 
 ### Public Transport
 
@@ -154,7 +154,7 @@ You can reach the ORT Community Day organizers at [events@oss-review-toolkit.org
 [ort-code-of-conduct]:https://github.com/oss-review-toolkit/.github/blob/main/CODE_OF_CONDUCT.md
 [ort-cd-linkedin]: https://www.linkedin.com/events/ortcommunityday7035294699800129536/
 [ort-community-day-organizers]: #ort-community-day-organizers
-[ort-slack]: https://join.slack.com/t/ort-talk/shared_invite/zt-1c7yi4sj6-mk7R1fAa6ZdW5MQ6DfAVRg
+[ort-slack]: https://slack.oss-review-toolkit.org
 [philippe-ombredanne]: https://github.com/pombredanne
 [scancode]: https://github.com/nexB/scancode-toolkit
 [sebastian-schuberth]: https://github.com/sschuberth
