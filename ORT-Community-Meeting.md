@@ -18,6 +18,8 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 - Release Notes for version [6.1.0](https://github.com/oss-review-toolkit/ort/releases/tag/6.1.0).
   - Will make another patch release today with a fix for bundling advisor plugins into the distribution.
 - ORT was ubiquitous at [Mercedes-Benz FOSS Convention](https://opensource.mercedes-benz.com/convention/): Bosch, EPAM, Cariad, Mercedes-Benz, Porsche, ...
+- Split https://github.com/oss-review-toolkit/ort/pull/7801 into more commits for a cleaner history.
+  - After the merge, old Docker images will be cleaned up.
 
 #### 2023-11-02
 
