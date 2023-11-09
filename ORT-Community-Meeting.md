@@ -16,6 +16,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 #### 2023-11-09
 
 - Release Notes for version [6.1.0](https://github.com/oss-review-toolkit/ort/releases/tag/6.1.0).
+- ORT was ubiquitous at [Mercedes-Benz FOSS Convention](https://opensource.mercedes-benz.com/convention/): Bosch, EPAM, Cariad, Mercedes-Benz, Porsche, ...
 
 #### 2023-11-02
 
