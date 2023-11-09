@@ -39,7 +39,7 @@ Currently we don't need sponsors but this may change in the future. Feel free to
 
 ## Contact
 
-You can reach the organizers at [events@oss-review-toolkit.org](mailto:events@oss-review-toolkit.org) or on the [#events Slack channel][ort-slack].
+You can reach the organizers at [events@oss-review-toolkit.org](mailto:events@oss-review-toolkit.org) or on the [#events ORT Slack channel][ort-slack].
 
 ### ORT Community Days Organizers
 * [Marcel Kurzmann][marcel-kurzmann]
