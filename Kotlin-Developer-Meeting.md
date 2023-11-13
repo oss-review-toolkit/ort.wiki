@@ -16,6 +16,7 @@ This page hosts the agenda of Kotlin / deeply technical topics to be discussed b
 - Where to [apply default values](https://github.com/oss-review-toolkit/ort/pull/7690#discussion_r1358327182) for advisor configuration?
 - [Align](https://github.com/oss-review-toolkit/ort/pull/7673#discussion_r1354273339) `create(options: Options)` implementations.
 - Get rid of [double `config`](https://github.com/oss-review-toolkit/ort/pull/7690/files#diff-01bbd0cb2e4bc60aa0000e11e5fe1f4e17e72669b1f9f2fa10dba4effa5ea024R376) nesting in ORT results for advisor / scanner configuration?
+  - We should try to avoid constructs like `val frontendUrl = ortResult.scanner?.config?.config?.get("DOS")?.options?.get("frontendUrl")`, maybe by introducing a helper extension function (as a smooth transition to an `interface`-based API).
 
 #### 2023-10-09
 
