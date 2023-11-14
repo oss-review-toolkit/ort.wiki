@@ -13,10 +13,15 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 - Allowing curating of copyright holders. (https://github.com/oss-review-toolkit/ort/issues/4519, @tsteenbe)
 - Replace license URLs with SWH content hashes. (https://github.com/oss-review-toolkit/ort/pull/5259, @sschuberth)
 
+#### 2023-11-16
+
+- Release Notes for version [X](https://github.com/oss-review-toolkit/ort/releases).
+- Proposal: Use the `latest` tag for Docker images built from `main` instead of pointing at the most recent versioned release.
+
 #### 2023-11-09
 
 - Release Notes for version [6.1.0](https://github.com/oss-review-toolkit/ort/releases/tag/6.1.0).
-  - Will make another patch release today with a fix for bundling advisor plugins into the distribution.
+  - Will make a [6.1.1](https://github.com/oss-review-toolkit/ort/releases/tag/6.1.1) patch release today with a fix for bundling advisor plugins into the distribution.
 - ORT was ubiquitous at [Mercedes-Benz FOSS Convention](https://opensource.mercedes-benz.com/convention/): Bosch, EPAM, Cariad, Mercedes-Benz, Porsche, ...
 - Split https://github.com/oss-review-toolkit/ort/pull/7801 into more commits for a cleaner history.
   - After the merge, old Docker images will be cleaned up.
