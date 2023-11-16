@@ -15,7 +15,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 #### 2023-11-16
 
-- Release Notes for version [X](https://github.com/oss-review-toolkit/ort/releases).
+- Release Notes for version [7.0.0](https://github.com/oss-review-toolkit/ort/releases/tag/7.0.0).
 - Reminder: The `latest` tag for Docker images points to the image build from the most recent Git version tag, while the `snapshot` Docker tag points to the most recent image built from `main`.
 
 #### 2023-11-09
