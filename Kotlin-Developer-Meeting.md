@@ -16,6 +16,7 @@ This page hosts the agenda of Kotlin / deeply technical topics to be discussed b
 - Merge https://github.com/oss-review-toolkit/ort/pull/7853 despite theoretical Docker image issues?
 - Don't let https://github.com/oss-review-toolkit/ort/pull/7888 linger around for too long.
 - Continue https://github.com/oss-review-toolkit/ort/pull/7697.
+- Let scanner wrapper implementations know what packages their have scanned in case of "monorepos".
 
 #### 2023-10-30
 
