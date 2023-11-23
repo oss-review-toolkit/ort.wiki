@@ -17,6 +17,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 - Release Notes for version [X](https://github.com/oss-review-toolkit/ort/releases/tag/X).
 - Discuss [reasons to use / keep the static HTML report](https://github.com/oss-review-toolkit/ort/pull/7916#issuecomment-1822405977).
+- (OH) Question: Does the Maven package manager support Eclipse p2 repositories based on [Tycho](https://tycho.eclipseprojects.io/doc/latest/)?
 
 #### 2023-11-16
 
