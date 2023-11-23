@@ -21,6 +21,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
   - Helio: Still in use, uses less memory than *generating* the web app report for large projects.
   - Frank: Static HTML is faster to generate, source code link feature still unique, searching throught the whole content is easier as not things need to expand with the mouse.
   - Jens: Faster to get / search the necessary information.
+- No objection to make `ReportTableModel` non-public.
 - (OH) Question: Does the Maven package manager support Eclipse p2 repositories based on [Tycho](https://tycho.eclipseprojects.io/doc/latest/)?
 
 #### 2023-11-16
