@@ -18,6 +18,9 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 - Release Notes for version [7.1.0](https://github.com/oss-review-toolkit/ort/releases/tag/7.1.0).
   - Hiccup in publishing artifacts to Maven Central, will republish later today.
 - Discuss [reasons to use / keep the static HTML report](https://github.com/oss-review-toolkit/ort/pull/7916#issuecomment-1822405977).
+  - Helio: Still in use, uses less memory than *generating* the web app report for large projects.
+  - Frank: Static HTML is faster to generate, source code link feature still unique, searching throught the whole content is easier as not things need to expand with the mouse.
+  - Jens: Faster to get / search the necessary information.
 - (OH) Question: Does the Maven package manager support Eclipse p2 repositories based on [Tycho](https://tycho.eclipseprojects.io/doc/latest/)?
 
 #### 2023-11-16
