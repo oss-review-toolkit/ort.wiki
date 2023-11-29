@@ -2,6 +2,14 @@
 
 Directly following [FOSS Backstage 2024](https://24.foss-backstage.de/) on 4th & 5th of March, we are organizing ORT Community Days 2024 on the 6th & 7th. Both in Berlin, Germany!
 
+What is this event about?
+
+The ORT Community Days are an opportunity for anyone who is looking to automate open source management within their organization whether license, security or ways of working. At the event several ORT users will share how they use ORT to manage their open source usage or contributions so whether you are new to ORT or an existing user this is the event to meet, learn and create with other ORT users.
+
+Join us on March 6-7 2024, in Bosch IoT Campus in Berlin for two days of presentations, workshops and brainstorms on all things ORT from sharing best practices, technical deep-dives till building processes with ORT.
+
+Please note that this is a community event and not a sales opportunity - vendors offering ORT related services are welcome as long as they are active contributors to the ORT community.
+
 ## Tickets
 
 Registration for ORT Community Days is not yet open, we recommend follow the [project's LinkedIn page][ort-linkedin] to stay up-to-date of community developments including Community Days tickets.
