@@ -26,7 +26,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
   - Frank: Static HTML is faster to generate, source code link feature still unique, searching through the whole content is easier as not things need to expand with the mouse.
   - Jens: Faster to get / search the necessary information.
 - No objection to make `ReportTableModel` non-public.
-- (OH) Question: Does the Maven package manager support Eclipse p2 repositories based on [Tycho](https://tycho.eclipseprojects.io/doc/latest/)?
+- Does the Maven package manager support Eclipse p2 repositories based on [Tycho](https://tycho.eclipseprojects.io/doc/latest/)? (@oheger-bosch)
   - Currently no OSGi support (maybe also [BndTool](https://github.com/oss-review-toolkit/ort/issues/623) is related); looking at [old SW360 Antenna code](https://github.com/eclipse-archived/antenna/issues/55) could be a good starting point.
 - Investigate Slack Huddles for future community meetings to give attendees access to text chat, and probably attract more people to join our Slack workspace in general.
 
