@@ -16,8 +16,8 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 #### 2023-12-07
 
 - Release Notes for version [9.0.0](https://github.com/oss-review-toolkit/ort/releases/tag/9.0.0).
-- Please migrate from `--skip-excluded` CLI options to `-P ort.<tool>.skipExcluded=true` CLI options for the respective `<tool>` or confgiguration optinsin `config.yml`.
-- There is a performance problem with the "DefaultDir" package curation provider with file systems mounted ovr NFS as it walks *all* files. Ideas are:
+- Please migrate from `--skip-excluded` CLI options to `-P ort.<tool>.skipExcluded=true` CLI options for the respective `<tool>` or configuration options in `config.yml`.
+- There is a performance problem with the "DefaultDir" package curation provider with file systems mounted over NFS as it walks *all* files. Ideas are:
   - Create an option for the provider to assume an `ort-config`-like layout which allows for a direct lookup.
   - Create a new provider which does the same thing.
   - Create an option for the "OrtConfig" provider to read from a directory instead of Git repository.
