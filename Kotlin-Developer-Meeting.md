@@ -11,9 +11,9 @@ This page hosts the agenda of Kotlin / deeply technical topics to be discussed b
 - Should we support different configurations for the same scanner or different matchers for different storages? (https://github.com/oss-review-toolkit/ort/pull/7673#discussion_r1354338264)
 - Decide which content should stay in the README as most of it is currently duplicated in the docs.
 
-#### 2023-12-04 (skipped)
+#### 2023-12-18
 
-Skipped due to general unavailability of participants.
+- Remove the [SpdxExpression.licenses()](https://github.com/oss-review-toolkit/ort/blob/979847bbb5a4558a7f8cbe2a7c5256600da913cb/utils/spdx/src/main/kotlin/SpdxExpression.kt#L114-L119) function as it makes it too easy to do "dangerous" things?
 
 #### 2023-11-27
 
@@ -38,10 +38,6 @@ Skipped due to general unavailability of participants.
 - Consider replacing `SourceCodeOrigin` with `List<KnownProvenance>`.
   - No, probably better to separate configuration names from class hierarchies.
 - Discussion about Package manager implementations to [expose the types of packages they create as part of the API](https://github.com/oss-review-toolkit/ort/pull/7620#discussion_r1345450686).
-
-#### 2023-10-02
-
-- Skip due to bridge day?
 
 #### 2023-09-18
 
@@ -120,44 +116,14 @@ Skipped due to general unavailability of participants.
 - Serialize resolved curation providers with empty curations? https://github.com/oss-review-toolkit/ort/blob/c14dee77330585cbcc41ce62a43d9e3a85ada07c/model/src/main/kotlin/ResolvedConfiguration.kt#L84
   -> Keep them for explicitness
 
-#### 2023-05-15
-
-Forgot to take notes (which probably means nothing really important was discussed / decided) 😆 
-
-#### 2023-05-08
-
-Forgot to take notes (which probably means nothing really important was discussed / decided) 😆 
-
-#### 2023-05-01 (skipped due to German holiday)
-
-#### 2023-04-24 (skipped)
-
-Skipped due to general unavailability of participants.
-
 #### 2023-04-17
 
 - Snippet scanner model changes (https://github.com/oss-review-toolkit/ort/pull/6791)
-
-#### 2023-04-10 (Easter holiday)
-
-Forgot to take notes (which probably means nothing really important was discussed / decided) 😆 
-
-#### 2023-04-03 (Easter holiday)
-
-Forgot to take notes (which probably means nothing really important was discussed / decided) 😆 
-
-#### 2023-03-27
-
-Forgot to take notes (which probably means nothing really important was discussed / decided) 😆 
 
 #### 2023-03-20
 
 - ORT Result API / [abstraction](https://github.com/oss-review-toolkit/ort/issues/5991)
   - Dependency Tree vs. Graph (https://github.com/oss-review-toolkit/ort/issues/3825)
-
-#### 2023-03-13 (skipped)
-
-Skipped due to general unavailability of participants.
 
 #### 2023-03-06
 
@@ -178,22 +144,10 @@ Skipped due to general unavailability of participants.
 * How to proceed with failing CI in https://github.com/oss-review-toolkit/ort/pull/6489?
   * Maven artifact caching issues were found and fixed
 
-#### 2023-02-13
-
-Forgot to take notes (which probably means nothing really important was discussed / decided) 😆 
-
 #### 2023-02-06
 
 - Give curation providers access to more metadata than just the package's `Identifier`: https://github.com/oss-review-toolkit/ort/pull/6387
 - Agree on how to fix https://github.com/oss-review-toolkit/ort/issues/3289.
-
-#### 2023-01-30
-
-Forgot to take notes (which probably means nothing really important was discussed / decided) 😆 
-
-#### 2023-01-23
-
-Forgot to take notes (which probably means nothing really important was discussed / decided) 😆 
 
 #### 2023-01-16
 
@@ -208,14 +162,6 @@ Forgot to take notes (which probably means nothing really important was discusse
 #### 2022-12-19
 
 - Stop using a `SortedSet` in `ProjectAnalyzerResult` (https://github.com/oss-review-toolkit/ort/pull/6244)
-
-#### 2022-12-12
-
-Forgot to take notes (which probably means nothing really important was discussed / decided) 😆 
-
-#### 2022-12-05 (skipped)
-
-Skipped due to general unavailability of participants.
 
 #### 2022-11-28
 
