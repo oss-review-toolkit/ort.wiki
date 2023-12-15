@@ -14,6 +14,10 @@ This page hosts the agenda of Kotlin / deeply technical topics to be discussed b
 #### 2023-12-18
 
 - Remove the [SpdxExpression.licenses()](https://github.com/oss-review-toolkit/ort/blob/979847bbb5a4558a7f8cbe2a7c5256600da913cb/utils/spdx/src/main/kotlin/SpdxExpression.kt#L114-L119) function as it makes it too easy to do "dangerous" things?
+- Replace the `ort-config`'s [`curation` project](https://github.com/oss-review-toolkit/ort-config/tree/main/tools/curations) with a [script-based solution](https://github.com/doubleopen-project/policy-configuration/pull/63)?
+- Discuss guidelines for `ort-config` contributions
+  - https://github.com/oss-review-toolkit/ort-config/pull/154
+  - https://github.com/oss-review-toolkit/ort-config/pull/156
 - Discuss https://github.com/oss-review-toolkit/ort/issues/7921, in particular 
   - https://github.com/oss-review-toolkit/ort/pull/8026
   - https://github.com/oss-review-toolkit/ort/pull/8039
