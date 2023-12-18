@@ -18,6 +18,7 @@ This page hosts the agenda of Kotlin / deeply technical topics to be discussed b
 - Discuss guidelines for `ort-config` contributions
   - https://github.com/oss-review-toolkit/ort-config/pull/154
   - https://github.com/oss-review-toolkit/ort-config/pull/156
+- Allow key / value pair as license categories with arbitrary values, see [this](https://github.com/doubleopen-project/policy-configuration/pull/65/files).
 - Discuss https://github.com/oss-review-toolkit/ort/issues/7921, in particular 
   - https://github.com/oss-review-toolkit/ort/pull/8026
   - https://github.com/oss-review-toolkit/ort/pull/8039
