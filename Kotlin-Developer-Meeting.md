@@ -11,14 +11,17 @@ This page hosts the agenda of Kotlin / deeply technical topics to be discussed b
 - Should we support different configurations for the same scanner or different matchers for different storages? (https://github.com/oss-review-toolkit/ort/pull/7673#discussion_r1354338264)
 - Decide which content should stay in the README as most of it is currently duplicated in the docs.
 
-#### 2023-12-18
+#### 2023-01-08
 
 - Remove the [SpdxExpression.licenses()](https://github.com/oss-review-toolkit/ort/blob/979847bbb5a4558a7f8cbe2a7c5256600da913cb/utils/spdx/src/main/kotlin/SpdxExpression.kt#L114-L119) function as it makes it too easy to do "dangerous" things?
 - Replace the `ort-config`'s [`curation` project](https://github.com/oss-review-toolkit/ort-config/tree/main/tools/curations) with a [script-based solution](https://github.com/doubleopen-project/policy-configuration/pull/63)?
+- Allow key / value pair as license categories with arbitrary values, see [this](https://github.com/doubleopen-project/policy-configuration/pull/65/files).
+
+#### 2023-12-18
+
 - Discuss guidelines for `ort-config` contributions
   - https://github.com/oss-review-toolkit/ort-config/pull/154
   - https://github.com/oss-review-toolkit/ort-config/pull/156
-- Allow key / value pair as license categories with arbitrary values, see [this](https://github.com/doubleopen-project/policy-configuration/pull/65/files).
 - Discuss https://github.com/oss-review-toolkit/ort/issues/7921, in particular 
   - https://github.com/oss-review-toolkit/ort/pull/8026
   - https://github.com/oss-review-toolkit/ort/pull/8039
