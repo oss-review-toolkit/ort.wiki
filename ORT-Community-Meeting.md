@@ -20,7 +20,11 @@ Next meeting in the new year!
 #### 2023-12-21
 
 - Release Notes for version [11.0.0](https://github.com/oss-review-toolkit/ort/releases/tag/11.0.0).
-- @vw-anton has a topic.
+- @vw-anton asks about how security vulnerabilitzies in ORT are handled, as he seen some to be reported in this tooling.
+  - We don't see anything being reported at
+    - https://github.com/oss-review-toolkit/ort/security
+    - https://sbom.sonatype.com/report/T1-118f0f57da8c6b3097cc-8d12be82800de-1703147258-6b9b8aa4b9fe4953ac61f68ba32c4c1e
+  - @vw-anton will share the details where his findings come from.
 
 #### 2023-12-14
 
