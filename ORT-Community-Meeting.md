@@ -15,7 +15,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 #### 2024-01-11
 
-Next meeting in the new year!
+First meeting in the new year!
 
 #### 2023-12-21
 
