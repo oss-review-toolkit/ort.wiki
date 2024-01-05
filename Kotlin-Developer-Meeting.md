@@ -13,6 +13,9 @@ This page hosts the agenda of Kotlin / deeply technical topics to be discussed b
 
 #### 2023-01-08
 
+- Scanner API improvements
+  - Teach `scanPackage` about the configured `sourceCodeOrigins`.
+  - Make the global scanner configuration accessible from scanner implementations.
 - Remove the [SpdxExpression.licenses()](https://github.com/oss-review-toolkit/ort/blob/979847bbb5a4558a7f8cbe2a7c5256600da913cb/utils/spdx/src/main/kotlin/SpdxExpression.kt#L114-L119) function as it makes it too easy to do "dangerous" things?
 - Replace the `ort-config`'s [`curation` project](https://github.com/oss-review-toolkit/ort-config/tree/main/tools/curations) with a [script-based solution](https://github.com/doubleopen-project/policy-configuration/pull/63)?
 - Allow key / value pair as license categories with arbitrary values, see [this](https://github.com/doubleopen-project/policy-configuration/pull/65/files).
