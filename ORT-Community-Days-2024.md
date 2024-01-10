@@ -10,9 +10,21 @@ Join us on March 6-7 2024, on Bosch IoT Campus in Berlin for two days of present
 
 Please note that this is a community event and not a sales opportunity - vendors offering ORT related services are welcome as long as they are active contributors to the ORT community.
 
-## Tickets
+## Registration
 
-Registration for ORT Community Days is not yet open, we recommend follow the [project's LinkedIn page][ort-linkedin] to stay up-to-date of community developments including Community Days tickets.
+**Event Registration Criteria: Embracing Collaboration & Diversity of Experiences**
+
+The ORT Community Days strive to bring together a varied mix of users and organizations. Our goal is to create an enriching environment where every participant has the opportunity to gain valuable insights. In order to achieve this, we are moving away from a first-come, first-served registration approach and implementing specific registration criteria.
+
+1. Priority will be given to individuals who fall into one or more of the following categories:
+1.> a. Contributors
+> b. Existing and new users
+> c. OSPO (Open Source Program Office) members
+1. Ideally, attendees should be able to join the event in person on both days.
+If you meet both criteria, please complete the Event Intake Form by clicking[ here](https://docs.google.com/forms/d/e/1FAIpQLSdocCKnElEJBo9dROFXmDFCwZnOd74tUGyMJT2lH_whdItqww/viewform?usp=sharing).
+Your active participation will contribute to the diverse and collaborative atmosphere we aim to create.
+To ensure a diverse representation, we will limit participation to a maximum of 4 individuals per organization in the event of a high volume of applications.
+Thank you for your understanding and commitment to making the ORT Community Days an inclusive and knowledge-rich experience for all.
 
 You can already buy your tickets for [FOSS Backstage 2024](https://24.foss-backstage.de/) to learn more about what goes on behind the stages of Free and Open Source Software!
 
