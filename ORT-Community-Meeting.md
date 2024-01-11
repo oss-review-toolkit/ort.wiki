@@ -19,6 +19,7 @@ First 2024 community meeting, happy new year!
 
 - Release Notes for version [12.0.0](https://github.com/oss-review-toolkit/ort/releases/tag/12.0.0).
 - Pointing out the discussion about ScanCode "tampering" with [Copyright symbols](https://github.com/nexB/scancode-toolkit/issues/3635) and [Umlauts](https://github.com/nexB/scancode-toolkit/issues/1566#issuecomment-1284208989).
+- The "ORT Server" has been announced as part of the [Eclipse Overlay](https://projects.eclipse.org/proposals/eclipse-overlay) project proposal.
 - Update on [ORT Community Days 2024](http://cd.oss-review-toolkit.org/) (@tsteenbe)
 
 #### 2023-12-21
