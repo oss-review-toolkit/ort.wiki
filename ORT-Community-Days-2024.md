@@ -30,7 +30,7 @@ To ensure a diverse representation, in the event of a high volume of application
 
 Thank you for your understanding and commitment to making the ORT Community Days an inclusive and knowledge-rich experience for all.
 
-You can already buy your tickets for [FOSS Backstage 2024](https://24.foss-backstage.de/) to learn more about what goes on behind the stages of Free and Open Source Software!
+Want to learn more about what goes on behind the stages of Free and Open Source Software? Then we recommend you combine your registration to ORT Community Days with a ticket to the [FOSS Backstage 2024](https://24.foss-backstage.de/) conference which is also in Berlin on March 4 & 5th.
 
 ## Venue and Travel
 
@@ -58,7 +58,7 @@ Note that photographs and video recordings may be taken at the event for publici
 
 ### How can I register?
 
-Registration for ORT Community Days is not yet opened, we recommend you follow the [project's LinkedIn page][ort-linkedin] to stay up-to-date of community developments including Community Days tickets.
+See above [registration][ort-cd-registration] section, if you run into any issues or have question please email [events@oss-review-toolkit.org](mailto:events@oss-review-toolkit.org).
 
 ### How can I be a speaker at the event?
 
@@ -75,6 +75,7 @@ You can reach the organizers at [events@oss-review-toolkit.org](mailto:events@os
 ### ORT Community Days Organizers
 * [Marcel Kurzmann][marcel-kurzmann]
 * [Nick Vidal][nick-vidal]
+* [Nikola Babadzhanov][nikola-babadzhanov]
 * [Surya Santhi][surya-santhi]
 * [Thomas Steenbergen][thomas-steenbergen]
 
@@ -82,7 +83,9 @@ You can reach the organizers at [events@oss-review-toolkit.org](mailto:events@os
 [lf-antitrust-policy]: https://www.linuxfoundation.org/legal/antitrust-policy
 [marcel-kurzmann]: https://www.linkedin.com/in/marcel-kurzmann/
 [nick-vidal]: https://www.linkedin.com/in/nickvidal/
+[nikola-babadzhanov]: https://www.linkedin.com/in/nikola-babadzhanov-2b0a73173/
 [ort]: https://github.com/oss-review-toolkit/ort
+[ort-cd-registration]: https://github.com/oss-review-toolkit/ort/wiki/ORT-Community-Days-2024#registration--jan-15---feb-02-2024
 [ort-code-of-conduct]:https://github.com/oss-review-toolkit/.github/blob/main/CODE_OF_CONDUCT.md
 [ort-linkedin]: https://www.linkedin.com/company/oss-review-toolkit
 [ort-slack]: https://slack.oss-review-toolkit.org
