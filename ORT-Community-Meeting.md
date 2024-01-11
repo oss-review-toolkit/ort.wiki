@@ -15,7 +15,9 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 #### 2024-01-11
 
-First meeting in the new year!
+First 2024 community meeting, happy new year! 
+
+- Update on [ORT Community Days 2024](http://cd.oss-review-toolkit.org/) (@tsteenbe)
 
 #### 2023-12-21
 
