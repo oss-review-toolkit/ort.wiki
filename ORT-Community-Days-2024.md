@@ -56,9 +56,13 @@ Note that photographs and video recordings may be taken at the event for publici
 
 ## FAQ
 
+### Why should I attend?
+
+The ORT Community Days brings together a unique mix of user and organizations all interested in automating open source management whether license, security or ways of working and sharing their experiences under [Chatham house rule][chatham-house-rule]. To give you a better idea of past attendees and talks we recommend you have a look at last year's [schedule][ort-cd-2023-schedule].
+
 ### How can I register?
 
-See above [registration][ort-cd-registration] section, if you run into any issues or have question please email [events@oss-review-toolkit.org](mailto:events@oss-review-toolkit.org).
+See[registration][ort-cd-registration] section above, if you run into any issues or have question please email [events@oss-review-toolkit.org](mailto:events@oss-review-toolkit.org).
 
 ### How can I be a speaker at the event?
 
@@ -85,6 +89,7 @@ You can reach the organizers at [events@oss-review-toolkit.org](mailto:events@os
 [nick-vidal]: https://www.linkedin.com/in/nickvidal/
 [nikola-babadzhanov]: https://www.linkedin.com/in/nikola-babadzhanov-2b0a73173/
 [ort]: https://github.com/oss-review-toolkit/ort
+[ort-cd-2023-schedule]: https://github.com/oss-review-toolkit/ort/wiki/ORT-Community-Days-2023#schedule
 [ort-cd-registration]: https://github.com/oss-review-toolkit/ort/wiki/ORT-Community-Days-2024#registration--jan-15---feb-02-2024
 [ort-code-of-conduct]:https://github.com/oss-review-toolkit/.github/blob/main/CODE_OF_CONDUCT.md
 [ort-linkedin]: https://www.linkedin.com/company/oss-review-toolkit
