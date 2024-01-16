@@ -34,13 +34,13 @@ Want to learn more about what goes on behind the stages of Free and Open Source 
 
 ## Call for Speakers
 
-We welcome submissions on any topic related to the OSS Review Toolkit (ORT) or the communities around ORT, license compliance, open source security or SBOMs. Call for Speakers (CfP) will be open until February 16th, 2024.
+We welcome talk submissions on any topic related to the OSS Review Toolkit (ORT) or the communities around ORT like license compliance, open source security or SBOMs. Call for Speakers (CfP) will be open until February 16th, 2024.
 
 We are specifically looking for presentations in the following categories:
 
 * Showcases of how you or your organization use ORT to manage your open source usage or contributions
-* Talks from organizations or people new to the ORT community
-* Talks on aimed at aligning or growing the ORT project or community in specific topics (e.g. how to best implement SBOMs, automate open source management)
+* Talks on ORT adoption experiences from organizations or people new to the ORT community
+* Talks aimed at aligning or growing the ORT project or community in specific topics (e.g. how to best implement SBOMs, automate open source management, etc.)
 
 Please note that this is a community event and not a sales opportunity - talks from vendors offering ORT related services are welcome as long as they are active contributors to the ORT community.
 
@@ -50,7 +50,7 @@ We are planning for all talks (except for some sessions) to be 30 minutes long, 
 
 ### Submission
 
-Please use this [form][ort-cd-cfp-form] to submit a talk, or in case you can't use Google forms email the title, abstract of your talk and a short bio of yourself to [events@oss-review-toolkit.org](mailto:events@oss-review-toolkit.org).
+Please use this [form][ort-cd-cfp-form] to submit a talk, or in case you can't use Google forms, email the title, abstract of your talk and a short bio of yourself to [events@oss-review-toolkit.org](mailto:events@oss-review-toolkit.org).
 
 ## Venue and Travel
 
