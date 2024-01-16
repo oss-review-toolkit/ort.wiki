@@ -48,7 +48,7 @@ We are planning for all talks (except for some sessions) to be 30 minutes long, 
 
 ### Submission
 
-Please use this [form][ort-cd-cfp-form] to submit a talk, or in case you can't use Google forms email an title, abstract of your talk and a short bio of yourself to [events@oss-review-toolkit.org](mailto:events@oss-review-toolkit.org).
+Please use this [form][ort-cd-cfp-form] to submit a talk, or in case you can't use Google forms email the title, abstract of your talk and a short bio of yourself to [events@oss-review-toolkit.org](mailto:events@oss-review-toolkit.org).
 
 ## Venue and Travel
 
