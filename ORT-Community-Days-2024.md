@@ -1,6 +1,6 @@
 # Save the date!
 
-Directly following [FOSS Backstage 2024](https://24.foss-backstage.de/) on 4th & 5th of March, we are organizing **ORT Community Days 2024 on the 6th & 7th**. Both in Berlin, Germany!
+Directly following [FOSS Backstage 2024](https://24.foss-backstage.de/) (on 4th & 5th of March), we are organizing **ORT Community Days 2024 on the 6th & 7th**. Both in Berlin, Germany!
 
 ## About
 
