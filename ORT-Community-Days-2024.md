@@ -1,10 +1,6 @@
 # Save the date!
 
-Directly following [FOSS Backstage 2024](https://24.foss-backstage.de/) (on 4th & 5th of March), we are organizing
-
-**ORT Community Days 2024 on the 6th & 7th**
-
-Both in Berlin, Germany!
+Directly following [FOSS Backstage 2024](https://24.foss-backstage.de/) on 4th & 5th of March, we are organizing ORT Community Days 2024 on the 6th & 7th. Both in Berlin, Germany!
 
 ## About
 
@@ -36,6 +32,24 @@ Thank you for your understanding and commitment to making the ORT Community Days
 
 Want to learn more about what goes on behind the stages of Free and Open Source Software? Then we recommend you combine your registration to ORT Community Days with a ticket to the [FOSS Backstage 2024](https://24.foss-backstage.de/) conference which is also in Berlin on March 4 & 5th.
 
+## Call for Speakers
+
+We welcome submissions on any topic related to the OSS Review Toolkit (ORT) or the communities around ORT, license compliance, open source security or SBOMs. Call for Speakers (CfP) will be open until February 16th, 2024.
+
+We are specifically looking for presentations in the following categories:
+
+* Showcases of users on how used ORT within their organizations
+* Talks from organizations or people new to the ORT community
+* Talks on aimed at aligning or growing the ORT project or community in specific topics (e.g. how to best implement SBOMs)
+
+### Session length
+
+We are planning for all talks (except for some sessions) to be 30 minutes long, inclusive of optional Q&A.
+
+### Submission
+
+Please use this [form][ort-cd-cfp-form] to submit a talk, or in case you can't use Google forms email an title, abstract of your talk and a short bio of yourself to [events@oss-review-toolkit.org](mailto:events@oss-review-toolkit.org).
+
 ## Venue and Travel
 
 The ORT Community Days will held _Ullsteinstraße 128, 12109 Berlin_, on the Bosch IoT campus. 
@@ -51,7 +65,6 @@ The ORT Community Days will held _Ullsteinstraße 128, 12109 Berlin_, on the Bos
 
 There is street parking available around the Ullsteinstraße for which you may need to pay.
 
-
 ## Event Policies
 
 The Community Day will be under [Chatham House Rule][chatham-house-rule], ORT's [Code of Conduct][ort-code-of-conduct] and the [Linux Foundation's antitrust policy][lf-antitrust-policy].
@@ -66,15 +79,15 @@ The ORT Community Days brings together a unique mix of user and organizations al
 
 ### How can I register?
 
-See[registration][ort-cd-registration] section above, if you run into any issues or have question please email [events@oss-review-toolkit.org](mailto:events@oss-review-toolkit.org).
+See [registration][ort-cd-registration] section above, if you run into any issues or have question please email [events@oss-review-toolkit.org](mailto:events@oss-review-toolkit.org).
 
 ### How can I be a speaker at the event?
 
-Simply email an abstract of your talk to [events@oss-review-toolkit.org](mailto:events@oss-review-toolkit.org) to get the ball rolling.
+See our [call for speakers][ort-cd-cfp] section above, if you have any other questions or inquiries please email [events@oss-review-toolkit.org](mailto:events@oss-review-toolkit.org).
 
 ### Is there option to sponsor the ORT Community Days?
 
-Currently we don't need sponsors but this may change in the future. Feel free to drop us an [e-mail](mailto:events@oss-review-toolkit.org) if you are interested in sponsoring or want to provide swag.
+Yes there is, if you or your organization is interested in sponsoring or willing to provide swag please email[events@oss-review-toolkit.org](mailto:events@oss-review-toolkit.org).
 
 ## Contact
 
@@ -94,6 +107,8 @@ You can reach the organizers at [events@oss-review-toolkit.org](mailto:events@os
 [nikola-babadzhanov]: https://www.linkedin.com/in/nikola-babadzhanov-2b0a73173/
 [ort]: https://github.com/oss-review-toolkit/ort
 [ort-cd-2023-schedule]: https://github.com/oss-review-toolkit/ort/wiki/ORT-Community-Days-2023#schedule
+[ort-cd-cfp]: https://github.com/oss-review-toolkit/ort/wiki/ORT-Community-Days-2024#call-for-speakers
+[ort-cd-cfp-form]: https://docs.google.com/forms/d/e/1FAIpQLSeXipuL-osXg8MqRLEZtkVlKEJ4sQVI4oe1bGLNcrYnw1-AVA/viewform?usp=sf_link
 [ort-cd-registration]: https://github.com/oss-review-toolkit/ort/wiki/ORT-Community-Days-2024#registration--jan-15---feb-02-2024
 [ort-code-of-conduct]:https://github.com/oss-review-toolkit/.github/blob/main/CODE_OF_CONDUCT.md
 [ort-linkedin]: https://www.linkedin.com/company/oss-review-toolkit
