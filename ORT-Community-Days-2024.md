@@ -38,9 +38,11 @@ We welcome submissions on any topic related to the OSS Review Toolkit (ORT) or t
 
 We are specifically looking for presentations in the following categories:
 
-* Showcases of users on how used ORT within their organizations
+* Showcases of how you or your organization use ORT to manage your open source usage or contributions
 * Talks from organizations or people new to the ORT community
-* Talks on aimed at aligning or growing the ORT project or community in specific topics (e.g. how to best implement SBOMs)
+* Talks on aimed at aligning or growing the ORT project or community in specific topics (e.g. how to best implement SBOMs, automate open source management)
+
+Please note that this is a community event and not a sales opportunity - talks from vendors offering ORT related services are welcome as long as they are active contributors to the ORT community.
 
 ### Session length
 
