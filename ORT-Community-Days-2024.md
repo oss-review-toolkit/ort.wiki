@@ -34,7 +34,7 @@ Want to learn more about what goes on behind the stages of Free and Open Source 
 
 ## Call for Speakers
 
-We welcome talk submissions on any topic related to the OSS Review Toolkit (ORT) or the communities around ORT like license compliance, open source security or SBOMs. Call for Speakers (CfP) will be open until February 16th, 2024.
+We welcome talk submissions on any topic related to the OSS Review Toolkit (ORT) or the communities around ORT like license compliance, open source security or SBOMs. To give you a better idea of past attendees and talks we recommend you have a look at last year's [schedule][ort-cd-2023-schedule].
 
 We are specifically looking for presentations in the following categories:
 
@@ -44,13 +44,17 @@ We are specifically looking for presentations in the following categories:
 
 Please note that this is a community event and not a sales opportunity - talks from vendors offering ORT related services are welcome as long as they are active contributors to the ORT community.
 
-### Session length
+### Session Length
 
 We are planning for all talks (except for some sessions) to be 30 minutes long, inclusive of optional Q&A.
 
 ### Submission
 
 Please use this [form][ort-cd-cfp-form] to submit a talk, or in case you can't use Google forms, email the title, abstract of your talk and a short bio of yourself to [events@oss-review-toolkit.org](mailto:events@oss-review-toolkit.org).
+
+### Submission Deadline / CfP Close
+
+Call for Speakers (CfP) will be open until February 16th, 2024.
 
 ## Venue and Travel
 
@@ -89,7 +93,7 @@ See our [call for speakers][ort-cd-cfp] section above, if you have any other que
 
 ### Is there option to sponsor the ORT Community Days?
 
-Yes there is, if you or your organization is interested in sponsoring or willing to provide swag please email[events@oss-review-toolkit.org](mailto:events@oss-review-toolkit.org).
+Yes there is, if you or your organization is interested in sponsoring or willing to provide swag please email [events@oss-review-toolkit.org](mailto:events@oss-review-toolkit.org).
 
 ## Contact
 
