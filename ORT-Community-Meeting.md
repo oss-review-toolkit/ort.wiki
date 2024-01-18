@@ -16,6 +16,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 #### 2024-01-18
 
 - Release Notes for version [13.0.0](https://github.com/oss-review-toolkit/ort/releases/tag/13.0.0).
+- [ORT Community Days 2024](http://cd.oss-review-toolkit.org/): Registration and Call for Speakers is open. Seats are limited so [reserve yours](https://docs.google.com/forms/d/e/1FAIpQLSdocCKnElEJBo9dROFXmDFCwZnOd74tUGyMJT2lH_whdItqww/viewform?usp=sharing) asap - if would like to speak submit your talk via this [form](https://docs.google.com/forms/d/e/1FAIpQLSeXipuL-osXg8MqRLEZtkVlKEJ4sQVI4oe1bGLNcrYnw1-AVA/viewform?usp=sf_link).
 
 #### 2024-01-11
 
