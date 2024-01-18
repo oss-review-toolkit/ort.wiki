@@ -13,9 +13,13 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 - Allowing curating of copyright holders. (https://github.com/oss-review-toolkit/ort/issues/4519, @tsteenbe)
 - Replace license URLs with SWH content hashes. (https://github.com/oss-review-toolkit/ort/pull/5259, @sschuberth)
 
+#### 2024-01-18
+
+- Release Notes for version [13.0.0](https://github.com/oss-review-toolkit/ort/releases/tag/13.0.0).
+
 #### 2024-01-11
 
-First 2024 community meeting, happy new year! 
+First weekly meeting in 2024, happy new year! 
 
 - Release Notes for version [12.0.0](https://github.com/oss-review-toolkit/ort/releases/tag/12.0.0).
 - Pointing out the discussion about ScanCode "tampering" with [Copyright symbols](https://github.com/nexB/scancode-toolkit/issues/3635) and [Umlauts](https://github.com/nexB/scancode-toolkit/issues/1566#issuecomment-1284208989).
