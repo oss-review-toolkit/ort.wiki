@@ -91,6 +91,10 @@ See [registration][ort-cd-registration] section above, if you run into any issue
 
 See our [call for speakers][ort-cd-cfp] section above, if you have any other questions or inquiries please email [events@oss-review-toolkit.org](mailto:events@oss-review-toolkit.org).
 
+### I would like to speak but I am unable to attend, can I present remotely?
+
+Yes you can, simply indicate in the [speaker form][ort-cd-cfp-form] that you would like to present remotely and once scheduled we will send you a meeting invite with a Microsoft Teams link.
+
 ### Is there an option to join the ORT Community Days remotely?
 
 ORT Community Days is mostly an in-person event but for a few talks the speaker will be presenting remotely via Microsoft Teams.  If you are unable to attend in-person but would like to attend the remote speaker sessions, then use this [form][ort-cd-registration-remote] to register. Once the schedule is announced we will send registered remote attendees a meeting invite with a Teams link.
