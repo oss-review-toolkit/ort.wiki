@@ -93,7 +93,7 @@ See our [call for speakers][ort-cd-cfp] section above, if you have any other que
 
 ### Is there an option to join the ORT Community Days remotely?
 
-ORT Community Days is mostly an in-person event but for a few talks the speaker will be presenting remotely via Microsoft Teams.  If you are unable to attend in-person but would like to attend the remote speaker sessions then use this [form][ort-cd-registration-remote] to register. Once the schedule is announced we will send registered remote attendees a meeting invite with a Teams link.
+ORT Community Days is mostly an in-person event but for a few talks the speaker will be presenting remotely via Microsoft Teams.  If you are unable to attend in-person but would like to attend the remote speaker sessions, then use this [form][ort-cd-registration-remote] to register. Once the schedule is announced we will send registered remote attendees a meeting invite with a Teams link.
 
 ### Is there option to sponsor the ORT Community Days?
 
