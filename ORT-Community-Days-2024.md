@@ -91,6 +91,10 @@ See [registration][ort-cd-registration] section above, if you run into any issue
 
 See our [call for speakers][ort-cd-cfp] section above, if you have any other questions or inquiries please email [events@oss-review-toolkit.org](mailto:events@oss-review-toolkit.org).
 
+### Is there an option to join the ORT Community Days remotely?
+
+ORT Community Days is mostly an in-person event but for a few talks the speaker will be presenting remotely via Microsoft Teams.  If you are unable to attend in-person then use this[form](ort-cd-registration-remote) to register to join remote speaker sessions. Once the schedule is announced we will send you meeting invites with Teams link.
+
 ### Is there option to sponsor the ORT Community Days?
 
 Yes there is, if you or your organization is interested in sponsoring or willing to provide swag please email [events@oss-review-toolkit.org](mailto:events@oss-review-toolkit.org).
@@ -116,6 +120,7 @@ You can reach the organizers at [events@oss-review-toolkit.org](mailto:events@os
 [ort-cd-cfp]: https://github.com/oss-review-toolkit/ort/wiki/ORT-Community-Days-2024#call-for-speakers
 [ort-cd-cfp-form]: https://docs.google.com/forms/d/e/1FAIpQLSeXipuL-osXg8MqRLEZtkVlKEJ4sQVI4oe1bGLNcrYnw1-AVA/viewform?usp=sf_link
 [ort-cd-registration]: https://github.com/oss-review-toolkit/ort/wiki/ORT-Community-Days-2024#registration--jan-15---feb-02-2024
+[ort-cd-registration-remote]: https://docs.google.com/forms/d/e/1FAIpQLScSfgIn-riIOHWyUx8I66Bx3_t8N8X_wSuHtMbHAyzmjz2m6Q/viewform?usp=sf_link
 [ort-code-of-conduct]:https://github.com/oss-review-toolkit/.github/blob/main/CODE_OF_CONDUCT.md
 [ort-linkedin]: https://www.linkedin.com/company/oss-review-toolkit
 [ort-slack]: https://slack.oss-review-toolkit.org
