@@ -17,7 +17,9 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 - Release Notes for version [14.0.0](https://github.com/oss-review-toolkit/ort/releases/tag/14.0.0).
 - Discuss https://github.com/oss-review-toolkit/ort/issues/8052.
+  - Community feedback is for a reporter-specific option.
 - Discuss https://github.com/oss-review-toolkit/ort/issues/7186.
+  - Community feedback is for simplifying the `given` term to semantically equivalent terms.
 
 #### 2024-01-18
 
