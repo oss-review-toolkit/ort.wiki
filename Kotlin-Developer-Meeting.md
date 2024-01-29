@@ -13,6 +13,7 @@ This page hosts the agenda of Kotlin / deeply technical topics to be discussed b
 
 #### 2023-01-29
 
+- Proceed with https://github.com/oss-review-toolkit/ort/pull/8152.
 - Do we [finally](https://github.com/oss-review-toolkit/ort/issues/8187) want to officially support analyzing projects that are not under version control?
 
 #### 2023-01-08
