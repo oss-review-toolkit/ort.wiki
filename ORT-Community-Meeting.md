@@ -15,6 +15,9 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 #### 2024-02-01
 
+#### 2024-02-01
+
+- Release Notes for version [15.0.0](https://github.com/oss-review-toolkit/ort/releases/tag/15.0.0).
 - What to do about broken Git sparse checkouts? (https://github.com/oss-review-toolkit/ort/issues/8195, @mnonnenmacher)
 
 #### 2024-01-25
