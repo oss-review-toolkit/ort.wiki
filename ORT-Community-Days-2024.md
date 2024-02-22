@@ -14,7 +14,32 @@ Join us on March 6-7 2024, on Bosch IoT Campus in Berlin for two days of present
 
 Please note that this is a community event and not a sales opportunity - vendors offering ORT related services are welcome as long as they are active contributors to the ORT community.
 
-## Registration : Jan 15 - Feb 02, 2024
+## Schedule
+
+Below you can find the **preliminary** schedule - expect some slots to change.
+
+### Day 1, March 6
+
+| Agenda | Time | Session Details | Speaker | 
+| ----------- | ----------- | ----------- | ----------- |
+|Doors open and hallway track | 08:45 - 09:00 | | |
+|Welcome | 09:00 - 09:10| | [Community Day organizers](#ort-community-day-organizers)|
+|Community Poll | 09:10 - 09:30| A quick poll within of attendees expectations and their #1 hot topic. | Moderated by [Nick Vidal][nick-vidal] & [Thomas Steenbergen][thomas-steenbergen] |
+|Fireside chat with ORT Technical Steering Committee | 09:30 - 10:15| Informal interview / Q&A session | Moderated by [Nick Vidal][nick-vidal]. |
+|What’s new in AboutCode: ScanCode, MatchCode, VulnerableCode, and beyond | 10:15 - 10:45| ORT uses ScanCode and other AboutCode tools for code analysis. In this talk, Philippe will present the latest features in the AboutCode stack of open source tools and open data, and how ORT users can benefit. | Philippe Ombredanne |
+|Curation of ORT output - useful features from the perspective of FOSS license compliance | 10:45 - 11:15 | ORT provides helpful information about the FOSS licenses used in a piece of software. However, to create an SBOM or a reliable license information document manual review and curation is needed. This talk may be a starting point for the discussion about how to consider typical requirements from a lawyer's perspective. | Till Jaeger |
+|Eclipse Apoapsis | 11:15 - 11:45| Creating and processing SBOMs at scale based on Open Source solutions: Intro to a new [Eclipse Foundation Project Apoapsis](https://projects.eclipse.org/projects/technology.apoapsis) providing a server concept to run continuous Software Composition Analysis for a large number of heterogeneous repositories. The talk will show the general setup how you can continuously generate your SBOMs and reports and provide the status of the published reference implementation the "ORT-Server".  | Martin Nonnenmacher |
+|Update from Double Open Project | 11:45 - 12:15| | ... | [Sebastian Schuberth][[sebastian-schuberth] |
+|Lunch | 12:15 - 13:15| Sponsored by Bosch | |
+|Abstracting a Snippet Scanner in a Multi-Company Setup with ORT | 12:15 - 13:15| Open source management use cases within Bosch have evolved significantly over the years, and thus the way in which we use ORT also had to be adapted. This talk will focus on one such special use case. It features a setup with development activities involving more than one company where the use of a remote snippet scanner via the UI was not an option, and where the reproducibility of the results beyond the scope of the joint project had to be ensured. In it, we will present the ORT snippet choice feature which we developed to address such a use case. A good practice for performing open source management is to split the activity between a project review, i.e. scan your own code with a snippet scanner, and a dependency review for the open source components, which ideally are collated via a package manager that can be leveraged by a tool such as the ORT Analyzer. However, we were recently presented with a use case that did not fit well into this standard approach. The key difference was the inability to use a remote snippet scanner instance with UI access to perform the project review, combined with a multi-company setup that required the snippet identifications to be reproducible beyond the scope of the joint project. Thus, a solution was needed which both enables a non-interactive approach to snippet handling, and ensures the results of the snippet handling are not tied to a particular snippet scanner instance but instead are stored locally. To address this problem, a decision was made to wrap away the underlying snippet scanner and perform all the snippet identifications in the .ort.yml file via configuration-as-code. We called this the "snippet choice" feature. It currently works with FossID and we are working on merging it to the ORT upstream. In the future it could potentially be extended to work with other snippet scanners as well, such as ScanOSS. | Vladimir Slavov |
+| Open Slot | 14:00 - 14:30| To be be announced soon... | |
+| Break | 14:30 - 14:45| | |
+| Break-out sessions | 14:45 - 17:15| | |
+| Break-out sessions | 14:45 - 17:15| Summary of break-out sessions by session leads plus closing words | [Community Day organizers](#ort-community-day-organizers)|
+| Evening Social | 18:00 - 21:00| Dinner in local restaurant - participants pay for themselves|
+
+
+## Registration
 
 **Event Registration Criteria: Embracing Collaboration & Diversity of Experiences**
 
@@ -35,30 +60,6 @@ To ensure a diverse representation, in the event of a high volume of application
 Thank you for your understanding and commitment to making the ORT Community Days an inclusive and knowledge-rich experience for all.
 
 Want to learn more about what goes on behind the stages of Free and Open Source Software? Then we recommend you combine your registration to ORT Community Days with a ticket to the [FOSS Backstage 2024](https://24.foss-backstage.de/) conference which is also in Berlin on March 4 & 5th.
-
-## Call for Speakers
-
-We welcome talk submissions on any topic related to the OSS Review Toolkit (ORT) or the communities around ORT like license compliance, open source security or SBOMs. To give you a better idea of past attendees and talks we recommend you have a look at last year's [schedule][ort-cd-2023-schedule].
-
-We are specifically looking for presentations in the following categories:
-
-* Showcases of how you or your organization use ORT to manage your open source usage or contributions
-* Talks on ORT adoption experiences from organizations or people new to the ORT community
-* Talks aimed at aligning or growing the ORT project or community in specific topics (e.g. how to best implement SBOMs, automate open source management, etc.)
-
-Please note that this is a community event and not a sales opportunity - talks from vendors offering ORT related services are welcome as long as they are active contributors to the ORT community.
-
-### Session Length
-
-We are planning for all talks (except for some sessions) to be 30 minutes long, inclusive of optional Q&A.
-
-### Submission
-
-Please use this [form][ort-cd-cfp-form] to submit a talk, or in case you can't use Google forms, email the title, abstract of your talk and a short bio of yourself to [events@oss-review-toolkit.org](mailto:events@oss-review-toolkit.org).
-
-### Submission Deadline / CfP Close
-
-Call for Speakers (CfP) will be open until February 16th, 2024.
 
 ## Venue and Travel
 
