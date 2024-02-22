@@ -65,7 +65,7 @@ The ORT Community Days strive to bring together a varied mix of users and organi
 
 2. Ideally, attendees should be able to join the event in person on both days.
 
-**If you meet both criteria, please complete the Event Intake Form by clicking** [**here**](https://docs.google.com/forms/d/e/1FAIpQLSdocCKnElEJBo9dROFXmDFCwZnOd74tUGyMJT2lH_whdItqww/viewform?usp=sharing).
+**Officially the registration closed on February 16th but we still have some seats free. If you meet both criteria, please complete the Event Intake Form by clicking** [**here**](https://docs.google.com/forms/d/e/1FAIpQLSdocCKnElEJBo9dROFXmDFCwZnOd74tUGyMJT2lH_whdItqww/viewform?usp=sharing).
 
 To ensure a diverse representation, in the event of a high volume of applications we will limit participation to a maximum of 4 individuals per organization, except the host location for logistical reasons. Registration closes on February 02, 2024. 
 
