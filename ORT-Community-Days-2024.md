@@ -20,24 +20,37 @@ Below you can find the **preliminary** schedule - expect some slots to change.
 
 ### Day 1, March 6
 
-| Agenda | Time | Session Details | Speaker | 
+| Agenda | Time | Session Details | Speaker(s) | 
 | ----------- | ----------- | ----------- | ----------- |
 |Doors open and hallway track | 08:45 - 09:00 | | |
-|Welcome | 09:00 - 09:10| | [Community Day organizers](#ort-community-day-organizers)|
-|Community Poll | 09:10 - 09:30| A quick poll within of attendees expectations and their #1 hot topic. | Moderated by [Nick Vidal][nick-vidal] & [Thomas Steenbergen][thomas-steenbergen] |
+|Welcome | 09:00 - 09:10 | | [Community Day organizers](#ort-community-day-organizers)|
+|Community Poll | 09:10 - 09:30 | A quick poll within of attendees expectations and their #1 hot topic. | Moderated by [Nick Vidal][nick-vidal] & [Thomas Steenbergen][thomas-steenbergen] |
 |Fireside chat with ORT Technical Steering Committee | 09:30 - 10:15| Informal interview / Q&A session | Moderated by [Nick Vidal][nick-vidal]. |
 |What’s new in AboutCode: ScanCode, MatchCode, VulnerableCode, and beyond | 10:15 - 10:45| ORT uses ScanCode and other AboutCode tools for code analysis. In this talk, Philippe will present the latest features in the AboutCode stack of open source tools and open data, and how ORT users can benefit. | Philippe Ombredanne |
 |Curation of ORT output - useful features from the perspective of FOSS license compliance | 10:45 - 11:15 | ORT provides helpful information about the FOSS licenses used in a piece of software. However, to create an SBOM or a reliable license information document manual review and curation is needed. This talk may be a starting point for the discussion about how to consider typical requirements from a lawyer's perspective. | Till Jaeger |
-|Eclipse Apoapsis | 11:15 - 11:45| Creating and processing SBOMs at scale based on Open Source solutions: Intro to a new [Eclipse Foundation Project Apoapsis](https://projects.eclipse.org/projects/technology.apoapsis) providing a server concept to run continuous Software Composition Analysis for a large number of heterogeneous repositories. The talk will show the general setup how you can continuously generate your SBOMs and reports and provide the status of the published reference implementation the "ORT-Server".  | Martin Nonnenmacher |
+|Eclipse Apoapsis | 11:15 - 11:45 | Creating and processing SBOMs at scale based on Open Source solutions: Intro to a new [Eclipse Foundation Project Apoapsis](https://projects.eclipse.org/projects/technology.apoapsis) providing a server concept to run continuous Software Composition Analysis for a large number of heterogeneous repositories. The talk will show the general setup how you can continuously generate your SBOMs and reports and provide the status of the published reference implementation the "ORT-Server".  | Martin Nonnenmacher |
 |Update from Double Open Project | 11:45 - 12:15| | ... | [Sebastian Schuberth][[sebastian-schuberth] |
-|Lunch | 12:15 - 13:15| Sponsored by Bosch | |
+|Lunch | 12:15 - 13:15 | Sponsored by Bosch | |
 |Abstracting a Snippet Scanner in a Multi-Company Setup with ORT | 12:15 - 13:15| Open source management use cases within Bosch have evolved significantly over the years, and thus the way in which we use ORT also had to be adapted. This talk will focus on one such special use case. It features a setup with development activities involving more than one company where the use of a remote snippet scanner via the UI was not an option, and where the reproducibility of the results beyond the scope of the joint project had to be ensured. In it, we will present the ORT snippet choice feature which we developed to address such a use case. A good practice for performing open source management is to split the activity between a project review, i.e. scan your own code with a snippet scanner, and a dependency review for the open source components, which ideally are collated via a package manager that can be leveraged by a tool such as the ORT Analyzer. However, we were recently presented with a use case that did not fit well into this standard approach. The key difference was the inability to use a remote snippet scanner instance with UI access to perform the project review, combined with a multi-company setup that required the snippet identifications to be reproducible beyond the scope of the joint project. Thus, a solution was needed which both enables a non-interactive approach to snippet handling, and ensures the results of the snippet handling are not tied to a particular snippet scanner instance but instead are stored locally. To address this problem, a decision was made to wrap away the underlying snippet scanner and perform all the snippet identifications in the .ort.yml file via configuration-as-code. We called this the "snippet choice" feature. It currently works with FossID and we are working on merging it to the ORT upstream. In the future it could potentially be extended to work with other snippet scanners as well, such as ScanOSS. | Vladimir Slavov |
-| Open Slot | 14:00 - 14:30| To be be announced soon... | |
-| Break | 14:30 - 14:45| | |
-| Break-out sessions | 14:45 - 17:15| | |
-| Break-out sessions | 14:45 - 17:15| Summary of break-out sessions by session leads plus closing words | [Community Day organizers](#ort-community-day-organizers)|
-| Evening Social | 18:00 - 21:00| Dinner in local restaurant - participants pay for themselves|
+| Open Slot | 14:00 - 14:30 | To be be announced soon... | |
+| Break | 14:30 - 14:45 | | |
+| Break-out sessions | 14:45 - 17:15 | | |
+| Break-out sessions | 14:45 - 17:15 | Summary of break-out sessions by session leads plus closing words | [Community Day organizers](#ort-community-day-organizers)|
+| Evening Social | 18:00 - 21:00 | Dinner in local restaurant - participants pay for themselves|
 
+### Day 2, March 7
+
+| Agenda | Time | Session Details | Speaker(s) | 
+| ----------- | ----------- | ----------- | ----------- |
+|Doors open and hallway track | 08:45 - 09:00 | | |
+|ORT - expectations versus reality| 09:00 - 09:30 | How can we align expectations with ORT's developments - what working and not, how can you contribute? | Community discussion moderated by [Nick Vidal][nick-vidal] & [Thomas Steenbergen][thomas-steenbergen] |
+|Automating Open-Source License Compliance for X-Road| 09:30 - 10:00 | X-Road® is open-source software and ecosystem solution that provides unified and secure data exchange between organisations. X-Road is used as a national data exchange solution in Estonia, Finland, Iceland and many other countries around the world. X-Road includes other open source components and in 2021 its open source compliance was automated using ORT. In this talk Petteri will show the benefits of open source compliance automation and what should be taken into consideration in the process. | Petteri Kivimäki |
+|Contributing to ClearlyDefined: and a little about how we’re using it and why| 10:00 - 10:45 | Getting licenses for dependencies is a big job.  ClearlyDefined has been leading the way in building the source of truth for licenses.  As a valued project, we are applying resources to help ClearlyDefined continue to move forward. I’ll talk about some of the recent development work, the growing community of developers, and how you can join the fun.  I’ll give a peek into the ways we are using ClearlyDefined in our license compliance work at GitHub.| E. Lynette Rayle & Nic Vidal |
+|Break-out sessions| 10:45 - 12:15 | | |
+|Lunch | 12:15 - 13:15| Sponsored by Bosch | |
+|Break-out sessions | 13:00 - 15:00| | |
+|Open Discussions | 15:00 - 15:00| Meetings rooms on the ground floor available for community discussions / issue hackathons.
+ | |
 
 ## Registration
 
