@@ -19,7 +19,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 - ORT Community Days - prelimairy schedule available (@tsteenbe)
 - Discussions about
   - "quick" analyzer that might only work when lockfioles are already present, or only produce a flat list of dependencies
-  - need to advise about outdated dependencies (or at least have the publish date) and health metrics in general
+  - need to advise about outdated dependencies (or at least have the publish date) and [health metrics](https://github.com/oss-review-toolkit/ort/issues/3317) in general
   - a new host for the weekly meetings
 
 #### 2024-02-15
