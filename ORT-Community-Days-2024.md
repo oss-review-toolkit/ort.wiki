@@ -1,3 +1,5 @@
+![ort-community-days](https://github.com/oss-review-toolkit/ort/assets/435781/5ab22d88-6365-49da-9c98-d6750a241da5)
+
 # Save the date!
 
 Directly following [FOSS Backstage 2024](https://24.foss-backstage.de/) on 4th & 5th of March, we are organizing
@@ -149,3 +151,4 @@ You can reach the organizers at [events@oss-review-toolkit.org](mailto:events@os
 [sebastian-schuberth]: https://github.com/sschuberth
 [surya-santhi]: https://www.linkedin.com/in/suryas/
 [thomas-steenbergen]: https://github.com/tsteenbe
+
