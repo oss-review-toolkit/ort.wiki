@@ -20,11 +20,12 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 #### 2024-02-22
 
 - Release Notes for version [16.0.0](https://github.com/oss-review-toolkit/ort/releases/tag/16.0.0).
-- ORT Community Days - prelimairy schedule available (@tsteenbe)
+- ORT Community Days - prelimairy schedule available. (@tsteenbe)
 - Discussions about
-  - "quick" analyzer that might only work when lockfiles are already present, or only produce a flat list of dependencies (maybe [involving deps.dev](https://github.com/oss-review-toolkit/ort/issues/4112))
-  - need to advise about [outdated dependencies](https://github.com/oss-review-toolkit/ort/issues/4903) (or at least have the [publishing date](https://github.com/oss-review-toolkit/ort/issues/4952)) and [health metrics](https://github.com/oss-review-toolkit/ort/issues/3317) in general
-  - a new host for the weekly meetings
+  - "Quick" analyzer that might only work when lockfiles are already present, or only produce a flat list of dependencies (maybe [involving deps.dev](https://github.com/oss-review-toolkit/ort/issues/4112)).
+    - See https://github.com/oss-review-toolkit/ort/issues/8361.
+  - Need to advise about [outdated dependencies](https://github.com/oss-review-toolkit/ort/issues/4903) (or at least have the [publishing date](https://github.com/oss-review-toolkit/ort/issues/4952)) and [health metrics](https://github.com/oss-review-toolkit/ort/issues/3317) in general.
+  - A new host for the weekly meetings.
 
 #### 2024-02-15
 
