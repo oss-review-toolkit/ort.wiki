@@ -38,7 +38,7 @@ Below you can find the **preliminary** schedule - expect some slots to change.
 | Break | 14:15 - 14:30 | | |
 | Onboarding Break-out Session | 14:30 - 17:15 | Have challenges for which you would like to use ORT but don't know how? Then this is the track for you!  | Moderated by [Alin Jerpelea](https://www.linkedin.com/in/alin-jerpelea-a77377a4/) & [Frank Viernau](https://github.com/fviernau) &  |
 | Hacking Break-out Session | 14:30 - 17:15 | Have questions about open ORT issues or its code, wanna hack on a new feature? | Moderated by [Sebastian Schuberth][sebastian-schuberth] |
-| Break-out sessions | 17:15 - 17:3- | Summary of break-out sessions by session leads plus closing words | [Community Day organizers](#ort-community-day-organizers)|
+| Break-out sessions | 17:15 - 17:30 | Summary of break-out sessions by session leads plus closing words | [Community Day organizers](#ort-community-day-organizers)|
 | Evening Social | 18:00 - 21:00 | Dinner in local restaurant - participants pay for themselves|
 
 ### Day 2, March 7
