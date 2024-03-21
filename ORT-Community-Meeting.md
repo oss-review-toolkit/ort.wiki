@@ -17,6 +17,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 - Release Notes for version [19.0.0](https://github.com/oss-review-toolkit/ort/releases/tag/19.0.0).
 - Release Notes for version [19.1.0](https://github.com/oss-review-toolkit/ort/releases/tag/19.1.0).
+- Discussion about introducing a `--packages-depth` parameter to the scanner, for the summary see: https://github.com/oss-review-toolkit/ort/pull/8372#issuecomment-2011774967
 
 #### 2024-03-14
 
