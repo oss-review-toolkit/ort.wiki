@@ -17,6 +17,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 - Release Notes for version [20.0.0](https://github.com/oss-review-toolkit/ort/releases/tag/20.0.0).
 - ORT Community Days - slides have been added to [schedule](https://github.com/oss-review-toolkit/ort/wiki/ORT-Community-Days-2024#schedule) (@tsteenbe)
+- ScanCode 32.1.0 was released, [planning to upgrade](https://github.com/oss-review-toolkit/ort/issues/8457)
 
 #### 2024-03-21
 
