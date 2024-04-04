@@ -16,6 +16,8 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 #### 2024-04-04
 
 - Release Notes for version [20.1.0](https://github.com/oss-review-toolkit/ort/releases/tag/20.1.0).
+- Interest in post-processing of copyright holders to work around [ScanCode](https://github.com/nexB/scancode-toolkit/issues/1566) [issues](https://github.com/nexB/scancode-toolkit/issues/3635)? (@vw-anton)
+- Currently [stuck with Cargo < 1.77](https://github.com/oss-review-toolkit/ort/issues/8480).
 
 #### 2024-03-28
 
