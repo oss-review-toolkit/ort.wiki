@@ -18,6 +18,8 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 - Release Notes for version [20.1.0](https://github.com/oss-review-toolkit/ort/releases/tag/20.1.0).
 - Interest in post-processing of copyright holders to work around [ScanCode](https://github.com/nexB/scancode-toolkit/issues/1566) [issues](https://github.com/nexB/scancode-toolkit/issues/3635)? (@vw-anton)
 - Currently [stuck with Cargo < 1.77](https://github.com/oss-review-toolkit/ort/issues/8480).
+- Discussion about [removing support for the deprecated `dep` tool](https://github.com/oss-review-toolkit/ort/issues/8443#issuecomment-2036563944).
+- Heads up about an [old SVN issue that reappeared](https://github.com/oss-review-toolkit/ort/issues/5232#issuecomment-2036427384).
 
 #### 2024-03-28
 
