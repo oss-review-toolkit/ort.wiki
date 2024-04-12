@@ -20,13 +20,13 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 - Discussion on solution on improving copyright holders within ORT
   - Anton from VW showed table with examples, see slide 15 in https://github.com/oss-review-toolkit/ort/files/14692577/ORT-at-Volkswagen.pdf.
   - Is post-processing done by ScanCode an intentionally feature or unwanted side-effect
-    - Philippe: Not unwanted side affect, no dependency on third party libs that introduces the issues - it's a design decision from ScanCode to harminize 
-    - Martin: What about just getting the orginal copyrights directly from ScanCode? But that boiles down - does someone have resources to work on this?
+    - Philippe: Not unwanted side affect, no dependency on third party libs that introduces the issues - it's a design decision from ScanCode to harmonize 
+    - Martin: What about just getting the original copyrights directly from ScanCode? But that boils down - does someone have resources to work on this?
     - Philippe: Can't out of the top of my head say effort required. Could set up project on OpenCollective to pull funding.
     - Rishi: Think it worth to do some research and put a price / effort required to fix this so ORT users can bring this back to their 
  organizations.
     - Thomas propose to set up a group of folks:
-       - Users: clear description of all issue, provide test data and willingness support testing any solution or raise resulting document within their organiztions
+       - Users: clear description of all issue, provide test data and willingness support testing any solution or raise resulting document within their organizations
        - Scancode: Willingness to do initial research to determine parts of the code impacted, possible solutions and coach devs on how to fix issues
        - Both sides: Estimate effort required
        - Agreement to work on this
@@ -37,11 +37,12 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
  - Possible solution:
     - ORT users such as VW provide raw copyrights issues or results from internal research to the ScanCode project so they become aware of issues. More issues/ edge cases reported will in better solution
     - ScanCode to add option to include unprocessed copyrights in the scan results
-    - Implement copyright curations within ORT that enable curations based on processed and unproccessed copyrights
-    - Fix things upstream in ScanCode, @philippe say it possible but lack resources to work on it - he open to contributions/funding
+    - Implement copyright curations within ORT that enable curations based on processed and unprocessed copyrights
+    - Fix things upstream in ScanCode, @pombredanne says it possible but lack resources to work on it - he open to contributions/funding
     - Include unprocessed copyrights from ScanCode into the ORT result optionally
-      - @mnonnemacher: Would like to see the format coming from ScanCode before inclusion, let dicuss this further
-  -  Philippe reports they ar working on copyrights to make it faster so more input they receive it the better they can make it.
+      - @mnonnemacher: Would like to see the format coming from ScanCode before inclusion, let discuss this further
+  -  Philippe reports they are working on copyrights to make it faster so more input they receive it the better they can make it.
+
 #### 2024-04-04
 
 - Release Notes for version [20.1.0](https://github.com/oss-review-toolkit/ort/releases/tag/20.1.0).
