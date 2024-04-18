@@ -20,6 +20,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
   - Upstream Java library [does not support it yet](https://github.com/spdx/Spdx-Java-Library/issues/178).
 - Idea to fix https://github.com/oss-review-toolkit/ort/issues/8462 by extending the custom deserializer for the `data` field.
 - @fviernau asks for poll about Static HTML layout changes.
+  - Probably first a brainstorming session by voice.
 
 #### 2024-04-11
 
