@@ -44,7 +44,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
        - Thomas: Will take coordination from ORT TSC
  - Possible solution:
     - ORT users such as VW provide raw copyrights issues or results from internal research to the ScanCode project so they become aware of issues. More issues/ edge cases reported will in better solution
-    - ScanCode to add option to include unprocessed copyrights in the scan results
+    - ScanCode to [add option to include unprocessed copyrights](https://github.com/nexB/scancode-toolkit/issues/3743) in the scan results
     - Implement copyright curations within ORT that enable curations based on processed and unprocessed copyrights
     - Fix things upstream in ScanCode, @pombredanne says it possible but lack resources to work on it - he open to contributions/funding
     - Include unprocessed copyrights from ScanCode into the ORT result optionally
