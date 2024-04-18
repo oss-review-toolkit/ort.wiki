@@ -17,6 +17,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 - Release Notes for version [22.0.0](https://github.com/oss-review-toolkit/ort/releases/tag/22.0.0).
 - SPDX [3.0](https://github.com/spdx/spdx-spec/releases/tag/v3.0) is [there](https://github.com/spdx/spdx-3-model/releases/tag/3.0): https://spdx.github.io/spdx-spec/v3.0/annexes/diffs-from-previous-editions/
+  - Upstream Java library [does not support it yet](https://github.com/spdx/Spdx-Java-Library/issues/178).
 
 #### 2024-04-11
 
