@@ -14,7 +14,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 - Replace license URLs with SWH content hashes. (https://github.com/oss-review-toolkit/ort/pull/5259, @sschuberth)
 
 #### 2024-05-02
-- Backlog grooming of issues was made on 2024-04-29 by @sschuberth @tsteenbe @nonnenmacher and @fviernau - closed tickets with sentence "Closed as part of backlog grooming. Feel free to comment if you would like to contribute to this."
+- Backlog grooming of issues was made on 2024-04-29 by @sschuberth @tsteenbe @mnonnenmacher and @fviernau - closed tickets with sentence "Closed as part of backlog grooming. Feel free to comment if you would like to contribute to this."
 
 #### 2024-04-25
 
