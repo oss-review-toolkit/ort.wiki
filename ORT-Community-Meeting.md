@@ -18,6 +18,8 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 - Release Notes for version [22.2.0](https://github.com/oss-review-toolkit/ort/releases/tag/22.2.0).
 - Backlog grooming of issues was made on 2024-04-29 by @sschuberth @tsteenbe @mnonnenmacher and @fviernau - closed tickets with sentence "Closed as part of backlog grooming. Feel free to comment if you would like to contribute to this."
 - Discussion about how to display effective licenses in the web-app report
+  - Community favorite is to consolidate declared, detected and effective license information in a combined "Licensing" tab
+  - Details about how to summarize licensing information (summary header vs. licensing tab) still need to be figured out
 
 #### 2024-04-25
 
