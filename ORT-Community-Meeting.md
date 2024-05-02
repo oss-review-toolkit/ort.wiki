@@ -20,6 +20,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 - Discussion about how to display effective licenses in the web-app report
   - Community favorite is to consolidate declared, detected and effective license information in a combined "Licensing" tab
   - Details about how to summarize licensing information (summary header vs. licensing tab) still need to be figured out
+  - Generally tabs should not be reordered automatically or hidden if there is no content, but the first tab to act upon in a usual workflow should be made active by default
 
 #### 2024-04-25
 
