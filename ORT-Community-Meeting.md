@@ -17,6 +17,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 - Release Notes for version [22.3.0](https://github.com/oss-review-toolkit/ort/releases/tag/22.3.0).
 - [CycloneDX 1.6 support](https://github.com/oss-review-toolkit/ort/issues/8505) delayed due to bugs in their core library.
+  - Probably stick with writing out CycloneDX 1.5 by default until more tools support 1.6 features.
 
 #### 2024-05-09 (skipped)
 
