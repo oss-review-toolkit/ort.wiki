@@ -17,7 +17,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 - Release Notes for version [22.4.0](https://github.com/oss-review-toolkit/ort/releases/tag/22.4.0).
 - Release Notes for version [22.5.0](https://github.com/oss-review-toolkit/ort/releases/tag/22.5.0).
-- [Issue](https://github.com/oss-review-toolkit/ort/issues/8663) with `scancode` missing from the Docker image since [22.3.0](https://github.com/oss-review-toolkit/ort/releases/tag/22.3.0).
+- [Issue](https://github.com/oss-review-toolkit/ort/issues/8663) with `scancode` missing from the Docker image since [22.3.0](https://github.com/oss-review-toolkit/ort/releases/tag/22.3.0) is gone with release 22.5.0.
 
 #### 2024-05-16
 
