@@ -15,6 +15,11 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 #### 2024-05-23
 
+- Release Notes for version [22.6.0](https://github.com/oss-review-toolkit/ort/releases/tag/22.6.0).
+- Ok to remove JitPack builds?
+
+#### 2024-05-23
+
 - Release Notes for version [22.4.0](https://github.com/oss-review-toolkit/ort/releases/tag/22.4.0).
 - Release Notes for version [22.5.0](https://github.com/oss-review-toolkit/ort/releases/tag/22.5.0).
 - [Issue](https://github.com/oss-review-toolkit/ort/issues/8663) with `scancode` missing from the Docker image since [22.3.0](https://github.com/oss-review-toolkit/ort/releases/tag/22.3.0) is gone with release 22.5.0.
