@@ -17,6 +17,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 - Release Notes for version [22.6.0](https://github.com/oss-review-toolkit/ort/releases/tag/22.6.0).
 - Ok to remove JitPack builds?
+  - No objection, but probably ask again next week with more participants.
 
 #### 2024-05-23
 
