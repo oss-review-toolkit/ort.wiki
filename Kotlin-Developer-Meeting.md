@@ -14,6 +14,8 @@ This page hosts the agenda of Kotlin / deeply technical topics to be discussed b
 #### 2023-06-03 (planned)
 
 - Feedback for https://github.com/oss-review-toolkit/ort-config/pull/186.
+- Consolidate scan storages: https://github.com/oss-review-toolkit/ort/issues/8721
+- Continue refinement.
 
 #### 2023-05-27
 
