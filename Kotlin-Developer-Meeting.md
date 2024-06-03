@@ -11,11 +11,14 @@ This page hosts the agenda of Kotlin / deeply technical topics to be discussed b
 - Should we support different configurations for the same scanner or different matchers for different storages? (https://github.com/oss-review-toolkit/ort/pull/7673#discussion_r1354338264)
 - Decide which content should stay in the README as most of it is currently duplicated in the docs.
 
-#### 2023-06-03 (planned)
+#### 2023-06-10 (planned)
+
+#### 2023-06-03
 
 - Feedback for https://github.com/oss-review-toolkit/ort-config/pull/186.
 - Consolidate scan storages: https://github.com/oss-review-toolkit/ort/issues/8721
 - Continue refinement.
+  - Sorted issues from oldest to newest, stopped at https://github.com/oss-review-toolkit/ort/issues/4395.
 
 #### 2023-05-27
 
