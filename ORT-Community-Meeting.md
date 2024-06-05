@@ -17,7 +17,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 - Release Notes for version [22.7.0](https://github.com/oss-review-toolkit/ort/releases/tag/22.7.0).
 - Move NestedProvenance to model: https://github.com/oss-review-toolkit/ort/pull/8724
-- Proposal to refactor CVSS enujms to a seales class to solve https://github.com/oss-review-toolkit/ort-config/pull/193/files#r1625429429.
+- Proposal to refactor CVSS enums to a sealed class to solve https://github.com/oss-review-toolkit/ort-config/pull/193/files#r1625429429.
 
 #### 2024-05-30
 
