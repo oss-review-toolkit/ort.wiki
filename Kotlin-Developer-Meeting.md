@@ -13,8 +13,8 @@ This page hosts the agenda of Kotlin / deeply technical topics to be discussed b
 
 #### 2023-06-10 (planned)
 
-- Priority of package configuration provider: https://github.com/oss-review-toolkit/ort/blob/811daef3d35abb440a1ad044bcbf14738fc95767/model/src/main/resources/reference.yml#L42-L44
-- Dynamically install the correct Node version: https://github.com/oss-review-toolkit/ort/issues/8715
+- [Priority of package configuration provider](https://github.com/oss-review-toolkit/ort/blob/811daef3d35abb440a1ad044bcbf14738fc95767/model/src/main/resources/reference.yml#L42-L44).
+- [Dynamically install the correct Node version](https://github.com/oss-review-toolkit/ort/issues/8715).
 
 #### 2023-06-03
 
