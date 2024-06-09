@@ -13,6 +13,8 @@ This page hosts the agenda of Kotlin / deeply technical topics to be discussed b
 
 #### 2023-06-10 (planned)
 
+- Dynamically install the correct Node version: https://github.com/oss-review-toolkit/ort/issues/8715
+
 #### 2023-06-03
 
 - Feedback for https://github.com/oss-review-toolkit/ort-config/pull/186.
