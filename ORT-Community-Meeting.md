@@ -17,6 +17,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 - Release Notes for version [22.8.0](https://github.com/oss-review-toolkit/ort/releases/tag/22.8.0).
 - Any objections to raise the min. supported Conan version to 1.44.0? See https://github.com/oss-review-toolkit/ort/pull/8759.
+  - No concerns were raised during the community meeting.
 
 #### 2024-06-06
 
