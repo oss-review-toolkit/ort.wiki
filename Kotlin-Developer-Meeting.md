@@ -15,12 +15,14 @@ This page hosts the agenda of Kotlin / deeply technical topics to be discussed b
 
 - Feedback for https://github.com/oss-review-toolkit/ort/pull/8691
 - ...and https://github.com/oss-review-toolkit/ort/pull/8730
+- Contributing [DOS package configuration provider](https://github.com/doubleopen-project/ort/tree/door/plugins/package-configuration-providers/dos) and [DOS scanner wrapper](https://github.com/doubleopen-project/ort/tree/door/plugins/scanners/dos)
 
 #### 2023-06-10
 
 - [Priority of package configuration provider](https://github.com/oss-review-toolkit/ort/blob/811daef3d35abb440a1ad044bcbf14738fc95767/model/src/main/resources/reference.yml#L42-L44).
 - [Dynamically install the correct Node version](https://github.com/oss-review-toolkit/ort/issues/8715).
-- Blackduck as advisor / vulnerability provider
+- Black Duck as advisor / vulnerability provider
+  - See https://github.com/oss-review-toolkit/ort/issues/8739
 
 #### 2023-06-03
 
