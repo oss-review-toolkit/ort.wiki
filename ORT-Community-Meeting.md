@@ -13,12 +13,17 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 - Allowing curating of copyright holders. (https://github.com/oss-review-toolkit/ort/issues/4519, @tsteenbe)
 - Replace license URLs with SWH content hashes. (https://github.com/oss-review-toolkit/ort/pull/5259, @sschuberth)
 
+#### 2024-06-20
+
+- Release Notes for version [24.0.0](https://github.com/oss-review-toolkit/ort/releases/tag/24.0.0).
+
 #### 2024-06-13
 
 - Release Notes for version [22.8.0](https://github.com/oss-review-toolkit/ort/releases/tag/22.8.0).
+- Release Notes for version [23.0.0](https://github.com/oss-review-toolkit/ort/releases/tag/23.0.0).
 - Any objections to raise the min. supported Conan version to 1.44.0? See https://github.com/oss-review-toolkit/ort/pull/8759.
   - No concerns were raised during the community meeting.
-- Integrating BlackDuck as advisor (https://github.com/oss-review-toolkit/ort/issues/8739)
+- Integrating Black Duck as advisor (https://github.com/oss-review-toolkit/ort/issues/8739)
   - Frank is planning to work on the topic and currently collecting more information.
   - Porsche has a working solution which is currently internal and might be contributed in the future.
   - Frank will schedule a meeting with the interested parties to discuss the technical details.
@@ -26,7 +31,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 #### 2024-06-06
 
 - Release Notes for version [22.7.0](https://github.com/oss-review-toolkit/ort/releases/tag/22.7.0).
-- Move NestedProvenance to model: https://github.com/oss-review-toolkit/ort/pull/8724
+- Move `NestedProvenance` to model: https://github.com/oss-review-toolkit/ort/pull/8724
 - Proposal to refactor [CVSS enums](https://github.com/oss-review-toolkit/ort/tree/main/model/src/main/kotlin/vulnerabilities) to a sealed class to solve https://github.com/oss-review-toolkit/ort-config/pull/193/files#r1625429429.
 
 #### 2024-05-30
