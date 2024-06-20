@@ -16,6 +16,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 #### 2024-06-20
 
 - Release Notes for version [24.0.0](https://github.com/oss-review-toolkit/ort/releases/tag/24.0.0).
+- Sneak peek at the ORT Server frontend UI hosted at Double Open / Scaleway.
 
 #### 2024-06-13
 
