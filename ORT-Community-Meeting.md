@@ -17,6 +17,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 - Release Notes for version [25.0.0](https://github.com/oss-review-toolkit/ort/releases/tag/25.0.0).
 - Use-cases for "non-repository" input to the analyzer
+- Accouncement of `orthw` for Python as a separate project; will eventually deprecate https://github.com/oss-review-toolkit/orthw.
 
 #### 2024-06-20
 
