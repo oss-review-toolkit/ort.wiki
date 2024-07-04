@@ -16,7 +16,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 #### 2024-07-04
 
 - Release Notes for version [25.1.0](https://github.com/oss-review-toolkit/ort/releases/tag/25.1.0).
-- Is someone willing to work on [adding an expiration data to resolutions](https://github.com/oss-review-toolkit/ort/issues/5204)?
+- Is someone willing to work on [adding an expiration date to resolutions](https://github.com/oss-review-toolkit/ort/issues/5204)?
 
 #### 2024-06-27
 
