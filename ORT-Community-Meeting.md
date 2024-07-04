@@ -17,6 +17,8 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 - Release Notes for version [25.1.0](https://github.com/oss-review-toolkit/ort/releases/tag/25.1.0).
 - Is someone willing to work on [adding an expiration date to resolutions](https://github.com/oss-review-toolkit/ort/issues/5204)?
+- @heliocastro is willing to contribute a [Markdown reporter](https://github.com/oss-review-toolkit/ort/issues/6538) for vulnerabilities for use in GitHub action job summaries.
+- Porsche is eager to get SPDX 2.3 (and 3.0 support), see https://github.com/oss-review-toolkit/ort/issues/5445.
 
 #### 2024-06-27
 
