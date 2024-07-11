@@ -18,6 +18,9 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 - Release Notes for version [26.0.0](https://github.com/oss-review-toolkit/ort/releases/tag/26.0.0).
 - @tsteenbe announces to show curations as part of the web app
   - Needs help with evaluated model changes
+  - Related issues:
+    - https://github.com/oss-review-toolkit/ort/issues/1894
+    - https://github.com/oss-review-toolkit/ort/issues/2959
 - Proposal to kill processes after some amount of time / receiving no stdout / stderr output
   - Also see https://github.com/oss-review-toolkit/ort/issues/4668
 - Idea about conventional exceptions that could be thrown to not continue scanning / analysis of remaining packages
