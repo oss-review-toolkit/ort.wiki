@@ -16,6 +16,8 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 #### 2024-07-11
 
 - Release Notes for version [26.0.0](https://github.com/oss-review-toolkit/ort/releases/tag/26.0.0).
+- @tsteenbe announces to show curtions as part of the web app
+  - Needs help with evaluated model changes
 
 #### 2024-07-04
 
