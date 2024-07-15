@@ -13,6 +13,9 @@ This page hosts the agenda of Kotlin / deeply technical topics to be discussed b
 
 #### 2023-07-15
 
+- Better documents requirements / conventions for `comment` fields in [`ort-config` curations](https://github.com/oss-review-toolkit/ort-config/tree/main/curations).
+  - Maybe introduce a `reason` enum (similar to `*ResolutionReason`, with a default value of `OTHER` or `UNSPECIFIED`) and an optional `related_urls` array for more structure.
+- Agreed to [drop support for old ScanCode versions](https://github.com/oss-review-toolkit/ort/issues/8881).
 - Used for backlog grooming ("Closed as part of backlog grooming. Feel free to comment if you would like to contribute to this.")
   - Sorted issues from oldest to newest, stopped at page 5, https://github.com/oss-review-toolkit/ort/issues/6186.
 
