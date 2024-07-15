@@ -13,7 +13,7 @@ This page hosts the agenda of Kotlin / deeply technical topics to be discussed b
 
 #### 2023-07-08 (skipped)
 
-- Skipped due to general unavailability.
+- Skipped due to general unavailability of participants.
 
 #### 2023-07-01
 
