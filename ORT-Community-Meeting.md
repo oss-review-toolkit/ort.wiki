@@ -17,7 +17,8 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 #### 2024-07-18 (last meeting before summer break)
 
-- ~No release due to Sonatype issues.~ *Edit:* The issue was fixed shortly after the meeting: Release Notes for version [27.0.0](https://github.com/oss-review-toolkit/ort/releases/tag/27.0.0).
+- ~No release due to Sonatype issues.~ *Edit:* The issue was fixed shortly after the meeting.
+- Release Notes for version [27.0.0](https://github.com/oss-review-toolkit/ort/releases/tag/27.0.0).
 
 #### 2024-07-11
 
