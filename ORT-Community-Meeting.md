@@ -19,6 +19,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
   - Sonatype report [has 1 vulnerability](https://sbom.sonatype.com/report/T1-a4e79c5353879ed9b588-8d12be82800de-1723707091-434d4c0498ee4bdfbe2114742618465e) for an outdated Ktor version.
   - Comes from Expedia's `graphql-kotlin-ktor-client` for which we're [stuck on a old version](https://github.com/oss-review-toolkit/ort/pull/7539).
   - Maybe migrate to https://github.com/apollographql/apollo-kotlin?
+  - Agreement to simply remove the GitHub defects advisor, see https://github.com/oss-review-toolkit/ort/pull/8994.
 
 #### 2024-07-18 (last meeting before summer break)
 
