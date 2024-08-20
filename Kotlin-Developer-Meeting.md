@@ -11,7 +11,12 @@ This page hosts the agenda of Kotlin / deeply technical topics to be discussed b
 - Should we support different configurations for the same scanner or different matchers for different storages? (https://github.com/oss-review-toolkit/ort/pull/7673#discussion_r1354338264)
 - Decide which content should stay in the README as most of it is currently duplicated in the docs.
 
-#### 2023-07-15
+#### 2024-08-20
+
+- Propagation of MDC context: https://github.com/oss-review-toolkit/ort/pull/9006
+- New plugin API: https://github.com/oss-review-toolkit/ort/pull/9002
+
+#### 2024-07-15
 
 - Better documents requirements / conventions for `comment` fields in [`ort-config` curations](https://github.com/oss-review-toolkit/ort-config/tree/main/curations).
   - Maybe introduce a `reason` enum (similar to `*ResolutionReason`, with a default value of `OTHER` or `UNSPECIFIED`) and an optional `related_urls` array for more structure.
@@ -19,61 +24,61 @@ This page hosts the agenda of Kotlin / deeply technical topics to be discussed b
 - Used for backlog grooming ("Closed as part of backlog grooming. Feel free to comment if you would like to contribute to this.")
   - Sorted issues from oldest to newest, stopped at page 5, https://github.com/oss-review-toolkit/ort/issues/6186.
 
-#### 2023-07-08 (skipped)
+#### 2024-07-08 (skipped)
 
 - Skipped due to general unavailability of participants.
 
-#### 2023-07-01
+#### 2024-07-01
 
 - Used for backlog grooming ("Closed as part of backlog grooming. Feel free to comment if you would like to contribute to this.")
   - Sorted issues from oldest to newest, stopped at page 4, https://github.com/oss-review-toolkit/ort/issues/5520.
 
-#### 2023-06-24
+#### 2024-06-24
 
 - Used for backlog grooming ("Closed as part of backlog grooming. Feel free to comment if you would like to contribute to this.")
   - Sorted issues from oldest to newest, stopped at page 4, https://github.com/oss-review-toolkit/ort/issues/5081.
 
-#### 2023-06-17
+#### 2024-06-17
 
 - Feedback for https://github.com/oss-review-toolkit/ort/pull/8691
 - ...and https://github.com/oss-review-toolkit/ort/pull/8730
 - Contributing [DOS package configuration provider](https://github.com/doubleopen-project/ort/tree/door/plugins/package-configuration-providers/dos) and [DOS scanner wrapper](https://github.com/doubleopen-project/ort/tree/door/plugins/scanners/dos)
 
-#### 2023-06-10
+#### 2024-06-10
 
 - [Priority of package configuration provider](https://github.com/oss-review-toolkit/ort/blob/811daef3d35abb440a1ad044bcbf14738fc95767/model/src/main/resources/reference.yml#L42-L44).
 - [Dynamically install the correct Node version](https://github.com/oss-review-toolkit/ort/issues/8715).
 - Black Duck as advisor / vulnerability provider
   - See https://github.com/oss-review-toolkit/ort/issues/8739
 
-#### 2023-06-03
+#### 2024-06-03
 
 - Feedback for https://github.com/oss-review-toolkit/ort-config/pull/186.
 - Consolidate scan storages: https://github.com/oss-review-toolkit/ort/issues/8721
 - Continue refinement.
   - Sorted issues from oldest to newest, stopped at https://github.com/oss-review-toolkit/ort/issues/4395.
 
-#### 2023-05-27
+#### 2024-05-27
 
 - Used for backlog grooming ("Closed as part of backlog grooming. Feel free to comment if you would like to contribute to this.")
   - Sorted issues from oldest to newest, stopped at https://github.com/oss-review-toolkit/ort/issues/3904.
 
-#### 2023-04-29
+#### 2024-04-29
 
 - Used for backlog grooming ("Closed as part of backlog grooming. Feel free to comment if you would like to contribute to this.")
   - Sorted issues from oldest to newest, stopped at https://github.com/oss-review-toolkit/ort/issues/3085.
 
-#### 2023-04-08
+#### 2024-04-08
 
 - Heads up: More Cargo refactoring PRs upcoming to solve https://github.com/oss-review-toolkit/ort/issues/8480.
 - Martin has ticket in sprint to continue working on solving Docker "race-condition" issues.
 
-#### 2023-01-29
+#### 2024-01-29
 
 - Proceed with https://github.com/oss-review-toolkit/ort/pull/8152.
 - Do we [finally](https://github.com/oss-review-toolkit/ort/issues/8187) want to officially support analyzing projects that are not under version control?
 
-#### 2023-01-08
+#### 2024-01-08
 
 - Scanner API improvements
   - Teach `scanPackage` about the configured `sourceCodeOrigins`.
