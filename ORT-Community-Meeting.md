@@ -17,6 +17,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 - Release Notes for version [29.0.0](https://github.com/oss-review-toolkit/ort/releases/tag/29.0.0).
 - Release Notes for version [29.1.0](https://github.com/oss-review-toolkit/ort/releases/tag/29.1.0).
+- Handing multiple SCANOSS line ranges for snippets.
 
 #### 2024-08-15 (first meeting after summer break)
 
