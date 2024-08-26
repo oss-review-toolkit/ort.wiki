@@ -6,14 +6,14 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 ### Meeting Minutes
 
-#### Future
+#### Far Future
 
 - Set processed declared licenses to NONE instead of empty. (https://github.com/oss-review-toolkit/ort/issues/2852, @sschuberth)
 - How to deal with https://github.com/jslicense/spdx-correct.js/blob/master/test.js? (@sschuberth)
 - Allowing curating of copyright holders. (https://github.com/oss-review-toolkit/ort/issues/4519, @tsteenbe)
 - Replace license URLs with SWH content hashes. (https://github.com/oss-review-toolkit/ort/pull/5259, @sschuberth)
 
-#### 2024-08-29
+#### 2024-08-29 (upcoming)
 
 - Release Notes for version [30.0.0](https://github.com/oss-review-toolkit/ort/releases/tag/30.0.0).
 - Should [Curations, Package Configurations and Concluded licences also apply to modified packages](https://github.com/oss-review-toolkit/ort/pull/9028#discussion_r1730944685)?
