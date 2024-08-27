@@ -14,6 +14,8 @@ This page hosts the agenda of Kotlin / deeply technical topics to be discussed b
 #### 2024-08-27
 
 - Update on new plugin API: https://github.com/oss-review-toolkit/ort/pull/9002
+- Used for backlog grooming ("Closed as part of backlog grooming. Feel free to comment if you would like to contribute to this.")
+  - Sorted issues from oldest to newest, stopped at page 6, https://github.com/oss-review-toolkit/ort/issues/6698.
 
 #### 2024-08-20
 
