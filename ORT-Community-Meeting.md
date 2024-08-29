@@ -17,6 +17,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 - Release Notes for version [30.0.0](https://github.com/oss-review-toolkit/ort/releases/tag/30.0.0).
 - Should [Curations, Package Configurations and Concluded licenses also apply to modified packages](https://github.com/oss-review-toolkit/ort/pull/9028#discussion_r1730944685)?
+- [Setting author information for all SBOM reporters](https://github.com/oss-review-toolkit/ort/issues/9017)
 
 #### 2024-08-22
 
