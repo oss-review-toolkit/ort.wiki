@@ -4,14 +4,14 @@ An important goal of these meetings is to share and align on the ideas for the f
 
 To shape these meetings efficient, the aim is to have an agenda before each meeting, and stick to the agenda topics before discussing anything else. In general, for support questions please prefer to reach out to the [ORT community on Slack](http://slack.oss-review-toolkit.org).
 
-### Meeting Minutes
-
-#### Far Future
+### Future Topics
 
 - Set processed declared licenses to NONE instead of empty. (https://github.com/oss-review-toolkit/ort/issues/2852, @sschuberth)
 - How to deal with https://github.com/jslicense/spdx-correct.js/blob/master/test.js? (@sschuberth)
 - Allowing curating of copyright holders. (https://github.com/oss-review-toolkit/ort/issues/4519, @tsteenbe)
 - Replace license URLs with SWH content hashes. (https://github.com/oss-review-toolkit/ort/pull/5259, @sschuberth)
+
+### Meeting Minutes
 
 #### 2024-08-29
 
