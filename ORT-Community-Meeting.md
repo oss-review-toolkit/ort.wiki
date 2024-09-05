@@ -17,6 +17,14 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 - Release Notes for version [31.0.0](https://github.com/oss-review-toolkit/ort/releases/tag/31.0.0).
 - @mnonnenmacher to talk about the new plugin API.
+- Welcome @nnobelis as a new commiter to the ORT project!
+- Reto continues to work on and off on Conan 2 support
+  - Can we limit ourselves to only support lockfiles?
+- Enrico introduces himself
+  - Looks forward to the Black Duck integration issues beig worked on
+  - Has problems making ORT take custom configuration into use
+    - Maybe related to https://github.com/oss-review-toolkit/ort-ci-github-action/issues/35?
+- We need to properoly maintain the (or a new version of) GitHub action.
 
 #### 2024-08-29
 
