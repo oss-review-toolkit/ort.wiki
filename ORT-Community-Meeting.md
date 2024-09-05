@@ -13,6 +13,11 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 ### Meeting Minutes
 
+#### 2024-09-05
+
+- Release Notes for version [31.0.0](https://github.com/oss-review-toolkit/ort/releases/tag/31.0.0).
+- @mnonnenmacher to talk about the new plugin API.
+
 #### 2024-08-29
 
 - Release Notes for version [30.0.0](https://github.com/oss-review-toolkit/ort/releases/tag/30.0.0).
