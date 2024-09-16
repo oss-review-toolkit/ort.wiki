@@ -13,6 +13,8 @@ This page hosts the agenda of Kotlin / deeply technical topics to be discussed b
 
 #### 2024-09-17
 
+- Discuss how to best represent projects which are part of a "workspace" in the analyzer result. As Project or as Package. See also node 
+  managers.
 - Remove SPDX document file analyzer in favor of making the package list helper-cli an analyzer.
 
 #### 2024-09-10
