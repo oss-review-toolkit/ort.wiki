@@ -11,11 +11,15 @@ This page hosts the agenda of Kotlin / deeply technical topics to be discussed b
 - Should we support different configurations for the same scanner or different matchers for different storages? (https://github.com/oss-review-toolkit/ort/pull/7673#discussion_r1354338264)
 - Decide which content should stay in the README as most of it is currently duplicated in the docs.
 
+#### 2024-09-24
+
+- Remove SPDX document file analyzer in favor of making the package list helper-cli an analyzer.
+- Cleanup of [teams](https://github.com/orgs/oss-review-toolkit/teams).
+
 #### 2024-09-17
 
 - Discuss how to best represent projects which are part of a "workspace" in the analyzer result. As Project or as Package. See also node 
   managers.
-- Remove SPDX document file analyzer in favor of making the package list helper-cli an analyzer.
 
 #### 2024-09-10
 
