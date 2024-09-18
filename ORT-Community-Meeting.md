@@ -13,6 +13,11 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 ### Meeting Minutes
 
+#### 2024-09-19
+
+- Release Notes for version [33.0.0](https://github.com/oss-review-toolkit/ort/releases/tag/33.0.0).
+- Improved vulnerability data model maintains CVSS vectors; need to change vulnerabilits rules as shown [here](https://github.com/oss-review-toolkit/ort-config/pull/240).
+
 #### 2024-09-12
 
 - Release Notes for version [32.0.0](https://github.com/oss-review-toolkit/ort/releases/tag/32.0.0).
