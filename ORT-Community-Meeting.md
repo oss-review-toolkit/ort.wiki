@@ -17,6 +17,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 - Release Notes for version [33.0.0](https://github.com/oss-review-toolkit/ort/releases/tag/33.0.0).
 - Improved vulnerability data model maintains CVSS vectors; need to change vulnerabilits rules as shown [here](https://github.com/oss-review-toolkit/ort-config/pull/240).
+- `python-inspector` support might be broken, see https://github.com/aboutcode-org/python-inspector/issues/190.
 
 #### 2024-09-12
 
