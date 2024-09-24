@@ -18,6 +18,7 @@ This page hosts the agenda of Kotlin / deeply technical topics to be discussed b
 - Remove SPDX document file analyzer in favor of making the package list helper-cli an analyzer.
   - No, still required by Bosch. Better do another implementation based on the new SPDX Java library, similar to a [new SPDX reporter](https://github.com/oss-review-toolkit/ort/issues/5445#issuecomment-2333097093).
 - Cleanup of [teams](https://github.com/orgs/oss-review-toolkit/teams).
+  - Proposal: Consolidate "Committers", "Contributes" and "core-devs" to just "devs".
 
 #### 2024-09-17
 
