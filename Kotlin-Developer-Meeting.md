@@ -14,7 +14,9 @@ This page hosts the agenda of Kotlin / deeply technical topics to be discussed b
 #### 2024-09-24
 
 - [Build ORT with Java 21](https://github.com/oss-review-toolkit/ort/pull/9134)
+  - Postpone by at least one week to not cause migration efforts for this week's release, which contains important Bazel changes.
 - Remove SPDX document file analyzer in favor of making the package list helper-cli an analyzer.
+  - No, still required by Bosch. Better do another implementation based on the new SPDX Java library, similar to a [new SPDX reporter](https://github.com/oss-review-toolkit/ort/issues/5445#issuecomment-2333097093).
 - Cleanup of [teams](https://github.com/orgs/oss-review-toolkit/teams).
 
 #### 2024-09-17
