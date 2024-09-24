@@ -13,6 +13,11 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 ### Meeting Minutes
 
+#### 2024-09-26
+
+- Release Notes for version [33.1.0](https://github.com/oss-review-toolkit/ort/releases/tag/33.1.0).
+- Any objections to move to Java 21?
+
 #### 2024-09-19
 
 - Release Notes for version [33.0.0](https://github.com/oss-review-toolkit/ort/releases/tag/33.0.0).
