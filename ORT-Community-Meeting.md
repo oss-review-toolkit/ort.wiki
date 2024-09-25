@@ -16,7 +16,8 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 #### 2024-09-26
 
 - Release Notes for version [33.1.0](https://github.com/oss-review-toolkit/ort/releases/tag/33.1.0).
-- Any objections to move to Java 21?
+- Any objections to [move to Java 21](https://github.com/oss-review-toolkit/ort/pull/9134)?
+- Any objections to [remove the Nexus IQ advisor](https://github.com/oss-review-toolkit/ort/pull/9109)?
 
 #### 2024-09-19
 
