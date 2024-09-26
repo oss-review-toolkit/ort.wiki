@@ -18,7 +18,10 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 - Release Notes for version [33.1.0](https://github.com/oss-review-toolkit/ort/releases/tag/33.1.0).
 - Any objections to [move to Java 21](https://github.com/oss-review-toolkit/ort/pull/9134)?
+  - No objections let's be bold and remove it to see if something breaks.
+  - But first add the `javaVersion` feature to "legacy" Gradle analyzer.
 - Any objections to [remove the Nexus IQ advisor](https://github.com/oss-review-toolkit/ort/pull/9109)?
+  - No objections, no one seems to be using it still.
 
 #### 2024-09-19
 
