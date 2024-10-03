@@ -21,7 +21,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 #### 2024-10-03
 
 - No weekly call on October 3rd as it a national holiday in Germany so most people will have a day off. Next call will be October 10th. Althought there will not be a call the ORT project will have a release this week as usual.
-- Release Notes for version [34.0.0](https://github.com/oss-review-toolkit/ort/releases/tag/34.0.0) (will be disucced on [2024-10-10](#2024-10-10)).
+- Release Notes for version [34.0.0](https://github.com/oss-review-toolkit/ort/releases/tag/34.0.0) (will be discussed on [2024-10-10](#2024-10-10)).
 
 #### 2024-09-26
 
