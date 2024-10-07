@@ -13,7 +13,9 @@ This page hosts the agenda of Kotlin / deeply technical topics to be discussed b
 
 #### 2024-10-08
 
-- Setting SPDX's `licenseDeclared` r.g. for Go dependencies that have no metadata
+- Setting SPDX's `licenseDeclared` e.g. for Go dependencies that have no metadata
+- Should we have a "too many scan failures" heristic for scanners? Also see [this discussion](https://github.com/oss-review-toolkit/ort/pull/8422#discussion_r1582640915).
+- Issue grooming?
 
 #### 2024-09-24
 
