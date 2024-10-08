@@ -18,7 +18,8 @@ This page hosts the agenda of Kotlin / deeply technical topics to be discussed b
   - Additionally, the analyzer could query the GitHub API for "repository declared licenses" (which are actually licenses detected by [Licensee](https://github.com/licensee/licensee)).
 - Should we have a "too many scan failures" heuristic for scanners? Also see [this discussion](https://github.com/oss-review-toolkit/ort/pull/8422#discussion_r1582640915).
   - Rather throw special exception from scanner implementation that generic heuristic on "client" side.
-- Issue grooming?
+- Used for backlog grooming ("Closed as part of backlog grooming. Feel free to comment if you would like to contribute to this.")
+  - Sorted issues from oldest to newest, stopped at page 6, https://github.com/oss-review-toolkit/ort/issues/6960.
 
 #### 2024-09-24
 
