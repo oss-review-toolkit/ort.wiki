@@ -17,6 +17,7 @@ This page hosts the agenda of Kotlin / deeply technical topics to be discussed b
   - Yes, based on `RootLicenseMatcher`.
   - Additionally, the analyzer could query the GitHub API for "repository declared licenses" (which are actually licenses detected by [Licensee](https://github.com/licensee/licensee)).
 - Should we have a "too many scan failures" heuristic for scanners? Also see [this discussion](https://github.com/oss-review-toolkit/ort/pull/8422#discussion_r1582640915).
+  - Rather throw special exception from scanner implementation that generic heuristic on "client" side.
 - Issue grooming?
 
 #### 2024-09-24
