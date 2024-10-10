@@ -19,6 +19,11 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 - Release Notes for version [34.0.0](https://github.com/oss-review-toolkit/ort/releases/tag/34.0.0).
 - Release Notes for version [35.0.0](https://github.com/oss-review-toolkit/ort/releases/tag/35.0.0).
 - First [Release Candidate](https://github.com/eclipse-apoapsis/ort-server/releases/tag/0.1.0-RC1) for the ORT Server.
+- Discussion about different root causes for duplicate identifiers
+  - The same "thing" could be seen as both a dependency and a project in a (mono-)repo that has project A with dependency packacke B, but the source code of B is hosted in the same repo.
+  - E.g. NPM and Yarn priject could depend on the same (?) package, but it gets pulled from different (private) registries.
+  - ORT's logic to come up with project names for projects without (enough) metadata (like Python's `requirements.txt` files) could create name / id clashes.
+- Alliander has published their [OSPO Code Scanner](https://github.com/alliander-opensource/ospo-code-scanner) and ORT is part of it 😃 
 
 #### 2024-10-03
 
