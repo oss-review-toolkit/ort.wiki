@@ -17,6 +17,8 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 #### 2024-10-17
 
 - Release Notes for version [36.0.0](https://github.com/oss-review-toolkit/ort/releases/tag/36.0.0).
+- Further [discussion](https://github.com/oss-review-toolkit/ort/discussions/9290) of how to handle Bazel monorepos where a singl emodule file refers to all projects in the monorepo, but only a subset of that should be analyzed.
+  - One idea is a package-manager-specific option for Bazel to filter projects parsed from the module file before analyzing them. 
 
 #### 2024-10-10
 
