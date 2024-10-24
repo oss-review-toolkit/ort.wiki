@@ -18,6 +18,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 - Release Notes for version [37.0.0](https://github.com/oss-review-toolkit/ort/releases/tag/37.0.0).
 - Breaking configuration changes for [plugins](https://github.com/oss-review-toolkit/ort/pull/9325/commits/6622f9fecaeaec411787509a04b57a21dc7fcb2e) and [license file patterns](https://github.com/oss-review-toolkit/ort/pull/9325/commits/d29730939d941bddc15f9e18250a2be62721b0b7).
+- Sharing the [larger discussion about package namespaces](https://github.com/package-url/purl-spec/pull/176) in ORT vs. purl and their encoding, e.g. [ORT IDs do not contain namespaces for Go packages](https://github.com/oss-review-toolkit/ort/blob/d169faef5df824f2139c1bfc0608d855b6b9b5b7/plugins/package-managers/go/src/main/kotlin/GoMod.kt#L283-L296), but [purl does](https://github.com/package-url/purl-spec/blob/fa4881f3beab3a8748680690c57846fdd75091cd/test-suite-data.json#L26-L37), which [has an impact on encoding](https://github.com/oss-review-toolkit/ort/issues/9298).
 
 #### 2024-10-17
 
