@@ -18,6 +18,10 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 - Release Notes for version [38.0.0](https://github.com/oss-review-toolkit/ort/releases/tag/38.0.0).
   - Halloween edition 🎃 
+- Discussions about how to read in invalid SPDX produced by Snyk (Copyrigth text is explicity set to empty)
+  - Also see the somewhat related https://github.com/oss-review-toolkit/ort/issues/8052 to decouple parsing from validation.
+  - Other ideas include to have a separate SPDX ➡️ ORT Result helper command to uses the new SPDX library.
+  - As a general remark, if packages need to be manually declared, the [package list file](https://github.com/oss-review-toolkit/ort/blob/01340ed602fae6742e404b4b888ae218b61dab78/helper-cli/src/main/kotlin/commands/CreateAnalyzerResultFromPackageListCommand.kt#L61-L63) should be preferred over creating SPDX files for the [SpdxDocumentFile](https://github.com/oss-review-toolkit/ort/blob/01340ed602fae6742e404b4b888ae218b61dab78/plugins/package-managers/spdx/src/main/kotlin/SpdxDocumentFile.kt#L254-L258) analyzer.
 
 #### 2024-10-24
 
