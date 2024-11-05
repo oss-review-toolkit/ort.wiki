@@ -13,6 +13,7 @@ This page hosts the agenda of Kotlin / deeply technical topics to be discussed b
 
 #### 2024-11-05
 
+- Proceed with https://github.com/oss-review-toolkit/ort/pull/9301.
 - [Project vs package duplicates](https://github.com/oss-review-toolkit/ort/pull/6533), which one to remove / keep?
 
 #### 2024-10-15
