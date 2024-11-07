@@ -18,7 +18,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 - Release Notes for version [39.0.0](https://github.com/oss-review-toolkit/ort/releases/tag/39.0.0).
 - Remove PR labels for breaking changes as we have them in release notes, and having both [causes confusion](https://github.com/oss-review-toolkit/ort/issues/9342#issuecomment-2449697634).
-  - No objections to remove breaking change related labels in favor of documenting breaking changes in conventional commit footers and showing them in the release notes.
+  - No objections to remove breaking change related labels in favor of documenting breaking changes in [conventional commit `BREAKING CHANGE:` footers](https://www.conventionalcommits.org/en/v1.0.0/#summary) and showing them in the release notes.
 - Add a "Project" suffix to IDs of projects (like "MavenProject") to solve the specific problem of project vs package ID duplicates.
   - No additional concerns, proceed with the implementation.
 
