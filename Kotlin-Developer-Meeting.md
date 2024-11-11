@@ -13,6 +13,7 @@ This page hosts the agenda of Kotlin / deeply technical topics to be discussed b
 
 #### 2024-11-12
 
+- Where to add the "Project" suffix in https://github.com/oss-review-toolkit/ort/pull/9392?
 - Data model for https://github.com/oss-review-toolkit/ort/issues/9409.
 
 #### 2024-11-05
