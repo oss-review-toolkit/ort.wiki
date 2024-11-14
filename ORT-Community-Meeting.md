@@ -15,7 +15,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 #### 2024-11-21
 
-- ORT Server demo.
+- [ORT Server](https://eclipse-apoapsis.github.io/ort-server/) demo.
 
 #### 2024-11-14
 
