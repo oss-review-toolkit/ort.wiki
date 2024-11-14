@@ -14,6 +14,11 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 ### Meeting Minutes
 
+#### 2024-11-14
+
+- Release Notes for version [40.0.0](https://github.com/oss-review-toolkit/ort/releases/tag/40.0.0).
+- Update of WebApp report coming soon (@tsteenbe). Looking for testers.
+
 #### 2024-11-07
 
 - Release Notes for version [39.0.0](https://github.com/oss-review-toolkit/ort/releases/tag/39.0.0).
