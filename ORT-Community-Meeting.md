@@ -21,6 +21,8 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 - Release Notes for version [42.0.0](https://github.com/oss-review-toolkit/ort/releases/tag/42.0.0).
 - Discussions about:
+  - [Including unlicensed files in scanner results / SPDX reports](https://github.com/oss-review-toolkit/ort/issues/9435).
+    - The next step would be top allow package configurations / license fidning curations to crate such `NONE` findings to "something" in order to ensure that each file of an unmanaged project has some license information attached.
   - [Populate SPDX's `licenseInfoFromFiles` also for the scanned project itself](https://github.com/oss-review-toolkit/ort/issues/8485).
     - Probably a rather straight-forward change [somewhere over here](https://github.com/oss-review-toolkit/ort/blob/dcc41dfcbebb1802253cf93d4c198981a9a5746a/plugins/reporters/spdx/src/main/kotlin/SpdxDocumentModelMapper.kt#L67-L71).
 - ORT to participate in the [SBOM Harmonization Plugfest 2024](https://resources.sei.cmu.edu/news-events/events/sbom/participate.cfm)?
