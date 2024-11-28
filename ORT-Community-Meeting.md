@@ -20,6 +20,9 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 #### 2024-11-28
 
 - Release Notes for version [42.0.0](https://github.com/oss-review-toolkit/ort/releases/tag/42.0.0).
+- ORT to participate in the [SBOM Harmonization Plugfest 2024](https://resources.sei.cmu.edu/news-events/events/sbom/participate.cfm)?
+  - At least https://github.com/oss-review-toolkit/ort/issues/7449 would be a blocker.
+  - Plans to add all mentioned test repos to an ORT server instance for "public viewing".
 
 #### 2024-11-21
 
