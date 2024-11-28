@@ -17,7 +17,9 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 - [ORT Server](https://eclipse-apoapsis.github.io/ort-server/) demo.
 
-#### 2024-11-28 (planned)
+#### 2024-11-28
+
+- Release Notes for version [42.0.0](https://github.com/oss-review-toolkit/ort/releases/tag/42.0.0).
 
 #### 2024-11-21
 
@@ -31,6 +33,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 #### 2024-11-07
 
 - Release Notes for version [39.0.0](https://github.com/oss-review-toolkit/ort/releases/tag/39.0.0).
+  - Note that third-party plugins now *need* to be copied into the `plugin` directory; previously they were tolerated in the `lib` directory.
 - Remove PR labels for breaking changes as we have them in release notes, and having both [causes confusion](https://github.com/oss-review-toolkit/ort/issues/9342#issuecomment-2449697634).
   - No objections to remove breaking change related labels in favor of documenting breaking changes in [conventional commit `BREAKING CHANGE:` footers](https://www.conventionalcommits.org/en/v1.0.0/#summary) and showing them in the release notes.
 - Add a "Project" suffix to IDs of projects (like "MavenProject") to solve the specific problem of project vs package ID duplicates.
