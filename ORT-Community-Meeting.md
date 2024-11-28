@@ -20,6 +20,9 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 #### 2024-11-28
 
 - Release Notes for version [42.0.0](https://github.com/oss-review-toolkit/ort/releases/tag/42.0.0).
+- Discussions about:
+  - [Populate SPDX's `licenseInfoFromFiles` also for the scanned project itself](https://github.com/oss-review-toolkit/ort/issues/8485).
+    - Probably a rather straight-forward change [somewhere over here](https://github.com/oss-review-toolkit/ort/blob/dcc41dfcbebb1802253cf93d4c198981a9a5746a/plugins/reporters/spdx/src/main/kotlin/SpdxDocumentModelMapper.kt#L67-L71).
 - ORT to participate in the [SBOM Harmonization Plugfest 2024](https://resources.sei.cmu.edu/news-events/events/sbom/participate.cfm)?
   - At least https://github.com/oss-review-toolkit/ort/issues/7449 would be a blocker.
   - Plans to add all mentioned test repos to an ORT server instance for "public viewing".
