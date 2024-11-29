@@ -19,7 +19,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 #### 2024-11-28
 
-- Release Notes for version [42.0.0](https://github.com/oss-review-toolkit/ort/releases/tag/42.0.0).
+- Release Notes for version [42.0.0](https://github.com/oss-review-toolkit/ort/releases/tag/42.0.0) (DON'T PANIC 😱).
 - Discussions about:
   - [Including unlicensed files in scanner results / SPDX reports](https://github.com/oss-review-toolkit/ort/issues/9435).
     - The next step would be top allow package configurations / license fidning curations to crate such `NONE` findings to "something" in order to ensure that each file of an unmanaged project has some license information attached.
@@ -49,8 +49,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 #### 2024-10-31
 
-- Release Notes for version [38.0.0](https://github.com/oss-review-toolkit/ort/releases/tag/38.0.0).
-  - Halloween edition 🎃 
+- Release Notes for version [38.0.0](https://github.com/oss-review-toolkit/ort/releases/tag/38.0.0) (Halloween edition 🎃)
 - Discussions about how to read in invalid SPDX produced by Snyk (Copyright text is explicitly set to empty)
   - Also see the somewhat related https://github.com/oss-review-toolkit/ort/issues/8052 to decouple parsing from validation.
   - Other ideas include to have a separate SPDX ➡️ ORT Result helper command to uses the new SPDX library.
