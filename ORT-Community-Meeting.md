@@ -13,7 +13,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 ### Meeting Minutes
 
-#### 2024-12-05 (planned)
+#### 2024-12-05
 
 - Release Notes for version [42.1.0](https://github.com/oss-review-toolkit/ort/releases/tag/42.1.0).
 - [ORT Server](https://eclipse-apoapsis.github.io/ort-server/) demo.
