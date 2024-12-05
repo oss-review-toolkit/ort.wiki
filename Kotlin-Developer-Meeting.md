@@ -12,9 +12,11 @@ This page hosts the agenda of Kotlin / deeply technical topics to be discussed b
 - Decide which content should stay in the README as most of it is currently duplicated in the docs.
 
 #### 2024-12-10
+
 - Discuss options to implement Tycho support (with @oheger):
   - Enhance existing Maven implementation
   - Make new Maven implementation that runs in a separate process
+- Avoid the need for deep copies by [allowing `var` in model data classes](https://github.com/oss-review-toolkit/ort/pull/9525#discussion_r1870827125).
 
 #### 2024-12-03
 
