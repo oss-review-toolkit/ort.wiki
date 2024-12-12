@@ -13,6 +13,10 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 ### Meeting Minutes
 
+#### 2025-01-09 (first meeting in 2025)
+
+#### 2024-12-19 (last meeting in 2024)
+
 #### 2024-12-12
 
 - Release Notes for version [43.0.0](https://github.com/oss-review-toolkit/ort/releases/tag/43.0.0).
