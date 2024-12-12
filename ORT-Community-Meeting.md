@@ -16,6 +16,8 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 #### 2024-12-12
 
 - Release Notes for version [43.0.0](https://github.com/oss-review-toolkit/ort/releases/tag/43.0.0).
+- Release Notes for version [43.0.1](https://github.com/oss-review-toolkit/ort/releases/tag/43.0.1).
+- Deadline for [SBOM Plugfest](https://resources.sei.cmu.edu/news-events/events/sbom/participate.cfm) was extended until the end of the week.
 
 #### 2024-12-05
 
