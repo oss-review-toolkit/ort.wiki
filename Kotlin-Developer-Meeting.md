@@ -24,7 +24,7 @@ This page hosts the agenda of Kotlin / deeply technical topics to be discussed b
 - BlackDuck integration:
   - Decide how to inject BlackDuck component curations (specify `externalId` or `purl`)
   - Options for doing funTest against non-public instance
-- Discuss specific open PR (@tsteenbe) - should we do OR grooming?
+- Discuss specific open PR (@tsteenbe) - should we do PR grooming?
   - https://github.com/oss-review-toolkit/ort/pull/9392
   - https://github.com/oss-review-toolkit/ort/pull/9487
   - https://github.com/oss-review-toolkit/ort/pull/5680
