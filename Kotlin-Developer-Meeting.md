@@ -19,7 +19,7 @@ This page hosts the agenda of Kotlin / deeply technical topics to be discussed b
 
 #### 2024-12-17
 
-- Discuss a [License Text Provider API](https://github.com/oss-review-toolkit/ort/pull/9523#issuecomment-2507274466) (with @nnobelis).
+- Discuss a [License Text Provider API](https://github.com/oss-review-toolkit/ort/pull/9523#issuecomment-2507274466).
 - Avoid the need for deep copies by [allowing `var` in model data classes](https://github.com/oss-review-toolkit/ort/pull/9525#discussion_r1870827125).
 - BlackDuck integration:
   - Decide how to inject BlackDuck component curations (specify `externalId` or `purl`)
