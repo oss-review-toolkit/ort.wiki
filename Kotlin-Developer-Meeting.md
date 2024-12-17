@@ -16,6 +16,9 @@ This page hosts the agenda of Kotlin / deeply technical topics to be discussed b
 - Discuss options to implement Tycho support (with @oheger):
   - Enhance existing Maven implementation
   - Make new Maven implementation that runs in a separate process
+- PR grooming:
+  - https://github.com/oss-review-toolkit/ort/pull/9487
+  - https://github.com/oss-review-toolkit/ort/pull/5680
 
 #### 2024-12-17
 
@@ -26,8 +29,6 @@ This page hosts the agenda of Kotlin / deeply technical topics to be discussed b
   - Options for doing funTest against non-public instance
 - Discuss specific open PR (@tsteenbe) - should we do PR grooming?
   - https://github.com/oss-review-toolkit/ort/pull/9392
-  - https://github.com/oss-review-toolkit/ort/pull/9487
-  - https://github.com/oss-review-toolkit/ort/pull/5680
   - https://github.com/oss-review-toolkit/ort/pull/9271
 
 #### 2024-12-03
