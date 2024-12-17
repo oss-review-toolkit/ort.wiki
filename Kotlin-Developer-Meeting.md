@@ -28,6 +28,7 @@ This page hosts the agenda of Kotlin / deeply technical topics to be discussed b
   - https://github.com/oss-review-toolkit/ort/pull/9392
   - https://github.com/oss-review-toolkit/ort/pull/9487
   - https://github.com/oss-review-toolkit/ort/pull/5680
+  - https://github.com/oss-review-toolkit/ort/pull/9271
 
 #### 2024-12-03
 
