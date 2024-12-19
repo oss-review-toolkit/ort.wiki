@@ -18,6 +18,9 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 #### 2024-12-19 (last meeting in 2024)
 
 - Release Notes for version [44.0.0](https://github.com/oss-review-toolkit/ort/releases/tag/44.0.0).
+- Clarified a misunderstanding in the review of https://github.com/oss-review-toolkit/ort/pull/9487, which does not actually seem to modify the serialization.
+- Agreed to move forward with https://github.com/oss-review-toolkit/ort/issues/8485 my cherry-picking the commits from @daniel-kr to a PR for further discussion.
+- Clarified that there's still https://github.com/oss-review-toolkit/ort/issues/4519 and the intention to solve it. The first step would probably still be to just [conclude copyright holders](https://github.com/oss-review-toolkit/ort/pull/5680), not full CRUD operations to start with.
 
 #### 2024-12-12
 
