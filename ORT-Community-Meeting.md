@@ -16,6 +16,8 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 #### 2025-01-09 (first meeting in 2025)
 
 - Release Notes for version [45.0.0](https://github.com/oss-review-toolkit/ort/releases/tag/45.0.0).
+- Asking Porsche to test the new BlackDuck advisor.
+- Sharing plans for having ORT Community Days 2025 some time in April in the Stuttgart area, teaming up with other events.
 
 #### 2024-12-19 (last meeting in 2024)
 
