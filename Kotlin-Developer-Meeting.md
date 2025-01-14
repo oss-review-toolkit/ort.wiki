@@ -10,12 +10,13 @@ This page hosts the agenda of Kotlin / deeply technical topics to be discussed b
 - Align on an approach of where plugin options should be parsed, see: https://github.com/oss-review-toolkit/ort/pull/7673#discussion_r1354273339
 - Should we support different configurations for the same scanner or different matchers for different storages? (https://github.com/oss-review-toolkit/ort/pull/7673#discussion_r1354338264)
 - Decide which content should stay in the README as most of it is currently duplicated in the docs.
-
-#### 2025-01-14
-
 - Discuss options to implement Tycho support (with @oheger):
   - Enhance existing Maven implementation
   - Make new Maven implementation that runs in a separate process
+
+#### 2025-01-14
+
+- Publishing of daily / nightly ORT snapshots.
 - PR grooming:
   - https://github.com/oss-review-toolkit/ort/pull/5680
 
