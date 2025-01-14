@@ -20,6 +20,7 @@ This page hosts the agenda of Kotlin / deeply technical topics to be discussed b
   - Dropped the idea in favor of local builds.
 - PR grooming:
   - https://github.com/oss-review-toolkit/ort/pull/5680
+    - See https://github.com/oss-review-toolkit/ort/pull/5680#pullrequestreview-2549270181.
 
 #### 2025-01-07
 
