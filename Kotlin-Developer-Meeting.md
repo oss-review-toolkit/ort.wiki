@@ -17,6 +17,7 @@ This page hosts the agenda of Kotlin / deeply technical topics to be discussed b
 #### 2025-01-14
 
 - Publishing of daily / nightly ORT snapshots.
+  - Dropped the idea in favor of local builds.
 - PR grooming:
   - https://github.com/oss-review-toolkit/ort/pull/5680
 
