@@ -16,7 +16,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 #### 2025-01-09 (first meeting in 2025)
 
 - Release Notes for version [45.0.0](https://github.com/oss-review-toolkit/ort/releases/tag/45.0.0).
-- Asking Porsche to test the new BlackDuck advisor.
+- Asking Porsche to test the new Black Duck advisor.
 - Sharing plans for having ORT Community Days 2025 some time in April in the Stuttgart area, teaming up with other events.
 
 #### 2024-12-19 (last meeting in 2024)
@@ -1232,8 +1232,8 @@ The following action points
 
 - [Recently merged PRs](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2022-04-14..2022-04-20+label%3A"release+notes").
 - Updates from Porsche
-  - Update on ongoing BlackDuck integration. (@porsche-rishisaxena)
-  - Consider getting rid of Log4j because of its bad reputation by now, and technical issues with the BlackDuck integration. Proposal is to use Logback. (@porsche-rbieniek)
+  - Update on ongoing Black Duck integration. (@porsche-rishisaxena)
+  - Consider getting rid of Log4j because of its bad reputation by now, and technical issues with the Black Duck integration. Proposal is to use Logback. (@porsche-rbieniek)
   - Clarified on misunderstandings about https://github.com/oss-review-toolkit/ort/issues/4519, there's still interest from Porsche to contribute this. (@porsche-rbieniek)
 - Taking scan-by-repo into use (@mnonnenmacher).
 - Make use of upvoting issues.
@@ -1418,7 +1418,7 @@ The following action points
 
 - [Recently merged PRs](https://github.com/oss-review-toolkit/ort/pulls?q=is%3Apr+merged%3A2021-11-04..2021-11-10).
 - Sharing of updates regarding making the ScanCode version configurable ([#4523](https://github.com/oss-review-toolkit/ort/pull/4523) will hopefully be merged today).
-- Discussion about organizing our work in the common roadmap (added an "Organization" column; Porsche plans for BlackDuck integration in Q1 2022).
+- Discussion about organizing our work in the common roadmap (added an "Organization" column; Porsche plans for Black Duck integration in Q1 2022).
 - Create a public high-level roadmap for contributing parties to align. (@sschuberth)
   - https://github.com/orgs/oss-review-toolkit/projects/3
 
@@ -1439,7 +1439,7 @@ The following action points
 - Create issue about plugin examples (@sschuberth)
     -> https://github.com/oss-review-toolkit/ort/issues/4636
 - Epic for ScanCode is at https://github.com/oss-review-toolkit/ort/issues/4631 (@sschuberth)
-- Issue filed for BlackDuck integration at https://github.com/oss-review-toolkit/ort/issues/4632 (@porsche-rishisaxena)
+- Issue filed for Black Duck integration at https://github.com/oss-review-toolkit/ort/issues/4632 (@porsche-rishisaxena)
   - Goal is to scan individual packages with multiple scanner, like planned with @mnonnenmacher's new experimental scanner (in the scan-by-repo context)
   - @tsteenbe working on WebApp report improvements to display the scanner results are coming from
 - Docker topics
@@ -1475,7 +1475,7 @@ The following action points
   - @tsteenbe, @fviernau will document how to check existing results, curations, ... with the new ScanCode version.
   - https://scancode-toolkit-reference-scans.readthedocs.io/en/latest/
   - Figure out how to test ScanCode upgrades better in ORT.
-- Blackduck integration
+- Black Duck integration
   - Issue has to be created first.
 
 #### 2021-10-14
@@ -1536,7 +1536,7 @@ The following action points
 
 #### 2021-08-19
 
-- BlackDuck Hub integration (@sschuberth)
+- Black Duck Hub integration (@sschuberth)
   - Porsche (and probably Cariad) would be interested, and could eventually do the contribution
 - SARIF file support (@heliocastro, @nicorikken)
   - Proposal is to make SARIF the native ORT format instead of its own YAML files -> needs research if technically possible (e.g. how to represent dependency graphs)
