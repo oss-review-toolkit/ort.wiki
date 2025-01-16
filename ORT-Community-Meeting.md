@@ -17,6 +17,8 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 - Release Notes for version [46.0.0](https://github.com/oss-review-toolkit/ort/releases/tag/46.0.0).
 - Ongoing effort to make Black Duck provide us with access to an instance for testing.
+- Question about status of Docker image scans:
+  - [Tern](https://github.com/tern-tools/tern) is dead.
 
 #### 2025-01-09 (first meeting in 2025)
 
