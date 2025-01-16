@@ -16,6 +16,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 #### 2025-01-16
 
 - Release Notes for version [46.0.0](https://github.com/oss-review-toolkit/ort/releases/tag/46.0.0).
+- Ongoing effort to make Black Duck provide us with access to an instance for testing.
 
 #### 2025-01-09 (first meeting in 2025)
 
