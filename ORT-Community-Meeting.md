@@ -19,6 +19,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 - Ongoing effort to make Black Duck provide us with access to an instance for testing.
 - Question about status of Docker image scans:
   - [Tern](https://github.com/tern-tools/tern) is dead.
+- Reinforcing the idea to not only rewrite SPDX "import" (currently the `SpdxDocumentFile` analyzer) based on the official SPDX Java library, but also to support CycloneDX import (similar to like GitLab does now for license management).
 
 #### 2025-01-09 (first meeting in 2025)
 
