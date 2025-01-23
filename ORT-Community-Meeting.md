@@ -16,6 +16,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 #### 2025-01-23
 
 - Release Notes for version [47.0.0](https://github.com/oss-review-toolkit/ort/releases/tag/47.0.0).
+- [Web-App refactoring PR](https://github.com/oss-review-toolkit/ort/pull/9804) looking for TypeScript / React devs for review.
 
 #### 2025-01-16
 
