@@ -19,6 +19,10 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 - [Web-App refactoring PR](https://github.com/oss-review-toolkit/ort/pull/9804) looking for TypeScript / React devs for review.
 - Bazel support should not be marked as "experimental" anymore
   - Ensure Bazel 8 support
+- Concerns about several regressions after the Node package manager refactorings:
+  - The issue with [truncated PNPM output](https://github.com/pnpm/pnpm/issues/7378) is [still a problem](https://github.com/oss-review-toolkit/ort/issues/9405#issuecomment-2609353719).
+  - Some [nested PNPM projects cannot be analyzed anymore](https://github.com/oss-review-toolkit/ort/pull/9771).
+  - [Problems with references to NPM prject dependencies](https://github.com/oss-review-toolkit/ort/issues/9699) that cause the `DependencyGraphBuilder` to fail.
 
 #### 2025-01-16
 
