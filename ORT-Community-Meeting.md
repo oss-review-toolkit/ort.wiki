@@ -17,6 +17,8 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 - Release Notes for version [47.0.0](https://github.com/oss-review-toolkit/ort/releases/tag/47.0.0).
 - [Web-App refactoring PR](https://github.com/oss-review-toolkit/ort/pull/9804) looking for TypeScript / React devs for review.
+- Bazel support should not be marked as "experimental" anymore
+  - Ensure Bazel 8 support
 
 #### 2025-01-16
 
