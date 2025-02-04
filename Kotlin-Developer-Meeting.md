@@ -14,6 +14,12 @@ This page hosts the agenda of Kotlin / deeply technical topics to be discussed b
   - Enhance existing Maven implementation
   - Make new Maven implementation that runs in a separate process
 
+#### 2025-02-11
+
+- Plugin questions (@mnonnenmachher)
+  - Should plugin constructors be internal to force use of the factory?
+  - Should plugin descriptors move from the constructor to overrides inside the class?
+
 #### 2025-01-14
 
 - Publishing of daily / nightly ORT snapshots.
