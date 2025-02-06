@@ -16,6 +16,12 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 #### 2025-02-06
 
 - Release Notes for version [50.0.0](https://github.com/oss-review-toolkit/ort/releases/tag/50.0.0).
+  - Includes several fixes of the WebApp reported and restyling of severity icons in rule violations and issues tables
+- Updates from FOSDEM:
+  - Martin von Willebrand,  Nikola Babadzhanov and @tsteenbe presented ORT, DoubleOpen and ORT server at [licensing and security workshop](https://workshop.aboutcode.org/) prior to FOSDEM.
+  - Zendis: ORT is now part of OpenCode.de's Badge Program. @tsteenbe in touch with Zendis
+  - ORT Community Days at OpenChain & Friends event (April 7-9) see also this [pitch deck](https://1drv.ms/p/s!AmKXo-n99fQEozY_nDzeIPM_0w6l?e=sjXyGz)
+- Upcoming: @tsteenbe besides working on the WebApp reporter is working on refactoring/restyling of the ORT project website. Looking for contributors/testers/devs. 
 
 #### 2025-01-30
 
