@@ -19,9 +19,15 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
   - Includes several fixes of the WebApp reported and restyling of severity icons in rule violations and issues tables
 - Updates from FOSDEM:
   - Martin von Willebrand,  Nikola Babadzhanov and @tsteenbe presented ORT, DoubleOpen and ORT server at [licensing and security workshop](https://workshop.aboutcode.org/) prior to FOSDEM.
+  - Potentially interesting FOSDEM tracks (sessions were recorded)
+    - [SBOM devroom](https://fosdem.org/2025/schedule/track/sbom/)
+    - [Legal and Policy](https://fosdem.org/2025/schedule/track/legal-and-policy/)
   - Zendis: ORT is now part of OpenCode.de's Badge Program. @tsteenbe in touch with Zendis
   - ORT Community Days at OpenChain & Friends event (April 7-9) see also this [pitch deck](https://1drv.ms/p/s!AmKXo-n99fQEozY_nDzeIPM_0w6l?e=sjXyGz)
-- Upcoming: @tsteenbe besides working on the WebApp reporter is working on refactoring/restyling of the ORT project website. Looking for contributors/testers/devs. 
+    - How should one tackle/approach to snippets within one's codebase (for AI, licensing, security)? When should snippet scanning best be done, at which stage in the development/delivery?
+    - Use CVSS v4 for vulnerabilities, does it make sense to make comparison. Should ORT do vulnerability management too or not? Vulnerability curations as version ranges maybe, or severity scores wrong or you lower the risk based on your context?
+- Upcoming: @tsteenbe besides working on the WebApp reporter is working on refactoring/restyling of the ORT project website. Looking for contributors/testers/devs.
+- @hanna-modica reported that SPDXDocumentFile is broken due to a [PR 9680](https://github.com/oss-review-toolkit/ort/pull/9680)- @mnonnenmacher will look into it and possible talk to @sschuberth next week.
 
 #### 2025-01-30
 
