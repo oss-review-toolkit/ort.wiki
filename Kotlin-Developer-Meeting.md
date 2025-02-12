@@ -17,8 +17,8 @@ This page hosts the agenda of Kotlin / deeply technical topics to be discussed b
 #### 2025-02-11
 
 - Plugin questions (@mnonnenmacher)
-  - Should plugin constructors be internal to force use of the factory?
-  - Should plugin descriptors move from the constructor to overrides inside the class?
+  - Should plugin constructors be internal to force use of the factory? -> yes
+  - Should plugin descriptors move from the constructor to overrides inside the class? -> no
 - Issue label vs types vs. templates (@sschuberth)
   - Enhancement vs. new feature
 
