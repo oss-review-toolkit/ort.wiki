@@ -16,6 +16,9 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 #### 2025-02-20
 
 - Release Notes for version [52.0.0](https://github.com/oss-review-toolkit/ort/releases/tag/52.0.0).
+- User who have configured ScanCode's `commandLine` / `commandLineNonConfig` in `config.yml` need to replace spaces with commas:
+  - I.e. `commandLine: '--copyright --license --info --strip-root --timeout 300'` should become `commandLine: '--copyright,--license,--info,--strip-root,--timeout,300'`.
+  - The scan storage lookup is not affected by this change.
 
 #### 2025-02-13
 
