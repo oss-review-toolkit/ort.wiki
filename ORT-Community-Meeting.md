@@ -16,6 +16,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 #### 2025-02-27
 
 - Release Notes for version [52.0.1](https://github.com/oss-review-toolkit/ort/releases/tag/52.0.1).
+- Providing access to / hosting a Black Duck instance for CI tests, development and maintainance.
 
 #### 2025-02-20
 
