@@ -17,6 +17,7 @@ This page hosts the agenda of Kotlin / deeply technical topics to be discussed b
 #### 2025-02-25
 
 - Do we want to merge the [ORT Result Schema Reporter](https://github.com/oss-review-toolkit/ort/pull/9961)?
+  - Basically yes, but maybe migrate to a top-level option similar to clikt's built-in `--generate-completion`.
 
 #### 2025-02-11
 
