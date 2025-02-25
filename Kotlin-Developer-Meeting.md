@@ -14,6 +14,10 @@ This page hosts the agenda of Kotlin / deeply technical topics to be discussed b
   - Enhance existing Maven implementation
   - Make new Maven implementation that runs in a separate process
 
+#### 2025-02-25
+
+- Do we want to merge the [ORT Result Schema Reporter](https://github.com/oss-review-toolkit/ort/pull/9961)?
+
 #### 2025-02-11
 
 - Plugin questions (@mnonnenmacher)
