@@ -18,6 +18,10 @@ This page hosts the agenda of Kotlin / deeply technical topics to be discussed b
 #### 2025-03-04
 
 - Agree on way forwards for package configuration version ranges https://github.com/oss-review-toolkit/ort/issues/9918
+- Add new SPDX reporter which uses the SPDX java library.
+  - at first: Produce similar output to the existing reporter
+  - then: Produce also SPDX v2.3
+  - Remove existing reporter later on if the new one is considered a replacement.
 
 #### 2025-02-25
 
