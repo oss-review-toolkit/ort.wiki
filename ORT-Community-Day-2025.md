@@ -1,4 +1,6 @@
 
+![banner](https://github.com/user-attachments/assets/50c9e378-155f-4d4e-8f44-d5f094ac9a29)
+
 
 ## About
 
@@ -7,6 +9,8 @@ The ORT Community Day is an opportunity for anyone who is looking to automate op
 This year, the ORT Community Day will be part of the larger [OpenChain & Friends event][openchain-and-friends] in Stuttgart, providing you with three days to engage and collaborate with other open source management professionals or interested parties. 
 
 The ORT Community Day will take place on Day 3 of the OpenChain & Friends event, specifically on April 9th, 2025, at Bosch Digital in Ludwigsburg, Germany. As [previous years][ort-cd-2024-schedule] the event will be a mix of presentations, workshops, and round-table discussions covering a wide range of topics related to ORT, including best practices, technical deep-dives, and process development.
+
+You can register yourself via  [OpenChain & Friends registration][openchain-and-friends-registration] page and simply select the days you would like to attend.
 
 Please note that this is a community event and not a sales opportunity - vendors offering ORT related services are welcome as long as they are active contributors to the ORT community.
 
