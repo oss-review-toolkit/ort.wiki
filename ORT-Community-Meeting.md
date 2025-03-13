@@ -16,6 +16,10 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 #### 2025-03-13
 
 - Release Notes for version [54.0.0](https://github.com/oss-review-toolkit/ort/releases/tag/54.0.0).
+- Contributors should not get distracted by the code coverage checks
+  - They are optional anyway
+  - And inaccurate currently due to Kotlin-specific (generated code etc.)
+    - Maybe switch from JaCoCo to https://github.com/Kotlin/kotlinx-kover at some point?
 - Review requested for https://github.com/oss-review-toolkit/ort/pull/9872.
 
 #### 2025-03-06
