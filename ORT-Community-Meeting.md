@@ -20,7 +20,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 #### 2025-03-06
 
 - Release Notes for version [53.0.0](https://github.com/oss-review-toolkit/ort/releases/tag/53.0.0).
-- [ORT Community Day 2025](https://github.com/oss-review-toolkit/ort/wiki/ORT-Community-Day-2025) April 9th in Ludwigsburg, part of larger [OpenChain & Friends](https://openchainproject.org/news/2025/02/20/openchain-and-friends-stuttgart) event. @tsteenbe
+- [ORT Community Day 2025](https://github.com/oss-review-toolkit/ort/wiki/ORT-Community-Day-2025) April 9th in Ludwigsburg, part of larger [OpenChain & Friends](https://openchainproject.org/news/2025/02/20/openchain-and-friends-stuttgart) event. (@tsteenbe)
 
 #### 2025-02-27
 
