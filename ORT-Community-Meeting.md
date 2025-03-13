@@ -21,6 +21,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
   - And inaccurate currently due to Kotlin-specific (generated code etc.)
     - Maybe switch from JaCoCo to https://github.com/Kotlin/kotlinx-kover at some point?
 - Review requested for https://github.com/oss-review-toolkit/ort/pull/9872.
+- Parts of the community did meet at [FOSS Backstage](https://25.foss-backstage.de/).
 
 #### 2025-03-06
 
