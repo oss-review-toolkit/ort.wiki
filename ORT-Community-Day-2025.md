@@ -28,7 +28,35 @@ Below you can find the **preliminary** schedule - expect some slots to change.
 |Open Source compliance at CARIAD | 10:45 - 11:30 | How CARIAD build its compliance processes on top of ORT| [Helio Chissini de Castro][helio-castro] |
 |Talk to be announced soon | 11:30 - 12:15|  ||
 |Lunch | 12:15 - 13:15| Lunch break ||
-|Talk to be announced soon | 13:15 - 14:00|  ||
+|First Steps With ORT: An Erlang Ecosystem Foundation Experience | 13:15 - 14:00|  <details>
+<summary>Click here to see talk abstract</summary>
+<p>
+Once upon a time, researchers at Ericsson developed Erlang/OTP,
+a programming language for the telecom industry. 39 years later,
+Erlang/OTP is used by the telecom, messaging, banking, and even
+game industry. Not only that, new languages were created and run
+on top of the Erlang BEAM virtual machine: Elixir, now a
+well-established language, and Gleam, the newest addition.</p>
+
+<p>
+The proliferation of libraries and languages powering the BEAM
+ecosystem led to the creation of the Erlang Ecosystem Foundation (EFF),
+a foundation that caters for the BEAM ecosystem.
+</p>
+
+<p>
+Today, 39 years from the creation of Erlang, it is not an easy
+task to categorise and be compliant with the more than 13000 (total) files
+that make up Erlang, Elixir, and Gleam. Yet, Erlang and Elixir are
+OpenChain License compliant, and Gleam compliance is work in progress.
+</p><p>
+- What steps took EEF towards making sure that Erlang, Elixir, and Gleam
+  comply with the different licenses and copyrights?
+</p><p>
+This presentation features the collaboration between the Erlang/OTP team (Ericsson)
+and the Erlang Ecosystem Foundation (EEF), and the steps taken, and 
+experience of using ORT as a crucial part of the EEF Ecosystem.</p>
+</details>  | Kiko Fernández |
 | ORT roadmap roundtable | 14:00 - 14:45 | Roundtable on ORT roadmap -where and how can we work together on shared desired features, for example supporting SBOMs as input to ORT, refactor SPDX reporter to use SPDX official library| Moderated by [Nikola Babadzhanov][nikola-babadzhanov] & [Thomas Steenbergen][thomas-steenbergen]|
 |Open speaker slot | 14:45 - 15:15|  ||
 |Break | 15:15 - 15:30|  ||
