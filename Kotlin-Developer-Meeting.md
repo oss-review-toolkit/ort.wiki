@@ -10,6 +10,10 @@ This page hosts the agenda of Kotlin / deeply technical topics to be discussed b
 - Align on an approach of where plugin options should be parsed, see: https://github.com/oss-review-toolkit/ort/pull/7673#discussion_r1354273339
 - Should we support different configurations for the same scanner or different matchers for different storages? (https://github.com/oss-review-toolkit/ort/pull/7673#discussion_r1354338264)
 
+#### 2025-03-25
+
+- What should we do about the Python Inspector? ([PRs are not reviewed](https://github.com/aboutcode-org/python-inspector/pull/187), [open issues prevent us from upating](https://github.com/aboutcode-org/python-inspector/issues/173), [Fork by Cariad](https://github.com/cariad-tech/python-inspector))
+
 #### 2025-03-18
 
 - How to proceed with the ["Project" suffix](https://github.com/oss-review-toolkit/ort/pull/9780)?
