@@ -12,7 +12,10 @@ This page hosts the agenda of Kotlin / deeply technical topics to be discussed b
 
 #### 2025-03-25
 
-- What should we do about the Python Inspector? ([PRs are not reviewed](https://github.com/aboutcode-org/python-inspector/pull/187), [open issues prevent us from upating](https://github.com/aboutcode-org/python-inspector/issues/173), [Fork by Cariad](https://github.com/cariad-tech/python-inspector))
+- What should we do about the Python Inspector?
+  - [PRs are not reviewed](https://github.com/aboutcode-org/python-inspector/pull/187)
+  - [Open issues prevent us from upating](https://github.com/aboutcode-org/python-inspector/issues/173)
+  - [Fork by Cariad](https://github.com/cariad-tech/python-inspector)
 
 #### 2025-03-18
 
