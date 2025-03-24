@@ -16,6 +16,7 @@ This page hosts the agenda of Kotlin / deeply technical topics to be discussed b
   - [PRs are not reviewed](https://github.com/aboutcode-org/python-inspector/pull/187)
   - [Open issues prevent us from upating](https://github.com/aboutcode-org/python-inspector/issues/173)
   - [Fork by Cariad](https://github.com/cariad-tech/python-inspector)
+- Options to solve [issue with storing failed scan ersults](https://github.com/oss-review-toolkit/ort/issues/10054).
 
 #### 2025-03-18
 
