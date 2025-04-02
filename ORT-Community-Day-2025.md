@@ -1,5 +1,4 @@
-
-![banner](https://github.com/user-attachments/assets/50c9e378-155f-4d4e-8f44-d5f094ac9a29)
+![ort-community-day-banner](https://github.com/user-attachments/assets/ee39c14a-6392-419a-855a-45ab6368e22a)
 
 
 ## About
