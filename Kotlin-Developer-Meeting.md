@@ -10,9 +10,11 @@ This page hosts the agenda of Kotlin / deeply technical topics to be discussed b
 - Align on an approach of where plugin options should be parsed, see: https://github.com/oss-review-toolkit/ort/pull/7673#discussion_r1354273339
 - Should we support different configurations for the same scanner or different matchers for different storages? (https://github.com/oss-review-toolkit/ort/pull/7673#discussion_r1354338264)
 
-#### 2025-04-08
+#### 2025-04-15
 
-- https://github.com/oss-review-toolkit/ort/pull/10109
+- Discuss [Exclude binary license files to prevent reporter hang](https://github.com/oss-review-toolkit/ort/pull/10109).
+- Consider removing on-disk-caches in favor of only in-memory-caches (Yarn, Maven).
+- Rename `helper-cli` to `cli-helper` to group with `cli`.
 
 #### 2025-03-25
 
