@@ -17,7 +17,7 @@ This page hosts the agenda of Kotlin / deeply technical topics to be discussed b
 - Consider removing on-disk-caches in favor of only in-memory-caches (Yarn, Maven).
   - Try with in-memory cache only for Yarn to reduce usage of old DiskLru cache; eventually re-implement on-disk caching with other means if there are performance issues.
 - Rename `helper-cli` to `cli-helper` to group with `cli`.
-  Yes.
+  - Yes.
 
 #### 2025-03-25
 
