@@ -13,9 +13,9 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 ### Meeting Minutes
 
-#### 2025-05-01
+#### 2025-05-01 (skipped)
 
-Skipping due to national holiday in Germany and other countries.
+Skipped due to national holiday in Germany and other countries.
 
 #### 2025-04-17
 
