@@ -13,6 +13,7 @@ This page hosts the agenda of Kotlin / deeply technical topics to be discussed b
 #### 2025-04-29
 
 - Remove the "versions" plugin?
+  - Maybe try https://github.com/bishiboosh/caupain for local usage instead?
 - Discuss using [LicenseLynx for Java](https://github.com/oss-review-toolkit/ort/issues/10214).
 
 #### 2025-04-15
