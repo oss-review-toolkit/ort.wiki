@@ -10,6 +10,10 @@ This page hosts the agenda of Kotlin / deeply technical topics to be discussed b
 - Align on an approach of where plugin options should be parsed, see: https://github.com/oss-review-toolkit/ort/pull/7673#discussion_r1354273339
 - Should we support different configurations for the same scanner or different matchers for different storages? (https://github.com/oss-review-toolkit/ort/pull/7673#discussion_r1354338264)
 
+#### 2025-05-06
+
+- Cleanup up examples vs config in `ort` and `ort-config` repos.
+
 #### 2025-04-29
 
 - Remove the "versions" plugin?
