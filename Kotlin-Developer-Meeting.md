@@ -12,7 +12,10 @@ This page hosts the agenda of Kotlin / deeply technical topics to be discussed b
 
 #### 2025-05-06
 
-- Cleanup up examples vs config in `ort` and `ort-config` repos.
+- [Plugin id / display name refactorings](https://github.com/oss-review-toolkit/ort/pull/10190)
+- Cleanup up examples vs config in `ort` and `ort-config` repos. Also see:
+  - https://github.com/oss-review-toolkit/ort-config/issues/132
+  - https://github.com/oss-review-toolkit/ort-config/issues/217
 
 #### 2025-04-29
 
