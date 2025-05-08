@@ -23,6 +23,10 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 Skipped due to national holiday in Germany and other countries.
 
+#### 2025-04-24
+
+- Release Notes for version [57.0.0](https://github.com/oss-review-toolkit/ort/releases/tag/57.0.0).
+
 #### 2025-04-17
 
 - Release Notes for version [56.0.0](https://github.com/oss-review-toolkit/ort/releases/tag/56.0.0).
