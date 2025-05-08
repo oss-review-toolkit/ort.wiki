@@ -16,6 +16,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 #### 2025-05-08
 
 - Release Notes for version [58.0.0](https://github.com/oss-review-toolkit/ort/releases/tag/58.0.0).
+- Discuss [ways](https://github.com/oss-review-toolkit/ort/issues/6581#issuecomment-2862355721) to deal with (bogus) PostgreSQL contraint violations.
 
 #### 2025-05-01 (skipped)
 
