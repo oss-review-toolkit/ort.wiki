@@ -9,6 +9,8 @@ This page hosts the agenda of Kotlin / deeply technical topics to be discussed b
 - Code style: Discuss nesting function inside functions. I hope we may end-up with a rule when it's ok / not ok to do.
 - Align on an approach of where plugin options should be parsed, see: https://github.com/oss-review-toolkit/ort/pull/7673#discussion_r1354273339
 - Should we support different configurations for the same scanner or different matchers for different storages? (https://github.com/oss-review-toolkit/ort/pull/7673#discussion_r1354338264)
+- Proposed enhance of Contribution rules: Clearly separate upstream data models and its parsing from any other logic, such as the mapping to    
+  ORT's model. Disallow the mixing to reduce maintenance cost.
 
 #### 2025-05-06
 
