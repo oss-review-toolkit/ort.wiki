@@ -11,6 +11,13 @@ This page hosts the agenda of Kotlin / deeply technical topics to be discussed b
 - Proposed enhance of Contribution rules: Clearly separate upstream data models and its parsing from any other logic, such as the mapping to    
   ORT's model. Disallow the mixing to reduce maintenance cost.
 
+#### 2025-05-20
+
+- How to implement AI-powered Copyright filtering? (in [OCCTET](https://occtet.eu/) context)
+  - Generate a `copyright-garbage.yml` file? Still needs `scan-result.yml` as the input.
+  - Rewrite `scan-result.yml` with Copyrights filtered out?
+  - Create a plugin interface for Copyright garbage filters?
+
 #### 2025-05-06
 
 - [Plugin id / display name refactorings](https://github.com/oss-review-toolkit/ort/pull/10190)
