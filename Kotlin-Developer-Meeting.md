@@ -18,6 +18,13 @@ This page hosts the agenda of Kotlin / deeply technical topics to be discussed b
     - This is the way to go for now.
   - Rewrite `scan-result.yml` with Copyrights filtered out?
   - Create a plugin interface for Copyright garbage filters?
+- Agreement to aim for a strict split between data classes that resemble serialization models and mappings to ORT data models
+  - A good example are the Node PM's `ModuleInfo.kt` files
+    - Only one top-level data class with no member functions
+    - No other top-level functions than those needed for deserialization
+    - No ORT-specific code or imports
+  - Probably add this to the contribution or development guide
+  - Additional detekt / [Konform](https://github.com/konform-kt/konform) checks maybe
 
 #### 2025-05-06
 
