@@ -24,7 +24,7 @@ This page hosts the agenda of Kotlin / deeply technical topics to be discussed b
     - No other top-level functions than those needed for deserialization
     - No ORT-specific code or imports
   - Probably add this to the contribution or development guide
-  - Additional detekt / [Konform](https://github.com/konform-kt/konform) checks maybe
+  - Additional detekt / [Konsist](https://docs.konsist.lemonappdev.com/) checks maybe
 
 #### 2025-05-06
 
