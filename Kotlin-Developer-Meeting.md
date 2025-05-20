@@ -15,6 +15,7 @@ This page hosts the agenda of Kotlin / deeply technical topics to be discussed b
 
 - How to implement AI-powered Copyright filtering? (in [OCCTET](https://occtet.eu/) context)
   - Generate a `copyright-garbage.yml` file? Still needs `scan-result.yml` as the input.
+    - This is the way to go for now.
   - Rewrite `scan-result.yml` with Copyrights filtered out?
   - Create a plugin interface for Copyright garbage filters?
 
