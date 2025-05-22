@@ -18,7 +18,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 - Release Notes for version [59.2.0](https://github.com/oss-review-toolkit/ort/releases/tag/59.2.0).
 - Release Notes for version [59.3.0](https://github.com/oss-review-toolkit/ort/releases/tag/59.3.0).
 - Discussion about [adding the concept of `include`s to ORT](https://github.com/oss-review-toolkit/ort/issues/10347)
-  - A summary will be added to the issue by @nnobelis.
+  - A [summary](https://github.com/oss-review-toolkit/ort/issues/10347#issuecomment-2900457379) will be added to the issue by @nnobelis.
 
 #### 2025-05-15
 
