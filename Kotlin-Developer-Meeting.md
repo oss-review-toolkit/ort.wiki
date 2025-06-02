@@ -11,6 +11,10 @@ This page hosts the agenda of Kotlin / deeply technical topics to be discussed b
 - Proposed enhance of Contribution rules: Clearly separate upstream data models and its parsing from any other logic, such as the mapping to    
   ORT's model. Disallow the mixing to reduce maintenance cost.
 
+#### 2025-06-03
+
+- Discuss a workaround for https://github.com/oss-review-toolkit/ort/issues/6711.
+
 #### 2025-05-20
 
 - How to implement AI-powered Copyright filtering? (in [OCCTET](https://occtet.eu/) context)
