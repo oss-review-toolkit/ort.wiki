@@ -16,6 +16,8 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 #### 2025-06-05
 
 - Release Notes for version [60.0.0](https://github.com/oss-review-toolkit/ort/releases/tag/60.0.0).
+- [Discussion](https://github.com/oss-review-toolkit/ort/issues/10347#issuecomment-2943267172) about the concept of `includes`.
+- Discussion about the [`python-inspector` upgrade](https://github.com/oss-review-toolkit/ort/pull/10088) and remaining issues.
 
 #### 2025-05-29 (skipped)
 
