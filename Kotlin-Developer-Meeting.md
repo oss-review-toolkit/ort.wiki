@@ -21,6 +21,7 @@ This page hosts the agenda of Kotlin / deeply technical topics to be discussed b
     - @mnonnenmacher will provide an updated example that returns LicenseFact objects instead of only strings to prepare for adding more properties later.
 - Make a decision regarding includes.
   - https://github.com/oss-review-toolkit/ort/issues/10347
+  - Conclusion: All participants agree that only adding includes as described in https://github.com/oss-review-toolkit/ort/issues/10347#issuecomment-2975312451 is sufficient for now.
 - Make a decision regarding `ScannerRun` issues.
   - https://github.com/oss-review-toolkit/ort/pull/10475
 
