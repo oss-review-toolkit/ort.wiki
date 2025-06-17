@@ -18,6 +18,8 @@ This page hosts the agenda of Kotlin / deeply technical topics to be discussed b
   - https://github.com/oss-review-toolkit/ort/pull/10479
 - Make a decision regarding includes.
   - https://github.com/oss-review-toolkit/ort/issues/10347
+- Make a decision regarding `ScannerRun` issues.
+  - https://github.com/oss-review-toolkit/ort/pull/10475
 
 #### 2025-06-03
 
