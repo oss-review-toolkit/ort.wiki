@@ -16,6 +16,8 @@ This page hosts the agenda of Kotlin / deeply technical topics to be discussed b
 - Make a decision regarding license text/data providers.
   - https://github.com/oss-review-toolkit/ort/issues/9620
   - https://github.com/oss-review-toolkit/ort/pull/10479
+- Make a decision regarding includes.
+  - https://github.com/oss-review-toolkit/ort/issues/10347
 
 #### 2025-06-03
 
