@@ -16,6 +16,9 @@ This page hosts the agenda of Kotlin / deeply technical topics to be discussed b
 - Make a decision regarding license text/data providers.
   - https://github.com/oss-review-toolkit/ort/issues/9620
   - https://github.com/oss-review-toolkit/ort/pull/10479
+  - Conclusion:
+    - Name for provider: `LicenseFactProvider`
+    - @mnonnenmacher will provide an updated example that returns LicenseFact objects instead of only strings to prepare for adding more properties later.
 - Make a decision regarding includes.
   - https://github.com/oss-review-toolkit/ort/issues/10347
 - Make a decision regarding `ScannerRun` issues.
