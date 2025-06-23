@@ -11,6 +11,10 @@ This page hosts the agenda of Kotlin / deeply technical topics to be discussed b
 - Proposed enhance of Contribution rules: Clearly separate upstream data models and its parsing from any other logic, such as the mapping to    
   ORT's model. Disallow the mixing to reduce maintenance cost.
 
+#### 2025-06-24
+
+- Decide on [making simple license mappings more strict](https://github.com/oss-review-toolkit/ort/pull/10334).
+
 #### 2025-06-17
 
 - Make a decision regarding license text/data providers.
