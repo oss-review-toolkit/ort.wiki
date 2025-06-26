@@ -23,6 +23,8 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 - How to proceed with python- and nuget-inspector issues / PRs not being merged / reviewed?
   - @tsteenbe can probably help as he's joining AboutCode.
   - Propose @heliocastro to become a maintainer.
+- Discussion about applying (additional) curations in the evaluator
+  - See https://github.com/oss-review-toolkit/ort/issues/6188.
 
 #### 2025-06-19
 
