@@ -19,6 +19,10 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 - Should ORT config be parsed in strict instead of lenient mode?
   - That way unknown / unused properties would not be ignored, which helps to identify typos in valid properties.
   - Outcome: Keep parsing in lenient mode to allow sharing config between ORT versions, but make `ort config --check-syntax <file>` strict.
+- Sharing some background info about SPDX 2.2.x vs. 2.3 issues, seehttps://github.com/oss-review-toolkit/ort/pull/10512 and reviving https://github.com/oss-review-toolkit/ort/pull/7839.
+- How to proceed with python- and nuget-inspector issues / PRs not being merged / reviewed?
+  - @tsteenbe can probably help as he's joining AboutCode.
+  - Propose Helio to become a maintainer.
 
 #### 2025-06-19
 
