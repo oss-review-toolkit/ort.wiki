@@ -15,6 +15,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 #### 2025-06-26
 
+- Release Notes for version [61.2.0](https://github.com/oss-review-toolkit/ort/releases/tag/61.2.0).
 - Should ORT config be parsed in strict instead of lenient mode?
   - That way unknown / unused properties would not be ignored, which helps to identify typos in valid properties.
 
