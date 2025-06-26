@@ -22,7 +22,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 - Sharing some background info about SPDX 2.2.x vs. 2.3 issues, see https://github.com/oss-review-toolkit/ort/pull/10512 and reviving https://github.com/oss-review-toolkit/ort/pull/7839.
 - How to proceed with python- and nuget-inspector issues / PRs not being merged / reviewed?
   - @tsteenbe can probably help as he's joining AboutCode.
-  - Propose heliocastro to become a maintainer.
+  - Propose @heliocastro to become a maintainer.
 
 #### 2025-06-19
 
