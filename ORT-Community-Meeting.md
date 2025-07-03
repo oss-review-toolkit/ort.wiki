@@ -13,6 +13,12 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 ### Meeting Minutes
 
+#### 2025-06-03
+
+- Release Notes for version [62.0.0](https://github.com/oss-review-toolkit/ort/releases/tag/62.0.0).
+- How do deal with (potential) python-inspector upstream issues?
+  - See e.g. https://github.com/oss-review-toolkit/ort/issues/10520.
+
 #### 2025-06-26
 
 - Release Notes for version [61.2.0](https://github.com/oss-review-toolkit/ort/releases/tag/61.2.0).
