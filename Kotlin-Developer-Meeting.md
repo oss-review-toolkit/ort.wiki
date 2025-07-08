@@ -14,6 +14,11 @@ This page hosts the agenda of Kotlin / deeply technical topics to be discussed b
 #### 2025-07-15
 
 - Ease configuring reporters to include verbatim instead of "normalized" license texts.
+  - Related:
+    - https://github.com/oss-review-toolkit/ort/pull/10479
+    - https://github.com/oss-review-toolkit/ort/issues/9017
+- Consider using the GitHub API (for some ecosystems) to get "declared" licenses.
+  - Also see [this Pub / Flutter issue](https://github.com/oss-review-toolkit/ort/issues/9960#issuecomment-3047874932).
 
 #### 2025-06-24
 
