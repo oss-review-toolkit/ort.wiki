@@ -21,6 +21,7 @@ This page hosts the agenda of Kotlin / deeply technical topics to be discussed b
 - Consider using the GitHub API (for some ecosystems) to get "declared" licenses.
   - Also see [this Pub / Flutter issue](https://github.com/oss-review-toolkit/ort/issues/9960#issuecomment-3047874932).
   - How does `pub.dev` that the packaged / [included `LICENSE` file](https://dart.dev/tools/pub/publishing#prepare-your-package-for-publication) contains e.g. MIT text?
+    - See https://github.com/dart-lang/pana/issues/1015.
 
 #### 2025-06-24
 
