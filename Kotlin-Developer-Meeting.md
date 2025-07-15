@@ -17,8 +17,10 @@ This page hosts the agenda of Kotlin / deeply technical topics to be discussed b
   - Related:
     - https://github.com/oss-review-toolkit/ort/pull/10479
     - https://github.com/oss-review-toolkit/ort/issues/9017
+  - Idea: Maybe enrich SBOMs (a bit similar to [Parlay](https://github.com/snyk/parlay)) with re-extracted license texts.
 - Consider using the GitHub API (for some ecosystems) to get "declared" licenses.
   - Also see [this Pub / Flutter issue](https://github.com/oss-review-toolkit/ort/issues/9960#issuecomment-3047874932).
+  - How does `pub.dev` that the packaged / [included `LICENSE` file](https://dart.dev/tools/pub/publishing#prepare-your-package-for-publication) contains e.g. MIT text?
 
 #### 2025-06-24
 
