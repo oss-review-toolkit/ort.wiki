@@ -18,7 +18,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 - Release Notes for version [63.0.0](https://github.com/oss-review-toolkit/ort/releases/tag/63.0.0).
 - Discussion about https://github.com/oss-review-toolkit/ort/issues/9405
   - Ensure that with `ort.analyzer.skipExcluded = true` and a `devDependencies` scope exclude also `pnpm install` omits `devDependencies`.
-  - Who needs to get `devDependencies` anyway? Some use-cases do.
+  - Who needs to get `devDependencies` anyway? Some use-cases do, like security- instead of license-compliance.
 
 #### 2025-07-10
 
