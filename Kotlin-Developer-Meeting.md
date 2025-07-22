@@ -14,8 +14,8 @@ This page hosts the agenda of Kotlin / deeply technical topics to be discussed b
 #### 2025-07-22
 
 - Discuss potential problems with `deleteOnExit()`.
-- Experiments with [Flox](https://flox.dev/).
 - [Reconsider](https://github.com/oss-review-toolkit/ort/pull/6037) Dependency Injection via Koin for ORT's configuration.
+- Experiments with [Flox](https://flox.dev/).
 
 #### 2025-07-15
 
