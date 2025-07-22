@@ -11,6 +11,11 @@ This page hosts the agenda of Kotlin / deeply technical topics to be discussed b
 - Proposed enhance of Contribution rules: Clearly separate upstream data models and its parsing from any other logic, such as the mapping to    
   ORT's model. Disallow the mixing to reduce maintenance cost.
 
+#### 2025-07-22
+
+- Discuss potential problems with `deleteOnExit()`.
+- Experiments with [Flox](https://flox.dev/).
+
 #### 2025-07-15
 
 - Ease configuring reporters to include verbatim instead of "normalized" license texts.
