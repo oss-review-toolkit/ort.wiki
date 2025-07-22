@@ -16,6 +16,10 @@ This page hosts the agenda of Kotlin / deeply technical topics to be discussed b
 - Discuss potential problems with `deleteOnExit()`.
 - [Reconsider](https://github.com/oss-review-toolkit/ort/pull/6037) Dependency Injection via Koin for ORT's configuration.
 - Experiments with [Flox](https://flox.dev/).
+- python-inspector again:
+  - no response for a week: https://github.com/aboutcode-org/python-inspector/pull/237
+  - no response for 3 weeks: https://github.com/aboutcode-org/python-inspector/issues/234
+  - no response for 7 weeks: https://github.com/aboutcode-org/python-inspector/issues/229
 
 #### 2025-07-15
 
