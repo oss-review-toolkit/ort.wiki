@@ -13,8 +13,10 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 ### Meeting Minutes
 
-#### 2025-07-24 (planned)
+#### 2025-07-24
 
+- Release Notes for version [63.1.0](https://github.com/oss-review-toolkit/ort/releases/tag/63.1.0).
+- Release Notes for version [63.1.1](https://github.com/oss-review-toolkit/ort/releases/tag/63.1.1).
 - Release Notes for version [64.0.0](https://github.com/oss-review-toolkit/ort/releases/tag/64.0.0).
 - Should we [upgrade the Android SDK](https://github.com/oss-review-toolkit/ort/pull/10610) (and manager)?
 - Updates on the topic of [supporting local provenance](https://github.com/oss-review-toolkit/ort/issues?q=is%3Apr+is%3Aopen+author%3Apepper-jk).
