@@ -17,6 +17,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 - Release Notes for version [x.y.z](https://github.com/oss-review-toolkit/ort/releases/tag/x.y.z).
 - Should we [upgrade the Android SDK](https://github.com/oss-review-toolkit/ort/pull/10610) (and manager)?
+- Updates on the topic of [supporting local provenance](https://github.com/oss-review-toolkit/ort/issues?q=is%3Apr+is%3Aopen+author%3Apepper-jk).
 
 #### 2025-07-17
 
