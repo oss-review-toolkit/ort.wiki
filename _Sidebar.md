@@ -1,4 +1,4 @@
-### Community
+# Community
 
 * [Weekly Meeting](https://github.com/oss-review-toolkit/ort/wiki/ORT-Community-Meeting)
 * [Slack Workspace](http://slack.oss-review-toolkit.org)
