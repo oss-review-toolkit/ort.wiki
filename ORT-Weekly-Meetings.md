@@ -25,7 +25,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 - Release Notes for version [63.1.1](https://github.com/oss-review-toolkit/ort/releases/tag/63.1.1).
 - Release Notes for version [64.0.0](https://github.com/oss-review-toolkit/ort/releases/tag/64.0.0).
 - Should we [upgrade the Android SDK](https://github.com/oss-review-toolkit/ort/pull/10610) (and manager)?
-  - Check if at least Java 17 is still supported.
+  - Check if at least Java 17 is still supported, as requested by @thomasscheer.
 - Updates on the topic of [supporting local provenance](https://github.com/oss-review-toolkit/ort/issues?q=is%3Apr+is%3Aopen+author%3Apepper-jk).
   - @pepper-jk will only be available for at most 6 weeks to work on the topic.
   - Please participate in the review / discussion or at least leave 👍🏻 to allow for prioritizing the topic.
