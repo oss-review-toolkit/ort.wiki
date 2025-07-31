@@ -19,6 +19,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 - Release Notes for version [64.1.0](https://github.com/oss-review-toolkit/ort/releases/tag/64.1.0).
 - Release Notes for version [65.0.0](https://github.com/oss-review-toolkit/ort/releases/tag/65.0.0).
+- Pointing out https://github.com/org-metaeffekt/metaeffekt-scancode-service, e.g. to monitor ScanCode progress.
 - Summer break during the whole of August 😎
 
 #### 2025-07-24
