@@ -14,6 +14,7 @@ This page hosts the agenda of Kotlin / deeply technical topics to be discussed b
 #### 2025-09-02
 
 - Use [immutable releases](https://github.blog/changelog/2025-08-26-releases-now-support-immutability-in-public-preview/)?
+- How to proceed with the [Gradle variant tracking PR](https://github.com/oss-review-toolkit/ort/pull/9817)?
 
 #### 2025-07-22
 
