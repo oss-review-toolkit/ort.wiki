@@ -14,6 +14,9 @@ This page hosts the agenda of Kotlin / deeply technical topics to be discussed b
 #### 2025-09-02
 
 - Use [immutable releases](https://github.blog/changelog/2025-08-26-releases-now-support-immutability-in-public-preview/)?
+- Externalize test projects?
+  - Would solve the issue for people running e.g. Scorecards against our repo.
+  - Potentially avoids patching of VCS info.
 - Should we [remove `toolVersions` from `Environment`](https://github.com/oss-review-toolkit/ort/issues/10750)?
 - How to proceed with the [Gradle variant tracking PR](https://github.com/oss-review-toolkit/ort/pull/9817)?
 
