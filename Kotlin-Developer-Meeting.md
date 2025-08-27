@@ -11,6 +11,10 @@ This page hosts the agenda of Kotlin / deeply technical topics to be discussed b
 - Proposed enhance of Contribution rules: Clearly separate upstream data models and its parsing from any other logic, such as the mapping to    
   ORT's model. Disallow the mixing to reduce maintenance cost.
 
+#### 2025-09-02
+
+- Use [immutable releases](https://github.blog/changelog/2025-08-26-releases-now-support-immutability-in-public-preview/)?
+
 #### 2025-07-22
 
 - Discuss potential problems with `deleteOnExit()`.
