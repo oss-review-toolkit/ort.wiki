@@ -23,6 +23,10 @@ This page hosts the agenda of Kotlin / deeply technical topics to be discussed b
     - Website
     - Examples (also see https://github.com/oss-review-toolkit/ort/issues/5701)
   - **Tendency is no**, rather optimize for developer experience than user experience in this specific case.
+  - Ideas
+    - Create a discussion FAQ entry which parts to exclude in security scans.
+    - Commit configuration for a few well-know tools, so users get correctly configured security scans out of the box.
+    - Increase existing Scorecards score, e.g. by adding a `SECURTIY.md` etc.
 - Should we [remove `toolVersions` from `Environment`](https://github.com/oss-review-toolkit/ort/issues/10750)?
 - What more `LicenseFactProvider`s to add?
 - How to proceed with the [Gradle variant tracking PR](https://github.com/oss-review-toolkit/ort/pull/9817)?
