@@ -11,6 +11,11 @@ This page hosts the agenda of Kotlin / deeply technical topics to be discussed b
 - Proposed enhance of Contribution rules: Clearly separate upstream data models and its parsing from any other logic, such as the mapping to    
   ORT's model. Disallow the mixing to reduce maintenance cost.
 
+#### 2025-09-09
+
+- What more `LicenseFactProvider`s to add?
+- How to proceed with the [Gradle variant tracking PR](https://github.com/oss-review-toolkit/ort/pull/9817)?
+
 #### 2025-09-02
 
 - Use [immutable releases](https://github.blog/changelog/2025-08-26-releases-now-support-immutability-in-public-preview/)?
@@ -29,8 +34,6 @@ This page hosts the agenda of Kotlin / deeply technical topics to be discussed b
     - Increase existing Scorecards score, e.g. by adding a `SECURTIY.md` etc.
 - Should we [remove `toolVersions` from `Environment`](https://github.com/oss-review-toolkit/ort/issues/10750)?
   - No objections.
-- What more `LicenseFactProvider`s to add?
-- How to proceed with the [Gradle variant tracking PR](https://github.com/oss-review-toolkit/ort/pull/9817)?
 
 #### 2025-07-22
 
