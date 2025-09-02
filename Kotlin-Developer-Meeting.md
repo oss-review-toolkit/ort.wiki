@@ -18,6 +18,7 @@ This page hosts the agenda of Kotlin / deeply technical topics to be discussed b
   - Would solve the issue for people running e.g. Scorecards against our repo.
   - Potentially avoids patching of VCS info.
 - Should we [remove `toolVersions` from `Environment`](https://github.com/oss-review-toolkit/ort/issues/10750)?
+- What more `LicenseFactProvider`s to add?
 - How to proceed with the [Gradle variant tracking PR](https://github.com/oss-review-toolkit/ort/pull/9817)?
 
 #### 2025-07-22
