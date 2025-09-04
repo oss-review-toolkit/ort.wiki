@@ -16,6 +16,9 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 #### 2025-09-04 (first meeting after summer break)
 
 - Release Notes for versions [66.0.0](https://github.com/oss-review-toolkit/ort/releases/tag/66.0.0), [66.0.1](https://github.com/oss-review-toolkit/ort/releases/tag/66.0.1), [66.0.2](https://github.com/oss-review-toolkit/ort/releases/tag/66.0.2), [66.0.3](https://github.com/oss-review-toolkit/ort/releases/tag/66.0.3), [66.1.0](https://github.com/oss-review-toolkit/ort/releases/tag/66.1.0), [67.0.0](https://github.com/oss-review-toolkit/ort/releases/tag/67.0.0).
+- Update from @pepper-jk about the status on the "non-repository input" topic
+  - Please start reviewing https://github.com/oss-review-toolkit/ort/pull/9872.
+  - Will also move https://github.com/oss-review-toolkit/ort/pull/10575 to non-draft status.
 
 #### 2025-07-31 (last meeting before summer break)
 
