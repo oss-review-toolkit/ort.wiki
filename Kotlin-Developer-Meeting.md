@@ -14,6 +14,7 @@ This page hosts the agenda of Kotlin / deeply technical topics to be discussed b
 #### 2025-09-09
 
 - Clean up https://github.com/orgs/oss-review-toolkit/teams.
+- Introduce a `Tag` for funTests that require external tools?
 - What more `LicenseFactProvider`s to add?
 - How to proceed with the [Gradle variant tracking PR](https://github.com/oss-review-toolkit/ort/pull/9817)?
 - Proposal to simplify our formatting rules to be able to:
