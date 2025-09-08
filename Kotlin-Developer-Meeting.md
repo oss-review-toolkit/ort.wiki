@@ -20,6 +20,7 @@ This page hosts the agenda of Kotlin / deeply technical topics to be discussed b
   - Configure and share IntelliJ formatting configurations
   - Enable the usage of (fast!) CLI linters to automatically format the code, i.e. using `detekt --auto-correct` without any static code analysis --> `ktlint`?
   - Configure the `.editorconfig` so other editors can also be used without formatting configuration.
+  - Get rid of the custom `detekt-rules`.
 
 #### 2025-09-02
 
