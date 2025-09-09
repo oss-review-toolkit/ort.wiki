@@ -30,7 +30,9 @@ This page hosts the agenda of Kotlin / deeply technical topics to be discussed b
   - Also look at https://github.com/oss-review-toolkit/ort/issues/2625 again.
 - How to proceed with
   - [Gradle variant tracking PR](https://github.com/oss-review-toolkit/ort/pull/9817)
+    - As a first step, only track variants in the ORT model for Gradle dependencies.
   - [Fixing the license archiver for source artifacts](https://github.com/oss-review-toolkit/ort/pull/10772)
+    - Probably start with a minimal solution for `ArtifactProvenance` and Maven `META-INF` only.
 
 #### 2025-09-02
 
