@@ -16,7 +16,9 @@ This page hosts the agenda of Kotlin / deeply technical topics to be discussed b
 - Clean up https://github.com/orgs/oss-review-toolkit/teams.
 - Introduce a `Tag` for funTests that require external tools?
 - What more `LicenseFactProvider`s to add?
-- How to proceed with the [Gradle variant tracking PR](https://github.com/oss-review-toolkit/ort/pull/9817)?
+- How to proceed with
+  - [Gradle variant tracking PR](https://github.com/oss-review-toolkit/ort/pull/9817)
+  - [Fixing the license archiver for source artifacts](https://github.com/oss-review-toolkit/ort/pull/10772)
 - Proposal to simplify our formatting rules to be able to:
   - Configure and share IntelliJ formatting configurations
   - Enable the usage of (fast!) CLI formatters to automatically format the code, i.e. using `detekt --auto-correct` without any static code analysis --> `ktlint`?
