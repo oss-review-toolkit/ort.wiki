@@ -24,6 +24,8 @@ This page hosts the agenda of Kotlin / deeply technical topics to be discussed b
 - Clean up https://github.com/orgs/oss-review-toolkit/teams.
 - Introduce a `Tag` for funTests that require external tools?
 - What more `LicenseFactProvider`s to add?
+  - https://scancode-licensedb.aboutcode.org/ (online, with local caching)
+  - Also look at https://github.com/oss-review-toolkit/ort/issues/2625 again.
 - How to proceed with
   - [Gradle variant tracking PR](https://github.com/oss-review-toolkit/ort/pull/9817)
   - [Fixing the license archiver for source artifacts](https://github.com/oss-review-toolkit/ort/pull/10772)
