@@ -23,6 +23,8 @@ This page hosts the agenda of Kotlin / deeply technical topics to be discussed b
 
 - Clean up https://github.com/orgs/oss-review-toolkit/teams.
 - Introduce a `Tag` for funTests that require external tools?
+  - `RequiresExternalTool(Tag)`
+  - (Unit) tests (non-funTests) should never require this tag.
 - What more `LicenseFactProvider`s to add?
   - https://scancode-licensedb.aboutcode.org/ (online, with local caching)
   - Also look at https://github.com/oss-review-toolkit/ort/issues/2625 again.
