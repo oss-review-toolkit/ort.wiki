@@ -13,6 +13,7 @@ This page hosts the agenda of Kotlin / deeply technical topics to be discussed b
 
 #### 2025-09-16
 
+- Clean up https://github.com/orgs/oss-review-toolkit/teams.
 - Proposal to simplify our formatting rules to be able to:
   - Configure and share IntelliJ formatting configurations
   - Enable the usage of (fast!) CLI formatters to automatically format the code, i.e. using `detekt --auto-correct` without any static code analysis --> `ktlint`?
@@ -21,7 +22,6 @@ This page hosts the agenda of Kotlin / deeply technical topics to be discussed b
 
 #### 2025-09-09
 
-- Clean up https://github.com/orgs/oss-review-toolkit/teams.
 - Introduce a `Tag` for funTests that require external tools?
   - `RequiresExternalTool(Tag)`
   - (Unit) tests (non-funTests) should never require this tag.
