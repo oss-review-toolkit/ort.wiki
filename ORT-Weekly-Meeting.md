@@ -18,6 +18,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 - Release Notes for version [67.1.0](https://github.com/oss-review-toolkit/ort/releases/tag/67.1.0).
 - Release Notes for version [68.0.0](https://github.com/oss-review-toolkit/ort/releases/tag/68.0.0).
 - Release Notes for version [68.1.0](https://github.com/oss-review-toolkit/ort/releases/tag/68.1.0).
+- Discussion about adding more metadata to package curations, like author, requestor, approver, owner etc.
 
 #### 2025-09-04 (first meeting after summer break)
 
