@@ -11,14 +11,18 @@ This page hosts the agenda of Kotlin / deeply technical topics to be discussed b
 - Proposed enhance of Contribution rules: Clearly separate upstream data models and its parsing from any other logic, such as the mapping to    
   ORT's model. Disallow the mixing to reduce maintenance cost.
 
-#### 2025-09-16
+#### 2025-10-07 (TSC)
 
 - Clean up https://github.com/orgs/oss-review-toolkit/teams.
+
+#### 2025-09-16
+
 - Proposal to simplify our formatting rules to be able to:
   - Configure and share IntelliJ formatting configurations
   - Enable the usage of (fast!) CLI formatters to automatically format the code, i.e. using `detekt --auto-correct` without any static code analysis --> `ktlint`?
   - Configure the `.editorconfig` so other editors can also be used without formatting configuration.
   - Get rid of the custom `detekt-rules`.
+  -> @MarcelBochtler will investigate further and propose solutions.
 
 #### 2025-09-09
 
