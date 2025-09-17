@@ -1,4 +1,4 @@
-* Any [*core-dev*](https://github.com/orgs/oss-review-toolkit/teams/core-devs) can technically do releases. So far, only @sschuberth has done releases, so ask him in case of questions.
+* Any [*core-dev*](https://github.com/orgs/oss-review-toolkit/teams/core-devs) can technically do releases.
 * Once a week, before the [ORT Community Meeting](https://github.com/oss-review-toolkit/ort/wiki/ORT-Community-Meeting), the *core-dev* checks out the latest `main` and runs these commands locally:
   * `./gradlew releaseVersion` (to create a local release tag in Git)
   * `git push origin <tag>` (to push the created `<tag>` and trigger the release workflow on GitHub)
