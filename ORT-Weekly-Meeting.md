@@ -13,6 +13,12 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 ### Meeting Minutes
 
+#### 2025-09-18
+
+- Release Notes for version [68.2.0](https://github.com/oss-review-toolkit/ort/releases/tag/68.2.0).
+- Status of python-inspector and nuget-inspector
+  - The community expressed concerns again about the maintenance status of those projects. They are very important for ORT users but unfortunately the maintainers are not very active and it is hard to get feedback on issues or pull requests.
+
 #### 2025-09-11
 
 - Release Notes for version [67.1.0](https://github.com/oss-review-toolkit/ort/releases/tag/67.1.0).
