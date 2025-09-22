@@ -12,3 +12,4 @@ As per the [project charter](https://github.com/oss-review-toolkit/ort-governanc
     https://github.com/oss-review-toolkit/ort-governance?tab=readme-ov-file#minutes
 - Who is the "series manager" mentioned in the charter?
 - There have been recent meetings about project governance for which no meeting minutes have been published as required by section 4E of the charter.
+- Support projects like ort-ci-* or orthw-* appear unmaintained, there is no development activity and the authors do not respond to issues and PRs. What should we do with them?
