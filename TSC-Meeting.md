@@ -7,6 +7,8 @@ As per the [project charter](https://github.com/oss-review-toolkit/ort-governanc
 #### 2025-10-07
 
 - Clean up https://github.com/orgs/oss-review-toolkit/teams.
-- Publicly list TSC members and committers.
+- Publicly list TSC members and committers and any other roles (like the TSC chair mentioned in the charter).
   - TSC members are listed here, but not explicitly called TSC members:
     https://github.com/oss-review-toolkit/ort-governance?tab=readme-ov-file#minutes
+- Who is the "series manager" mentioned in the charter?
+- There have been recent meetings about project governance for which no meeting minutes have been published as required by section 4E of the charter.
