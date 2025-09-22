@@ -15,6 +15,16 @@ This page hosts the agenda of Kotlin / deeply technical topics to be discussed b
 
 - Clean up https://github.com/orgs/oss-review-toolkit/teams.
 
+#### 2025-09-22
+
+- Should usernames be secrets?
+  - https://github.com/oss-review-toolkit/ort/pull/10866 changed the username for OSS Index to not be a secret anymore.
+  - Usernames all still secrets in other plugins:
+    - https://oss-review-toolkit.org/ort/docs/plugins/package-curation-providers/SW360
+    - https://oss-review-toolkit.org/ort/docs/plugins/reporters/FossID
+    - https://oss-review-toolkit.org/ort/docs/plugins/scanners/FossID
+  - For consistency, we should make a general decision if usernames should be treated as secrets or not.
+
 #### 2025-09-16
 
 - Proposal to simplify our formatting rules to be able to:
