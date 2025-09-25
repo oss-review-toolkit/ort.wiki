@@ -13,8 +13,9 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 ### Meeting Minutes
 
-#### 2025-09-24
-- Release Notes for version [6x.x.0](https://github.com/oss-review-toolkit/ort/releases/tag/6x.x.0).
+#### 2025-09-25
+
+- Release Notes for version [69.0.0](https://github.com/oss-review-toolkit/ort/releases/tag/69.0.0).
 - Grant proposals - @tsteenbe has drafted two proposals 1) Sovereign Tech agency to fund Forgejo CI/CD + Erlang analyzers and 2) NLnet to fund work on python-inspector. People interested to learn more contact @tsteenbe
 
 #### 2025-09-18
