@@ -18,6 +18,8 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 - Release Notes for version [69.0.0](https://github.com/oss-review-toolkit/ort/releases/tag/69.0.0).
 - @pepper-jk to discuss open points in https://github.com/oss-review-toolkit/ort/pull/10575.
 - Grant proposals - @tsteenbe has drafted two proposals 1) Sovereign Tech agency to fund Forgejo CI/CD + Erlang analyzers and 2) NLnet to fund work on python-inspector. People interested to learn more contact @tsteenbe
+- Do users actually configure non-default `LicenseFilePatterns`?
+  - Apparently not.
 
 #### 2025-09-18
 
