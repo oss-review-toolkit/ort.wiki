@@ -22,7 +22,7 @@ Below you can find the **preliminary** schedule - expect some slots to change.
 |Doors open and hallway track | 08:30 - 09:00 | | |
 |Welcome words and participants poll | 09:00 - 09:30 | Welcome follow by quick collaborative poll of attendees expectations and their #1 hot topic. | [Community Day organizers](#ort-community-day-organizers)||
 |Fireside chat with ORT TSC | 09:30 - 10:00 | Informal interview / Q&A session with the ORT technical steering committee | Panel with [Marcel Bochtler][marcel-bochtler], [Martin Nonnenmacher][martin-nonnenmacher] & [Thomas Steenbergen][thomas-steenbergen], moderated by [Nikola Babadzhanov][nikola-babadzhanov] ||
-|Eclipse Apoapsis | 10:00 - 10:30 | An progress update and demo on ORT Server| [Martin Nonnenmacher][martin-nonnenmacher] (Bosch) |
+|Eclipse Apoapsis | 10:00 - 10:30 | An progress update and demo on ORT Server| [Martin Nonnenmacher][martin-nonnenmacher] (Bosch) | [Slides](https://github.com/user-attachments/files/22599365/ORT.Server.-.ORT.Community.Days.2025.pdf) |
 |Break | 10:30 - 10:45 | |  |
 |Open Source compliance at CARIAD | 10:45 - 11:30 | How CARIAD build its compliance processes on top of ORT| [Helio Chissini de Castro][helio-castro] (CARIAD/Volkswagen) |
 |Project OCCTET.eu - the why, what and how | 11:30 - 12:15| The OCCTET project (Open Source Compliance Comprehensive Tools and Resources) is an EU-funded initiative aimed at improving cybersecurity and compliance with the Cyber Resilience Act (CRA) for Small and Medium Enterprises (SMEs). The project focuses on creating an open-source toolkit to automate the compliance process for Free and Open Source Software (FOSS) used in digital products. | Andreas Kotulla (Bitsea), [Martin von Willebrand][martin-v-w] (Double Open)|
