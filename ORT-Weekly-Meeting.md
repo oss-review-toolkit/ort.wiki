@@ -16,6 +16,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 #### 2025-10-02
 
 - Release Notes for version [69.1.0](https://github.com/oss-review-toolkit/ort/releases/tag/69.1.0).
+- Update on the status of CARIAD's Optima dashboard / SCANOSS snippet handling by @heliocastro.
 
 #### 2025-09-25
 
