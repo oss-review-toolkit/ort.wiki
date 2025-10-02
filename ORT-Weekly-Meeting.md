@@ -17,6 +17,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 - Release Notes for version [69.1.0](https://github.com/oss-review-toolkit/ort/releases/tag/69.1.0).
 - Update on the status of CARIAD's Optima dashboard / SCANOSS snippet handling by @heliocastro.
+- Ad-hoc demo from @porsche-rishisaxena about Porsche's FOSSIE legal workflow tool.
 
 #### 2025-09-25
 
