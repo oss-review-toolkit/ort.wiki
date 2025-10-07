@@ -11,6 +11,10 @@ This page hosts the agenda of Kotlin / deeply technical topics to be discussed b
 - Proposed enhance of Contribution rules: Clearly separate upstream data models and its parsing from any other logic, such as the mapping to    
   ORT's model. Disallow the mixing to reduce maintenance cost.
 
+#### 2025-10-07
+
+- FYI: https://github.com/oss-review-toolkit/ort/pull/10947
+
 #### 2025-09-23
 
 - Should usernames be secrets?
