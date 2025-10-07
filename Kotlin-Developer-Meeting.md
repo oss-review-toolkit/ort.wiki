@@ -14,6 +14,24 @@ This page hosts the agenda of Kotlin / deeply technical topics to be discussed b
 #### 2025-10-07
 
 - FYI: https://github.com/oss-review-toolkit/ort/pull/10947
+- Add an analyzer based on the package-list.yml format from the helper CLI.
+  - Example file: https://github.com/oss-review-toolkit/ort/blob/main/cli-helper/src/funTest/resources/package-list.yml
+  - Related issue: https://github.com/oss-review-toolkit/ort/issues/10182
+  - There is a need for a simpler input format than SPDX when none of the package manager implementations can be used.
+  - Design discussion:
+    - Check which project and package metadata properties are missing.
+    - Keep the flat list of dependencies for now.
+    - Find a better name for the definition file, `package-list.yml` is too generic, an ORT specific name would be better.
+    - Prefer using purls over ORT IDs (maybe only support purls).
+    - The format currently has properties like `isExcluded` or `concludedLicense` which are usually set by curations. This raises the question if those properties should be kept, and if curations should be applied to the results of this package manager. The tendency in the discussion was to keep the properties and not apply curations, as the data is written by hand anyway and can be fixed in place.
+  - Future improvement idea:
+    - Automatically fetch metadata from https://deps.dev:
+      - The user only has to provide an identifier/purl and then metadata for the package is automatically fetched from the service.
+      - The user can disable this behavior (globally or per package, if required).
+      - Metadata provided by the user is prioritized over metadata from the service.
+      - A good choice to implement the deps.dev client might be: https://github.com/hfhbd/kfx
+  - Bosch will start working on that, next steps are: Create a design document plus example files for review.
+
 
 #### 2025-09-23
 
