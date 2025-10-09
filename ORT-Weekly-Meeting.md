@@ -17,6 +17,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 - Release Notes for version [70.0.0](https://github.com/oss-review-toolkit/ort/releases/tag/70.0.0).
 - Release Notes for version [70.0.1](https://github.com/oss-review-toolkit/ort/releases/tag/70.0.1).
+- Maybe revisit the decision to [hard-code the `GOPROXY` to `direct`](https://github.com/oss-review-toolkit/ort/blob/e2dd087265739132ec7f98da3b778d711b3a9837/plugins/package-managers/go/src/main/kotlin/GoMod.kt#L67) to support corporate proxies.
 
 #### 2025-10-02
 
