@@ -4,7 +4,7 @@ As per the [project charter](https://github.com/oss-review-toolkit/ort-governanc
 
 ### Agendas
 
-#### 2025-10-07
+#### 2025-10-14
 
 - Clean up https://github.com/orgs/oss-review-toolkit/teams.
 - Publicly list TSC members and committers and any other roles (like the TSC chair mentioned in the charter).
