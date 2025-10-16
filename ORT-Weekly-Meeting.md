@@ -21,6 +21,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 - Can `Sw360Storage` and `Sw360PackageCurationProvider` be removed?
   - Is anyone even using them?
   - They block the upgrade to Jackson 3 due to `HttpClientConfig.withObjectMapper()`.
+  - What about `UploadResultToSw360Command`?
 
 #### 2025-10-09
 
