@@ -15,7 +15,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 #### 2025-10-23 (skipped)
 
-- Participants are at [Code & Compliance summit](https://www.eclipse-foundation.events/event/Code-and-compliance-Community-Day-2025/agenda-at-glance) or on vacation.
+Participants are at [Code & Compliance summit](https://www.eclipse-foundation.events/event/Code-and-compliance-Community-Day-2025/agenda-at-glance) or on vacation.
 
 #### 2025-10-16
 
