@@ -16,6 +16,8 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 #### 2025-10-16
 
 - Release Notes for version [70.1.0](https://github.com/oss-review-toolkit/ort/releases/tag/70.1.0).
+- Please help testing [variant-aware dependency comparison for the GradleInspector](https://github.com/oss-review-toolkit/ort/pull/10979).
+  - Should resolve https://github.com/oss-review-toolkit/ort/issues/9763.
 - Can `Sw360Storage` and `Sw360PackageCurationProvider` be removed?
   - Is anyone even using them?
   - They block the upgrade to Jackson 3 due to `HttpClientConfig.withObjectMapper()`.
