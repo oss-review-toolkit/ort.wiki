@@ -13,6 +13,10 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 ### Meeting Minutes
 
+#### 2025-10-23 (skipped)
+
+- Participants are at [Code & Compliance summit](https://www.eclipse-foundation.events/event/Code-and-compliance-Community-Day-2025/agenda-at-glance) or on vacation.
+
 #### 2025-10-16
 
 - Release Notes for version [70.1.0](https://github.com/oss-review-toolkit/ort/releases/tag/70.1.0).
@@ -22,6 +26,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
   - Is anyone even using them?
   - They block the upgrade to Jackson 3 due to `HttpClientConfig.withObjectMapper()`.
   - What about `UploadResultToSw360Command`?
+  - Removal agreed, cross-post on SW360 Slack.
 
 #### 2025-10-09
 
