@@ -26,7 +26,7 @@ Participants are at [Code & Compliance summit](https://www.eclipse-foundation.ev
   - Is anyone even using them?
   - They block the upgrade to Jackson 3 due to `HttpClientConfig.withObjectMapper()`.
   - What about `UploadResultToSw360Command`?
-  - Removal agreed, cross-post on SW360 Slack.
+  - Removal agreed, [cross-post on SW360 Slack](https://sw360chat.slack.com/archives/C68C2RYS3/p1760603646965789).
 
 #### 2025-10-09
 
