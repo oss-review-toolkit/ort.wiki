@@ -13,6 +13,10 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 ### Meeting Minutes
 
+#### 2025-10-30
+
+- Release Notes for version [71.0.0](https://github.com/oss-review-toolkit/ort/releases/tag/71.0.0).
+
 #### 2025-10-23 (skipped)
 
 Participants are at [Code & Compliance summit](https://www.eclipse-foundation.events/event/Code-and-compliance-Community-Day-2025/agenda-at-glance) or on vacation.
