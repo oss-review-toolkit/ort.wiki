@@ -18,6 +18,8 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 - Release Notes for version [71.0.0](https://github.com/oss-review-toolkit/ort/releases/tag/71.0.0).
 - Release Notes for version [71.0.1](https://github.com/oss-review-toolkit/ort/releases/tag/71.0.1).
 - Let's talk about potential [UV package manager support](https://github.com/oss-review-toolkit/ort/issues/11027).
+- How does cargo authentication currently work?
+- python-inspector issues with 0-byte WHL / ZIP files.
 
 #### 2025-10-23 (skipped)
 
