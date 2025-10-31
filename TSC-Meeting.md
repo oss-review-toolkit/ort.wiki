@@ -4,6 +4,13 @@ As per the [project charter](https://github.com/oss-review-toolkit/ort-governanc
 
 ### Agendas
 
+#### 2025-11-04
+
+Items not finished in previous meeting:
+- There have been recent meetings about project governance for which no meeting minutes have been published as required by section 4E of the charter.
+- Support projects like ort-ci-* or orthw-* appear unmaintained, there is no development activity and the authors do not respond to issues and PRs. What should we do with them?
+- Make a decision how to continue with python-inspector and nuget-inspector.
+
 #### 2025-10-14
 
 - Clean up https://github.com/orgs/oss-review-toolkit/teams.
