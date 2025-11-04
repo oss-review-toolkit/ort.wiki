@@ -4,11 +4,14 @@ As per the [project charter](https://github.com/oss-review-toolkit/ort-governanc
 
 ### Agendas
 
-#### 2025-11-04
+#### 2025-12-02
 
 - Discuss https://github.com/oss-review-toolkit/ort/pull/11039.
-- STA grant - SOSEF project
 - Discuss https://github.com/oss-review-toolkit/ort/issues/11044.
+
+#### 2025-11-04
+
+- STA grant - SOSEF project
 
 Items not finished in previous meeting:
 - There have been recent meetings about project governance for which no meeting minutes have been published as required by section 4E of the charter.
