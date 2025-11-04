@@ -8,6 +8,7 @@ As per the [project charter](https://github.com/oss-review-toolkit/ort-governanc
 
 - Discuss https://github.com/oss-review-toolkit/ort/pull/11039.
 - STA grant - SOSEF project
+- Discuss https://github.com/oss-review-toolkit/ort/issues/11044.
 
 Items not finished in previous meeting:
 - There have been recent meetings about project governance for which no meeting minutes have been published as required by section 4E of the charter.
