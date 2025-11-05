@@ -13,6 +13,10 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 ### Meeting Minutes
 
+#### 2025-11-05
+
+- AboutCode [proposal](https://docs.google.com/document/d/1VXacek0nwV11SSmIHgVhwYev3bbKIiyB/edit?usp=sharing&ouid=116036567504004930861&rtpof=true&sd=true) for forming a maintainer group for python-inspector/nuget-inspector @tsteenbe
+
 #### 2025-10-30
 
 - Release Notes for version [71.0.0](https://github.com/oss-review-toolkit/ort/releases/tag/71.0.0).
