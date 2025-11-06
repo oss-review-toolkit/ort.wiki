@@ -6,6 +6,7 @@ As per the [project charter](https://github.com/oss-review-toolkit/ort-governanc
 
 #### 2025-12-02
 
+- Reschedule meetings via LF PCC?
 - Discuss https://github.com/oss-review-toolkit/ort/pull/11039.
 - Discuss https://github.com/oss-review-toolkit/ort/issues/11044.
 
