@@ -6,25 +6,25 @@ As per the [project charter](https://github.com/oss-review-toolkit/ort-governanc
 
 #### 2025-12-02
 
-- Reschedule meetings via LF PCC?
-- Discuss https://github.com/oss-review-toolkit/ort/pull/11039.
-- Discuss https://github.com/oss-review-toolkit/ort/issues/11044.
+1. Reschedule meetings via LF PCC?
+2. Discuss https://github.com/oss-review-toolkit/ort/pull/11039.
+3. Discuss https://github.com/oss-review-toolkit/ort/issues/11044.
 
 #### 2025-11-04
 
-- STA grant - SOSEF project
+1. STA grant - SOSEF project
 
 Items not finished in previous meeting:
-- There have been recent meetings about project governance for which no meeting minutes have been published as required by section 4E of the charter.
-- Make a decision how to continue with python-inspector and nuget-inspector.
+4. There have been recent meetings about project governance for which no meeting minutes have been published as required by section 4E of the charter.
+6. Make a decision how to continue with python-inspector and nuget-inspector.
 
 #### 2025-10-14
 
-- Clean up https://github.com/orgs/oss-review-toolkit/teams.
-- Publicly list TSC members and committers and any other roles (like the TSC chair mentioned in the charter).
+1. Clean up https://github.com/orgs/oss-review-toolkit/teams.
+2. Publicly list TSC members and committers and any other roles (like the TSC chair mentioned in the charter).
   - TSC members are listed here, but not explicitly called TSC members:
     https://github.com/oss-review-toolkit/ort-governance?tab=readme-ov-file#minutes
-- Who is the "series manager" mentioned in the charter?
-- There have been recent meetings about project governance for which no meeting minutes have been published as required by section 4E of the charter.
-- Support projects like ort-ci-* or orthw-* appear unmaintained, there is no development activity and the authors do not respond to issues and PRs. What should we do with them?
-- Make a decision how to continue with python-inspector and nuget-inspector.
+3. Who is the "series manager" mentioned in the charter?
+4. There have been recent meetings about project governance for which no meeting minutes have been published as required by section 4E of the charter.
+5. Support projects like ort-ci-* or orthw-* appear unmaintained, there is no development activity and the authors do not respond to issues and PRs. What should we do with them?
+6. Make a decision how to continue with python-inspector and nuget-inspector.
