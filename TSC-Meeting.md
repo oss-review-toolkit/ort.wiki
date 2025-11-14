@@ -22,7 +22,7 @@ Items not finished in previous meeting:
 
 1. Clean up https://github.com/orgs/oss-review-toolkit/teams.
 2. Publicly list TSC members and committers and any other roles (like the TSC chair mentioned in the charter).
-  1. TSC members are listed here, but not explicitly called TSC members:
+    1. TSC members are listed here, but not explicitly called TSC members:
     https://github.com/oss-review-toolkit/ort-governance?tab=readme-ov-file#minutes
 3. Who is the "series manager" mentioned in the charter?
 4. There have been recent meetings about project governance for which no meeting minutes have been published as required by section 4E of the charter.
