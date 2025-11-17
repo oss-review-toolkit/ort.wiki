@@ -12,6 +12,10 @@ This page hosts the agenda of Kotlin / deeply technical topics to be discussed b
   ORT's model. Disallow the mixing to reduce maintenance cost.
 - The combined use of JGit and the Git CLI is complicated to debug, especially when it comes to authentication. How can we simplify this?
 
+#### 2025-11-18
+
+- Is there a need to [replace URLs already in the analyzer](https://github.com/oss-review-toolkit/ort/issues/6698#issuecomment-1534331917)?
+
 #### 2025-10-07
 
 - FYI: https://github.com/oss-review-toolkit/ort/pull/10947
