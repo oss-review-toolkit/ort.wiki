@@ -16,6 +16,9 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 #### 2025-11-20
 
 - Release Notes for version [71.4.0](https://github.com/oss-review-toolkit/ort/releases/tag/71.4.0).
+- Is there really a need to replace URLs already in the analyzer?
+  - https://github.com/oss-review-toolkit/ort/issues/6698#issuecomment-1534331917
+  - https://github.com/oss-review-toolkit/ort/issues/8127#issuecomment-1932490138
 - Introduction to SOSEF project by @tsteenbe @maennchen
 
 #### 2025-11-13
