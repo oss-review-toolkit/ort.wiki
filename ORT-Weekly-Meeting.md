@@ -19,7 +19,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 - Is there really a need to replace URLs already in the analyzer?
   - https://github.com/oss-review-toolkit/ort/issues/6698#issuecomment-1534331917
   - https://github.com/oss-review-toolkit/ort/issues/8127#issuecomment-1932490138
-- Introduction to SOSEF project by @tsteenbe @maennchen
+- Introduction to SOSEF project (@tsteenbe, @maennchen)
 
 #### 2025-11-13
 
