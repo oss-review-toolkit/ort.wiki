@@ -7,8 +7,9 @@ As per the [project charter](https://github.com/oss-review-toolkit/ort-governanc
 #### 2025-12-02
 
 1. Reschedule meetings via LF PCC?
-2. Discuss https://github.com/oss-review-toolkit/ort/pull/11039.
-3. Discuss https://github.com/oss-review-toolkit/ort/issues/11044.
+2. Discuss about when to "block" a PR by clicking "Request changes" (nits, asking questions, etc.)
+3. ~Discuss https://github.com/oss-review-toolkit/ort/pull/11039.~ (Has been closed in favor of a PR that was merged meanwhile.)
+4. Discuss https://github.com/oss-review-toolkit/ort/issues/11044.
 
 #### 2025-11-04
 
