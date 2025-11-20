@@ -20,6 +20,8 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 - Is there really a need to replace URLs already in the analyzer?
   - https://github.com/oss-review-toolkit/ort/issues/6698#issuecomment-1534331917
   - https://github.com/oss-review-toolkit/ort/issues/8127#issuecomment-1932490138
+  - None of the participants are aware of a use case.
+  - For anyone who needs to replace URLs already in the analyzer, the recommendation is to create a custom [`PackageCurationProvider` plugin](https://github.com/oss-review-toolkit/ort/blob/main/plugins/package-curation-providers/api/src/main/kotlin/PackageCurationProvider.kt) that replaces URLs dynamically, similar to how [the new `SpringPackageCurationProvider` creates dynamic curations](https://github.com/oss-review-toolkit/ort/pull/11102).
 - Introduction to SOSEF project - government grant for ORT/Erlang Ecossytem Foundation (@tsteenbe, @maennchen)
   - Milestone 1: Develop ORT CI/CD integration for Forgejo providing organizations using Forgejo as sovereign code platform with an open source management  (delivery date December 5, 2025)
   - Milestone 2: Improve ORT’s web application report and docs making the findings more understandable and actionable. (delivery date January 20, 2026)
