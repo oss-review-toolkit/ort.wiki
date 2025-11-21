@@ -12,9 +12,29 @@ This page hosts the agenda of deeply technical topics to be discussed by the cor
   ORT's model. Disallow the mixing to reduce maintenance cost.
 - The combined use of JGit and the Git CLI is complicated to debug, especially when it comes to authentication. How can we simplify this?
 
+#### 2025-11-25
+
+- Should we prefer
+
+```kotlin
+val condition = longConditionA &&
+    longConditionB
+```
+
+or
+
+```kotlin
+val condition = longConditionA
+    && longConditionB
+```
+
+i.e. putting the operator at the end of the previous line, or the beginning of the next line?
+
+
 #### 2025-11-18
 
 - Is there a need to [replace URLs already in the analyzer](https://github.com/oss-review-toolkit/ort/issues/6698#issuecomment-1534331917)?
+  - Taken to [ORT community meeting](https://github.com/oss-review-toolkit/ort/wiki/ORT-Weekly-Meeting#2025-11-20).
 
 #### 2025-10-07
 
