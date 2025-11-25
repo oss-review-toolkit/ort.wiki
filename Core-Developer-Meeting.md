@@ -15,6 +15,7 @@ This page hosts the agenda of deeply technical topics to be discussed by the cor
 #### 2025-11-25
 
 - Please review https://github.com/oss-review-toolkit/ort/pull/11129.
+  - Note that this is deliberately implemented for NPM only currently.
 - Should we prefer
 
 ```kotlin
@@ -30,7 +31,7 @@ val condition = longConditionA
 ```
 
 i.e. putting the operator at the end of the previous line, or the beginning of the next line?
-
+  - Do not enforce either way unless we can also auto-format.
 
 #### 2025-11-18
 
