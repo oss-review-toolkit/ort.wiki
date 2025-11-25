@@ -14,6 +14,7 @@ This page hosts the agenda of deeply technical topics to be discussed by the cor
 
 #### 2025-11-25
 
+- Please review https://github.com/oss-review-toolkit/ort/pull/11129.
 - Should we prefer
 
 ```kotlin
