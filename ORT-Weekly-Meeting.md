@@ -18,6 +18,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 - Release Notes for version [72.0.0](https://github.com/oss-review-toolkit/ort/releases/tag/72.0.0).
 - Release Notes for version [72.0.1](https://github.com/oss-review-toolkit/ort/releases/tag/72.0.1).
 - New analyzer input format: https://github.com/oss-review-toolkit/ort/issues/10182
+- Ability to create a policy rule that triggers only once for each package license, regardless of its LicenseSource (CONCLUDED, DECLARED, or DETECTED). Think of a `LicenseView.ONLY_EFFECTIVE` @tsteenbe
 
 #### 2025-11-20
 
