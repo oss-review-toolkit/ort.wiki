@@ -10,6 +10,7 @@ As per the [project charter](https://github.com/oss-review-toolkit/ort-governanc
 2. Discuss about when to "block" a PR by clicking "Request changes" (nits, asking questions, etc.)
 3. ~Discuss https://github.com/oss-review-toolkit/ort/pull/11039.~ (Has been closed in favor of a PR that was merged meanwhile.)
 4. Discuss https://github.com/oss-review-toolkit/ort/issues/11044.
+5. Discuss "ORT Bom" Proposal: https://github.com/oss-review-toolkit/ort/issues/10182
 
 #### 2025-11-04
 
