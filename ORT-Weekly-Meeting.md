@@ -16,6 +16,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 #### 2025-12-04
 
 - Release Notes for version [72.1.0](https://github.com/oss-review-toolkit/ort/releases/tag/72.1.0).
+- ORT Business Users Working Group proposal https://github.com/oss-review-toolkit/ort-governance/issues/43
 
 #### 2025-11-27
 
