@@ -12,6 +12,10 @@ This page hosts the agenda of deeply technical topics to be discussed by the cor
   ORT's model. Disallow the mixing to reduce maintenance cost.
 - The combined use of JGit and the Git CLI is complicated to debug, especially when it comes to authentication. How can we simplify this?
 
+#### 2025-12-09
+
+- Discuss: Consuming dependency SBOMs and Adding dependencies to dependencies (https://github.com/oss-review-toolkit/ort/issues/11165)
+
 #### 2025-11-25
 
 - Please review https://github.com/oss-review-toolkit/ort/pull/11129.
