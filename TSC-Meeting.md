@@ -7,11 +7,11 @@ As per the [project charter](https://github.com/oss-review-toolkit/ort-governanc
 #### 2025-12-02
 
 0. [TSC meeting minutes for 2025-11-04](https://github.com/oss-review-toolkit/ort-governance/pull/41) ✅ 
-1. Reschedule meetings via LF PCC?
+1. Reschedule meetings via LF PCC? ✅ 
 2. Discuss about when to "block" a PR by clicking "Request changes" (nits, asking questions, etc.)
 3. ~Discuss https://github.com/oss-review-toolkit/ort/pull/11039.~ (Has been closed in favor of a PR that was merged meanwhile.)
 4. Discuss https://github.com/oss-review-toolkit/ort/issues/11044.
-5. Discuss "ORT Bom" Proposal: https://github.com/oss-review-toolkit/ort/issues/10182
+5. Discuss "ORT Bom" Proposal: https://github.com/oss-review-toolkit/ort/issues/10182 ✅ 
    - maybe consider also https://github.com/oss-review-toolkit/ort/issues/11165
 6. Discuss: Should we add individual contributor to ORT's  NOTICE?
 
