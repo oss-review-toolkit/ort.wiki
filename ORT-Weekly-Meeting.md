@@ -16,6 +16,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 #### 2025-12-04
 
 - Release Notes for version [72.1.0](https://github.com/oss-review-toolkit/ort/releases/tag/72.1.0).
+- Release Notes for version [72.2.0](https://github.com/oss-review-toolkit/ort/releases/tag/72.2.0).
 - Remove / relax the [check for non-existing license categories](https://github.com/oss-review-toolkit/ort/blob/da064266b5db36ffc2e7290b02bd24b34ae943ba/model/src/main/kotlin/licenses/LicenseClassifications.kt#L89-L98).
 - ORT Business Users Working Group [proposal](https://github.com/oss-review-toolkit/ort-governance/issues/43).
 
