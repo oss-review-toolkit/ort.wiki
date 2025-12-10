@@ -1,4 +1,4 @@
-The ORT community hosts a [weekly meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_OTYyMWM4ZGYtZTcwOS00Yjk5LWIzMmQtN2ZkZDNmYjg4N2Zi%40thread.v2/0?context=%7b%22Tid%22%3a%220ae51e19-07c8-4e4b-bb6d-648ee58410f4%22%2c%22Oid%22%3a%2227709bea-7e8a-48ff-b11c-03eddaf987c2%22%7d) on [Thursdays, 10.00 - 11.00 CET](https://zoom-lfx.platform.linuxfoundation.org/meetings/ort), that are open to any interested party.
+The ORT community hosts a [weekly meeting](https://zoom-lfx.platform.linuxfoundation.org/meeting/93247904409?password=ddf7619f-1e82-4945-9107-b897207e0c70) on [Thursdays, 10.00 - 11.00 CET](https://zoom-lfx.platform.linuxfoundation.org/meetings/ort), that are open to any interested party.
 
 An important goal of these meetings is to share and align on the ideas for the future development of ORT, and to maintain a [community roadmap](https://github.com/orgs/oss-review-toolkit/projects/3/views/1). Also, e.g. open pull requests may be discussed where verbal communication might be more expedient than the usual textual conversation.
 
