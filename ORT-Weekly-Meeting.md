@@ -13,6 +13,12 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 ### Meeting Minutes
 
+#### 2026-01-08 (first meeting after Christmas break)
+
+#### 2025-12-18 (last meeting before Christmas break)
+
+- Release Notes for version [74.0.0](https://github.com/oss-review-toolkit/ort/releases/tag/74.0.0).
+
 #### 2025-12-11
 
 - Release Notes for version [72.3.0](https://github.com/oss-review-toolkit/ort/releases/tag/72.3.0).
