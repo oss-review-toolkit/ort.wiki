@@ -1,3 +1,6 @@
+> [!NOTE]
+> Meetings have moved from Teams to Zoom, please see the updated link below!
+
 The ORT community hosts a [weekly meeting](https://zoom-lfx.platform.linuxfoundation.org/meeting/93247904409?password=ddf7619f-1e82-4945-9107-b897207e0c70) on [Thursdays, 10.00 - 11.00 CET](https://zoom-lfx.platform.linuxfoundation.org/meetings/ort), that are open to any interested party.
 
 An important goal of these meetings is to share and align on the ideas for the future development of ORT, and to maintain a [community roadmap](https://github.com/orgs/oss-review-toolkit/projects/3/views/1). Also, e.g. open pull requests may be discussed where verbal communication might be more expedient than the usual textual conversation.
