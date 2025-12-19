@@ -4,6 +4,8 @@ This page hosts the agenda of deeply technical topics to be discussed by the cor
 
 #### Future
 
+- Simplify Gleam package manager to require a lockfile
+  - https://github.com/oss-review-toolkit/ort/issues/11245#issuecomment-3674993136
 - [Separate applying curations from analysis](https://github.com/oss-review-toolkit/ort/issues/6188) / apply curations for all package managers after all analyses finished
 - Avoid the need to individually [filter out blank licenses](https://github.com/oss-review-toolkit/ort/pull/5996) or [blank authors](https://github.com/oss-review-toolkit/ort/pull/6039) by implementing this as post-processing for all package managers.
 - Code style: Discuss nesting function inside functions. I hope we may end-up with a rule when it's ok / not ok to do.
