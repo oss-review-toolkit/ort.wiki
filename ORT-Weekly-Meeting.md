@@ -20,6 +20,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 - Release Notes for version [74.1.0](https://github.com/oss-review-toolkit/ort/releases/tag/74.1.0).
 - Release Notes for version [75.0.0](https://github.com/oss-review-toolkit/ort/releases/tag/75.0.0).
+- Update on ongoing docs improvements @tsteenbe
 
 #### 2025-12-18 (last meeting before Christmas break)
 
