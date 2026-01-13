@@ -7,7 +7,7 @@ As per the [project charter](https://github.com/oss-review-toolkit/ort-governanc
 #### Next
 
 1. Decide how to continue with python-inspector and nuget-inspector
-2. Formally do / do not endorse the [planned ORT Business Working Group](https://github.com/oss-review-toolkit/ort-governance/issues/43).
+2. Formally vote on the [planned ORT Business Working Group](https://github.com/oss-review-toolkit/ort-governance/issues/43).
 
 #### 2025-12-02
 
