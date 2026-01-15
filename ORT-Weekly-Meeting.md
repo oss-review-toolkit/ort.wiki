@@ -19,7 +19,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 #### 2026-01-15
 
 - Release Notes for version [76.0.0](https://github.com/oss-review-toolkit/ort/releases/tag/76.0.0).
-- POutlook for new WebApp features. (@tsteenbe)
+- Outlook at new WebApp features. (@tsteenbe)
 
 #### 2026-01-08 (first meeting after Christmas break)
 
