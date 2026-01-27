@@ -17,7 +17,7 @@ This page hosts the agenda of deeply technical topics to be discussed by the cor
 #### 2026-01-27
 
 - Discuss https://github.com/oss-review-toolkit/ort/pull/11275 (@tsteenbe)
-- Discuss direction ort-config example of production ready (@tsteenbe)
+- Discuss direction ort-config example of production ready + https://github.com/oss-review-toolkit/ort-config/pull/383 (@tsteenbe)
 
 #### 2025-12-09
 
