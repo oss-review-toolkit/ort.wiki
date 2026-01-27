@@ -25,6 +25,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 - Release Notes for version [77.0.0](https://github.com/oss-review-toolkit/ort/releases/tag/77.0.0).
 - Discussing Java 25 LTS migration; there seem to be no objections, and we should give it a try.
   - Think about adding hints for users that did not configure the `javaVersion` for analyzing Java projects yet.
+  - After some investigation, Java 25 migration will probably not happen before Gradle 9.4.0 and Kotlin 2.3.20 due to limitations.
 
 #### 2026-01-15
 
