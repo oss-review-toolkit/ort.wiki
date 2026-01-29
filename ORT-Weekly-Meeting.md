@@ -18,7 +18,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 #### 2026-01-29
 
-- [Filtering of Conan 2 dependencies](https://github.com/oss-review-toolkit/ort/pull/11352)
+- Release Notes for version [78.0.0](https://github.com/oss-review-toolkit/ort/releases/tag/78.0.0).
 
 #### 2026-01-22
 
