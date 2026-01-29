@@ -21,6 +21,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 - Release Notes for version [78.0.0](https://github.com/oss-review-toolkit/ort/releases/tag/78.0.0).
 - Moderation for next week?
   - @mnonnenmacher will moderate and do the ORT release.
+- Try to progress with the dependency cycle checks (done centrally in the dependency graph / handler).
 
 #### 2026-01-22
 
