@@ -16,6 +16,15 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 ### Meeting Minutes
 
+#### 2026-02-12
+
+- Release Notes for version [79.0.0](https://github.com/oss-review-toolkit/ort/releases/tag/79.0.0).
+- Upcoming PNPM fix.
+
+#### 2026-02-05
+
+Skipped due to unavailability of maintainers.
+
 #### 2026-01-29
 
 - Release Notes for version [78.0.0](https://github.com/oss-review-toolkit/ort/releases/tag/78.0.0).
