@@ -18,7 +18,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 #### 2026-02-19
 
-- How to continue with #11122?
+- How to continue with [#11122](https://github.com/oss-review-toolkit/ort/pull/11122)?
 
 #### 2026-02-12
 
