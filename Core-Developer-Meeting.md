@@ -14,6 +14,10 @@ This page hosts the agenda of deeply technical topics to be discussed by the cor
   ORT's model. Disallow the mixing to reduce maintenance cost.
 - The combined use of JGit and the Git CLI is complicated to debug, especially when it comes to authentication. How can we simplify this?
 
+#### 2026-02-24
+
+- Details about https://github.com/oss-review-toolkit/ort/issues/11484.
+
 #### 2026-02-03
 
 *skipped*
