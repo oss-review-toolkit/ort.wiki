@@ -4,8 +4,6 @@ This page hosts the agenda of deeply technical topics to be discussed by the cor
 
 #### Future
 
-- Simplify Gleam package manager to require a lockfile
-  - https://github.com/oss-review-toolkit/ort/issues/11245#issuecomment-3674993136
 - [Separate applying curations from analysis](https://github.com/oss-review-toolkit/ort/issues/6188) / apply curations for all package managers after all analyses finished
 - Avoid the need to individually [filter out blank licenses](https://github.com/oss-review-toolkit/ort/pull/5996) or [blank authors](https://github.com/oss-review-toolkit/ort/pull/6039) by implementing this as post-processing for all package managers.
 - Code style: Discuss nesting function inside functions. I hope we may end-up with a rule when it's ok / not ok to do.
@@ -13,6 +11,7 @@ This page hosts the agenda of deeply technical topics to be discussed by the cor
 - Proposed enhance of Contribution rules: Clearly separate upstream data models and its parsing from any other logic, such as the mapping to    
   ORT's model. Disallow the mixing to reduce maintenance cost.
 - The combined use of JGit and the Git CLI is complicated to debug, especially when it comes to authentication. How can we simplify this?
+- Simplify analyzer data model by removing issues from `PackageReference`, `DependencyReference`, `DependencyNode`, `DependencyGraphNode`.
 
 #### 2026-02-24
 
