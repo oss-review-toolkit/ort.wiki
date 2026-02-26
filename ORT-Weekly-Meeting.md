@@ -22,7 +22,8 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 - PURL <-> ORT ID conversion / round-trips are currently problematic:
   - PURL types are generally case-insensitive (only the canonical form is lowercase).
   - Proposal: Make ORT ID comparison case-insensitive WRT the type only, too.
-- Simplify analyzer data model by removing issues from `PackageReference`, `DependencyReference`, `DependencyNode`, `DependencyGraphNode`.
+- Talking about [this proposal](https://github.com/oss-review-toolkit/ort/issues/11459#issuecomment-3930266732) it was agreed to give the approach to implement a special package curation provider for "global" declared licnese mappings a try.
+- @tsteenbe will file an issue about effective licenses not showing of for all packages in the WebApp report, probably due to a problem with the evaluated model format.
 
 #### 2026-02-19
 
