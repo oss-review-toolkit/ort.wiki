@@ -16,6 +16,14 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 ### Meeting Minutes
 
+#### 2026-02-26
+
+- Release Notes for version [80.0.0](https://github.com/oss-review-toolkit/ort/releases/tag/80.0.0).
+- PURL <-> ORT ID conversion / round-trips are currently problematic:
+  - PURL types are generally case-insensitive (only the canonical form is lowercase).
+  - Proposal: Make ORT ID comparison case-insensitive WRT the type only, too.
+- Simplify analyzer data model by removing issues from `PackageReference`, `DependencyReference`, `DependencyNode`, `DependencyGraphNode`.
+
 #### 2026-02-19
 
 - Release Notes for version [79.1.0](https://github.com/oss-review-toolkit/ort/releases/tag/79.1.0).
