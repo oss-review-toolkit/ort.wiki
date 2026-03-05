@@ -20,7 +20,10 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 - Release Notes for version [81.0.0](https://github.com/oss-review-toolkit/ort/releases/tag/81.0.0).
 - Help with [upgrading Maven](https://github.com/oss-review-toolkit/ort/pull/11234).
+  - @oheger-bosch will try to look into the migration.
 - Does [deducing SPDX package types from PURL](https://github.com/oss-review-toolkit/ort/pull/11517) break things for e.g. Bosch?
+  - @MarcelBochtler will investigate (via their ORT Server database).
+- Discussing that [using NuGet scopes for package grouping](https://github.com/oss-review-toolkit/ort/pull/11466) is the wrong appraoch, vote for [excluding packages by pattern](https://github.com/oss-review-toolkit/ort/issues/3537) instead.
 
 #### 2026-02-26
 
