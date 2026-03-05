@@ -16,6 +16,12 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 ### Meeting Minutes
 
+#### 2026-03-05
+
+- Release Notes for version [80.1.0](https://github.com/oss-review-toolkit/ort/releases/tag/80.1.0).
+- Help with [upgrading Maven](https://github.com/oss-review-toolkit/ort/pull/11234).
+- Does [deducing SPDX package types from PURL](https://github.com/oss-review-toolkit/ort/pull/11517) break things for e.g. Bosch?
+
 #### 2026-02-26
 
 - Release Notes for version [80.0.0](https://github.com/oss-review-toolkit/ort/releases/tag/80.0.0).
