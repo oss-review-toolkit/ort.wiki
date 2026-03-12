@@ -20,6 +20,11 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 - Release Notes for version [82.0.0](https://github.com/oss-review-toolkit/ort/releases/tag/82.0.0).
 - Release Notes for version [82.1.0](https://github.com/oss-review-toolkit/ort/releases/tag/82.1.0).
+- We should take a look at [SWHID](https://archive.softwareheritage.org/browse/search/) again to see how they could be useful for ORT.
+  - Linking to scanned files maybe?
+- Disvussion about [customizing CycloneDX properties](https://github.com/oss-review-toolkit/ort/issues/11559).
+  - Ideally, we get project versions from the ORT model automatically into the SBOM and would not have the need to override them.
+- Ask to move the [PR for preemptive HTTP authentication](https://github.com/oss-review-toolkit/ort/pull/11413) forward.
 
 #### 2026-03-05
 
