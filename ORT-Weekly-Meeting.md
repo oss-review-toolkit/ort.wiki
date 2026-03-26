@@ -16,6 +16,10 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 ### Meeting Minutes
 
+#### 2026-04-02
+
+- Release Notes for version [83.0.0](https://github.com/oss-review-toolkit/ort/releases/tag/83.0.0).
+
 #### 2026-03-26
 
 Skipped due to parallel [OpenChain & Friends event](https://openchainproject.org/news/2025/12/09/openchain-and-friends-2026).
