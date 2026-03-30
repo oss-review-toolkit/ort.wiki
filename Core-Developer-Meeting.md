@@ -16,6 +16,7 @@ This page hosts the agenda of deeply technical topics to be discussed by the cor
 
 #### 2026-03-31
 
+- [Remove the defects model](https://github.com/oss-review-toolkit/ort/pull/11633).
 - Discuss rules about what "breaking changes" should be (that result in a major version bump). A goal is to reduce major version bumps if realistically end-users are not affected by a change.
 
 #### 2026-02-24
