@@ -19,6 +19,7 @@ This page hosts the agenda of deeply technical topics to be discussed by the cor
 - [Remove the defects model](https://github.com/oss-review-toolkit/ort/pull/11633).
 - [Make the `ort-project` artifact hash optional](https://github.com/oss-review-toolkit/ort/pull/11611).
 - Discuss rules about what "breaking changes" should be (that result in a major version bump). A goal is to reduce major version bumps if realistically end-users are not affected by a change.
+  - [Here](https://github.com/oss-review-toolkit/ort/wiki/Breaking-Change-Policy) is a start.
 
 #### 2026-02-24
 
