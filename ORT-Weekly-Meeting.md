@@ -21,6 +21,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 - Release Notes for version [83.0.0](https://github.com/oss-review-toolkit/ort/releases/tag/83.0.0).
 - Release Notes for version [83.0.1](https://github.com/oss-review-toolkit/ort/releases/tag/83.0.1).
 - Release Notes for version [83.0.2](https://github.com/oss-review-toolkit/ort/releases/tag/83.0.2).
+- Option to push CycloneDX reports directly to DependencyTrack?
 
 #### 2026-03-26
 
