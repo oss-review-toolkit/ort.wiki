@@ -16,6 +16,10 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 ### Meeting Minutes
 
+#### 2026-04-09
+
+- Setting Concluded license field at package level automatically, see https://github.com/oss-review-toolkit/ort/pull/11131(@tsteenbe)
+
 #### 2026-04-02
 
 - Release Notes for version [83.0.0](https://github.com/oss-review-toolkit/ort/releases/tag/83.0.0).
