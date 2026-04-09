@@ -16,6 +16,10 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 ### Meeting Minutes
 
+#### 2026-04-23
+
+Skipped due to parallel [OCX conference](https://www.ocxconf.org/event/2026/summary).
+
 #### 2026-04-09
 
 - Release Notes for version [83.1.0](https://github.com/oss-review-toolkit/ort/releases/tag/83.1.0).
