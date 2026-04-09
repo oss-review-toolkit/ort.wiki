@@ -20,6 +20,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 - Release Notes for version [83.1.0](https://github.com/oss-review-toolkit/ort/releases/tag/83.1.0).
 - Setting Concluded license field at package level automatically, see https://github.com/oss-review-toolkit/ort/pull/11131 (@tsteenbe)
+- Asking people to share experiences with [Provenant](https://github.com/mstykow/provenant), a drop-in replacement for ScanCode, written in Rust.
 
 #### 2026-04-02
 
