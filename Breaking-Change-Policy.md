@@ -12,7 +12,7 @@ These _must_ be breaking changes:
 - Change in behavior or output that might contradict (past) user expectations.
   - Note: This is a case-by-case decision.
 - Changes to published Maven artifacts that require programmatic users to adapt.
-  - Examples: Compiling to Java 25 bytecode, dependency updates that require downstream user to align
+  - Examples: Compiling to Java 25 bytecode, dependency updates that require downstream user to align.
   - Note: This is a case-by-case decision.
 
 These must _not_ be breaking changes:
