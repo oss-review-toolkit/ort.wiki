@@ -1,6 +1,12 @@
-This is s start without claim for completeness. For the scope of this document, "API" refers to code that is used programmatically, not other ways to "interface" with ORT.
+> [!NOTE] 
+> This is a start without claim for completeness.
 
-These _should_ be breaking changes:
+> [!NOTE] 
+> This is not an officially document as approved by the TSC yet. Once it is, it will probably move to the contribution guidelines.
+
+For the scope of this document, "API" refers to code that is used programmatically, not other ways to "interface" with ORT.
+
+These _must_ be breaking changes:
 - Changes to user-facing configuration files (`config.yml`, `ort.yml`, etc.).
 - Code changes to public functions in the core of ORT (not plugins).
 - Change in behavior or output that might contradict (past) user expectations.
@@ -9,6 +15,6 @@ These _should_ be breaking changes:
   - Examples: Compiling to Java 25 bytecode, dependency updates that require downstream user to align
   - Note: This is a case-by-case decision.
 
-These should _not_ be breaking changes:
+These must _not_ be breaking changes:
 - Changes to the format of the ORT result serialization.
 - Pure code changes (even to public functions) of ORT plugins.
