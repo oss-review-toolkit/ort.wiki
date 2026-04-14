@@ -2,7 +2,7 @@
 > This is a start without claim for completeness.
 
 > [!NOTE] 
-> This is not an officially document as approved by the TSC yet. Once it is, it will probably move to the contribution guidelines.
+> This is not an official document approved by the TSC yet. Once it is, it will probably move to the contribution guidelines.
 
 For the scope of this document, "API" refers to code that is used programmatically, not other ways to "interface" with ORT.
 
