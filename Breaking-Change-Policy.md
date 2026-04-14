@@ -7,7 +7,7 @@
 For the scope of this document, "API" refers to code that is used programmatically, not other ways to "interface" with ORT.
 
 These _must_ be breaking changes:
-- Changes to user-facing configuration files (`config.yml`, `.ort.yml`, etc.).
+- Changes to user-facing configuration files (`config.yml`, `.ort.yml`, etc.) that are not backward-compatible.
 - Code changes to public functions in the core of ORT (not plugins).
 - Change in behavior or output that might contradict (past) user expectations.
   - Note: This is a case-by-case decision.
