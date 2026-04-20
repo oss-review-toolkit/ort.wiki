@@ -22,7 +22,7 @@ Skipped due to parallel [OCX conference](https://www.ocxconf.org/event/2026/summ
 
 #### 2026-04-16
 
-(Planned.)
+- Release Notes for version [84.0.0](https://github.com/oss-review-toolkit/ort/releases/tag/84.0.0).
 
 #### 2026-04-09
 
