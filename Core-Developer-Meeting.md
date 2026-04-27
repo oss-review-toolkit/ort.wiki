@@ -4,7 +4,6 @@ This page hosts the agenda of deeply technical topics to be discussed by the cor
 
 #### Future
 
-- Semver version range matching excluding pre-releases vs. GO package version string formats: https://github.com/oss-review-toolkit/ort/issues/11708#issue-4281921556
 - [Separate applying curations from analysis](https://github.com/oss-review-toolkit/ort/issues/6188) / apply curations for all package managers after all analyses finished
 - Avoid the need to individually [filter out blank licenses](https://github.com/oss-review-toolkit/ort/pull/5996) or [blank authors](https://github.com/oss-review-toolkit/ort/pull/6039) by implementing this as post-processing for all package managers.
 - Code style: Discuss nesting function inside functions. I hope we may end-up with a rule when it's ok / not ok to do.
@@ -16,6 +15,8 @@ This page hosts the agenda of deeply technical topics to be discussed by the cor
 
 #### 2026-04-28
 
+- Semver version range matching excluding pre-releases vs. GO package version string formats: https://github.com/oss-review- 
+  toolkit/ort/issues/11708#issue-4281921556
 - Define rules for AI usage in ORT repositories. Some inspiration:
   - Linux: https://docs.kernel.org/process/coding-assistants.html
   - OpenInfra: https://openinfra.org/legal/ai-policy
