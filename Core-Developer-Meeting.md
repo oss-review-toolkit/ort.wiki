@@ -14,6 +14,12 @@ This page hosts the agenda of deeply technical topics to be discussed by the cor
 - The combined use of JGit and the Git CLI is complicated to debug, especially when it comes to authentication. How can we simplify this?
 - Simplify analyzer data model by removing issues from `PackageReference`, `DependencyReference`, `DependencyNode`, `DependencyGraphNode`.
 
+#### 2026-04-28
+
+- Define rules for AI usage in ORT repositories. Some inspiration:
+  - Linux: https://docs.kernel.org/process/coding-assistants.html
+  - OpenInfra: https://openinfra.org/legal/ai-policy
+
 #### 2026-03-31
 
 - [Remove the defects model](https://github.com/oss-review-toolkit/ort/pull/11633).
