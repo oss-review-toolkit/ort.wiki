@@ -16,9 +16,9 @@ This page hosts the agenda of deeply technical topics to be discussed by the cor
 #### 2026-04-28
 
 - SPDX Reporter: Support linkage information, https://github.com/oss-review-toolkit/ort/issues/11753
-- Support overwriting license texts in context of a package: https://github.com/oss-review-toolkit/ort/issues/11668
 - Semver version range matching excluding pre-releases vs. GO package version string formats: https://github.com/oss-review- 
   toolkit/ort/issues/11708#issue-4281921556
+- Support overwriting license texts in context of a package: https://github.com/oss-review-toolkit/ort/issues/11668
 - Define rules for AI usage in ORT repositories. Some inspiration:
   - Linux: https://docs.kernel.org/process/coding-assistants.html
   - OpenInfra: https://openinfra.org/legal/ai-policy
