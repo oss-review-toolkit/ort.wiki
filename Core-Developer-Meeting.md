@@ -21,6 +21,8 @@ This page hosts the agenda of deeply technical topics to be discussed by the cor
   - Linux: https://docs.kernel.org/process/coding-assistants.html
   - OpenInfra: https://openinfra.org/legal/ai-policy
   - Ghostty: https://github.com/ghostty-org/ghostty/blob/main/AI_POLICY.md
+  - Linux Foundation: https://www.linuxfoundation.org/legal/generative-ai
+  - Eclipse Foundation: https://www.eclipse.org/projects/handbook/#genai
 
 #### 2026-03-31
 
