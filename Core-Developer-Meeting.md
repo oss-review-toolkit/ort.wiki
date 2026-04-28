@@ -21,8 +21,6 @@ This page hosts the agenda of deeply technical topics to be discussed by the cor
   - Linux: https://docs.kernel.org/process/coding-assistants.html
   - OpenInfra: https://openinfra.org/legal/ai-policy
   - Ghostty: https://github.com/ghostty-org/ghostty/blob/main/AI_POLICY.md
-- Semver version range matching excluding pre-releases vs. GO package version string formats: https://github.com/oss-review- 
-  toolkit/ort/issues/11708#issue-4281921556
 
 #### 2026-03-31
 
