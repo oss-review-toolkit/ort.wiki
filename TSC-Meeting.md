@@ -11,6 +11,9 @@ As per the [project charter](https://github.com/oss-review-toolkit/ort-governanc
 
 #### 2026-05-05
 
+0. Review open tasks from previous meeting minutes.
+1. Review open governance issues: https://github.com/oss-review-toolkit/ort-governance/issues
+
 #### 2025-12-02
 
 0. [TSC meeting minutes for 2025-11-04](https://github.com/oss-review-toolkit/ort-governance/pull/41) ✅ 
