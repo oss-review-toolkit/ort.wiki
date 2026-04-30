@@ -23,6 +23,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 - Release Notes for version [85.0.0](https://github.com/oss-review-toolkit/ort/releases/tag/85.0.0).
 - Semver version range matching excluding pre-releases vs. GO package version string formats: https://github.com/oss-review-toolkit/ort/issues/11708#issue-4281921556
 - Status of the Yarn2 implementation and planning
+  - See https://github.com/oss-review-toolkit/ort/pull/11208.
 
 #### 2026-04-23
 
