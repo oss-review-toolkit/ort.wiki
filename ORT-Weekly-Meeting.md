@@ -22,6 +22,12 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 - How to limit analysis + scanning of project source:
   - to a VCS path
   - to non-recursive cloning
+- Snippet scanner discussions
+  - [Filing snippets for full-file SCANOSS matches?](https://github.com/oss-review-toolkit/ort/pull/11780#issuecomment-4378609587)
+  - [Enrich packages / dependencies found by the analyzer with those found by a snippet scanner](https://github.com/oss-review-toolkit/ort/issues/4088)
+- [Excluding arbitrary transitive dependencies](https://github.com/oss-review-toolkit/ort/issues/3537)
+  - If needed for optional dependencies, [do we get these right](https://github.com/oss-review-toolkit/ort/issues/11782)?
+  - Note that ORT currently [does not generally support platform-specific dependencies](https://github.com/oss-review-toolkit/ort/issues/4013).
 
 #### 2026-04-30
 
