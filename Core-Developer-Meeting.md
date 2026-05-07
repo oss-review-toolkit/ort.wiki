@@ -27,6 +27,7 @@ This page hosts the agenda of deeply technical topics to be discussed by the cor
   - Ghostty: https://github.com/ghostty-org/ghostty/blob/main/AI_POLICY.md
   - Linux Foundation: https://www.linuxfoundation.org/legal/generative-ai
   - Eclipse Foundation: https://www.eclipse.org/projects/handbook/#genai
+  - Eclipse Theia: https://github.com/eclipse-theia/theia/blob/master/doc/pull-requests.md#human-in-the-loop
   - Jellyfin: https://jellyfin.org/docs/general/contributing/llm-policies/
 
 #### 2026-03-31
