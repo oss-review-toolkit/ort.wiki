@@ -9,9 +9,6 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 ### Future Topics
 
-- How to limit analysis + scanning of project source:
-  - to a VCS path
-  - to non-recursive cloning
 - Set [processed declared licenses to NONE](https://github.com/oss-review-toolkit/ort/issues/2852) instead of empty. (@sschuberth)
 - How to deal with files like [this](https://github.com/jslicense/spdx-correct.js/blob/0bf80b1c488d42759ead43a23b16741b782433b6/test.js) that contain license lists? (@sschuberth)
 - Allowing [curating of copyright holders](https://github.com/oss-review-toolkit/ort/issues/4519). (@tsteenbe)
@@ -22,6 +19,9 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 #### 2026-05-07
 
 - Release Notes for version [85.1.0](https://github.com/oss-review-toolkit/ort/releases/tag/85.1.0).
+- How to limit analysis + scanning of project source:
+  - to a VCS path
+  - to non-recursive cloning
 
 #### 2026-04-30
 
