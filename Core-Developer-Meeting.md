@@ -17,6 +17,7 @@ This page hosts the agenda of deeply technical topics to be discussed by the cor
 
 - Continue discussion about AI policy
 - Discuss enhancing shared reporter test input slow down development, see https://github.com/oss-review-toolkit/ort/pull/11792.
+- Can we drop support for some old CycloneDX schema versions? 
 
 #### 2026-04-28
 
