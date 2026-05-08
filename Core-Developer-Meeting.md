@@ -16,6 +16,7 @@ This page hosts the agenda of deeply technical topics to be discussed by the cor
 #### 2026-05-12
 
 - Continue discussion about AI policy
+- Discuss enhancing shared reporter test input slow down development, see https://github.com/oss-review-toolkit/ort/pull/11792.
 
 #### 2026-04-28
 
