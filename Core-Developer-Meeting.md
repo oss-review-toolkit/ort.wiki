@@ -13,14 +13,26 @@ This page hosts the agenda of deeply technical topics to be discussed by the cor
 - The combined use of JGit and the Git CLI is complicated to debug, especially when it comes to authentication. How can we simplify this?
 - Simplify analyzer data model by removing issues from `PackageReference`, `DependencyReference`, `DependencyNode`, `DependencyGraphNode`.
 
-#### 2026-05-12
+#### 2026-05-19
 
 - Continue discussion about AI policy
+
+#### 2026-05-12
+
 - Discuss enhancing shared reporter test input slow down development, see https://github.com/oss-review-toolkit/ort/pull/11792.
   e.g. SBOM reporters seem to be more important than other ones, but shared assets requires to update them all.
+  - discussion results:
+    - A good middle ground to using isolated assets for each reporter vs. using a single shared asset for 
+      all reporters would be to have assets for different types.
+    - For SBOM reporters, move towards an asset which is shared by SPDX and CycloneDX (only)
+    - An alternative for future other cases can also be, to use an isolated asset during development iterations,
+      and re-align once at the end of all iteration, to avoid the need for multiple updates to all expected result file of all reporters.
 - Can we drop support for some old CycloneDX schema versions?
+  - agreement: Simply keep the support as long as we get it for free. In case old versions start causing effort for ORT
+               development, we will revisit the question.
 - Discuss proposing an enhancements for "Acknowledgement" in CycloneDX, see 
   https://cyclonedx.org/docs/1.7/json/#metadata_tools_oneOf_i0_components_items_licenses_items_oneOf_i1_acknowledgement.
+  - Frank will create an proposal as issue and share it in CycloneDX slack.
 
 #### 2026-04-28
 
