@@ -21,7 +21,8 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 - Release Notes for version [85.1.1](https://github.com/oss-review-toolkit/ort/releases/tag/85.1.1).
 - Release Notes for version [86.0.0](https://github.com/oss-review-toolkit/ort/releases/tag/86.0.0).
 - Release Notes for version [87.0.0](https://github.com/oss-review-toolkit/ort/releases/tag/87.0.0).
-- Loss of version / revision information for ScanOSS snippet findings: https://github.com/oss-review-toolkit/ort/issues/11853.
+- Loss of version / revision information for ScanOSS snippet findings: https://github.com/oss-review-toolkit/ort/issues/11853
+- Declared licenses for Bazel packages (@nnobelis)
 
 #### 2026-05-14
 
