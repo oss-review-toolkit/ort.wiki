@@ -13,6 +13,11 @@ This page hosts the agenda of deeply technical topics to be discussed by the cor
 - The combined use of JGit and the Git CLI is complicated to debug, especially when it comes to authentication. How can we simplify this?
 - Simplify analyzer data model by removing issues from `PackageReference`, `DependencyReference`, `DependencyNode`, `DependencyGraphNode`.
 
+#### 2026-05-26
+
+- file archive creation fixes: https://github.com/oss-review-toolkit/ort/pull/11870
+
+
 #### 2026-05-19
 
 - Continue discussion about AI policy
