@@ -16,11 +16,11 @@ This page hosts the agenda of deeply technical topics to be discussed by the cor
 #### 2026-05-26
 
 - file archive creation fixes: https://github.com/oss-review-toolkit/ort/pull/11870
-- Continue discussion about AI policy
+- [Continue](https://github.com/oss-review-toolkit/ort/wiki/Core-Developer-Meeting#2026-04-28) discussion about AI policy
 
 #### 2026-05-19
 
-- Continue discussion about AI policy (skipped)
+- [Continue](https://github.com/oss-review-toolkit/ort/wiki/Core-Developer-Meeting#2026-04-28) discussion about AI policy (skipped)
 
 #### 2026-05-12
 
@@ -51,6 +51,7 @@ This page hosts the agenda of deeply technical topics to be discussed by the cor
   - Eclipse Foundation: https://www.eclipse.org/projects/handbook/#genai
   - Eclipse Theia: https://github.com/eclipse-theia/theia/blob/master/doc/pull-requests.md#human-in-the-loop
   - Jellyfin: https://jellyfin.org/docs/general/contributing/llm-policies/
+  - A. Nesbitt's RFC: https://nesbitt.io/2026/05/21/rfc-artificial-contributors-to-open-source.html
 
 #### 2026-03-31
 
