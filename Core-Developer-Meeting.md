@@ -13,10 +13,14 @@ This page hosts the agenda of deeply technical topics to be discussed by the cor
 - The combined use of JGit and the Git CLI is complicated to debug, especially when it comes to authentication. How can we simplify this?
 - Simplify analyzer data model by removing issues from `PackageReference`, `DependencyReference`, `DependencyNode`, `DependencyGraphNode`.
 
+#### 2026-06-09
+
+- [Continue](https://github.com/oss-review-toolkit/ort/wiki/Core-Developer-Meeting#2026-04-28) discussion about AI policy
+
 #### 2026-05-26
 
 - file archive creation fixes: https://github.com/oss-review-toolkit/ort/pull/11870
-- [Continue](https://github.com/oss-review-toolkit/ort/wiki/Core-Developer-Meeting#2026-04-28) discussion about AI policy
+  - We decided that all patterns (default and user-defined) will be prefixed with "**/" to ensure that files are archived recursively. This makes the creation of file archives consistent with other places using the license file patterns.
 
 #### 2026-05-19
 
