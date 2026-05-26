@@ -16,11 +16,11 @@ This page hosts the agenda of deeply technical topics to be discussed by the cor
 #### 2026-05-26
 
 - file archive creation fixes: https://github.com/oss-review-toolkit/ort/pull/11870
-
+- Continue discussion about AI policy
 
 #### 2026-05-19
 
-- Continue discussion about AI policy
+- Continue discussion about AI policy (skipped)
 
 #### 2026-05-12
 
