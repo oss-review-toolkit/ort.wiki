@@ -6,18 +6,21 @@ As per the [project charter](https://github.com/oss-review-toolkit/ort-governanc
 
 #### Next
 
+- Review open governance issues: https://github.com/oss-review-toolkit/ort-governance/issues
+- Can we close [Proposal for formation of Business User Working Group](https://github.com/oss-review-toolkit/ort-governance/issues/43)?
+- Update on [Investigate migrating ORT domains to LFX](https://github.com/oss-review-toolkit/ort-governance/issues/46)?
+
 #### 2026-06-02
 
-0. Review open tasks from previous meeting minutes.
-1. Can we close https://github.com/oss-review-toolkit/ort-governance/issues/43?
-2. Update on https://github.com/oss-review-toolkit/ort-governance/issues/46?
+0. Review open tasks from previous meeting.
+1. How to proceed with [Check for the presence of (SPDX) files](https://github.com/oss-review-toolkit/ort/pull/11910)?
+  -> Clarify with SPDX WG how to interpret the spec WRT `filesAnalyzed`.
 
 #### 2026-05-05
 
 0. Review open tasks from previous meeting minutes.
-1. Review open governance issues: https://github.com/oss-review-toolkit/ort-governance/issues
-2. Formally vote on the [planned ORT Business Working Group](https://github.com/oss-review-toolkit/ort-governance/issues/43).
-3. Decide how to continue with python-inspector and nuget-inspector
+1. Formally vote on the [planned ORT Business Working Group](https://github.com/oss-review-toolkit/ort-governance/issues/43).
+2. Decide how to continue with python-inspector and nuget-inspector
 
 #### 2025-12-02
 
