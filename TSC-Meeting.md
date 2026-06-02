@@ -14,7 +14,7 @@ As per the [project charter](https://github.com/oss-review-toolkit/ort-governanc
 
 0. Review open tasks from previous meeting.
 1. How to proceed with [Check for the presence of (SPDX) files](https://github.com/oss-review-toolkit/ort/pull/11910)?
-  -> Clarify with SPDX WG how to interpret the spec WRT `filesAnalyzed`.
+  -> Clarify with SPDX WG how to interpret the spec WRT `filesAnalyzed` / `hasFiles`.
 
 #### 2026-05-05
 
