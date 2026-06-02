@@ -8,6 +8,10 @@ As per the [project charter](https://github.com/oss-review-toolkit/ort-governanc
 
 #### 2026-06-02
 
+0. Review open tasks from previous meeting minutes.
+1. Can we close https://github.com/oss-review-toolkit/ort-governance/issues/43?
+2. Update on https://github.com/oss-review-toolkit/ort-governance/issues/46?
+
 #### 2026-05-05
 
 0. Review open tasks from previous meeting minutes.
