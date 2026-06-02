@@ -6,13 +6,14 @@ As per the [project charter](https://github.com/oss-review-toolkit/ort-governanc
 
 #### Next
 
-1. Decide how to continue with python-inspector and nuget-inspector
-2. Formally vote on the [planned ORT Business Working Group](https://github.com/oss-review-toolkit/ort-governance/issues/43).
+#### 2026-06-02
 
 #### 2026-05-05
 
 0. Review open tasks from previous meeting minutes.
 1. Review open governance issues: https://github.com/oss-review-toolkit/ort-governance/issues
+2. Formally vote on the [planned ORT Business Working Group](https://github.com/oss-review-toolkit/ort-governance/issues/43).
+3. Decide how to continue with python-inspector and nuget-inspector
 
 #### 2025-12-02
 
