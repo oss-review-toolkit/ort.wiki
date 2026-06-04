@@ -20,6 +20,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 - Release Notes for version [87.3.0](https://github.com/oss-review-toolkit/ort/releases/tag/87.3.0).
 - Release Notes for version [88.0.0](https://github.com/oss-review-toolkit/ort/releases/tag/88.0.0).
+- Status of the "Optionally set SPDX `licenseConcluded` to ORT's effective license" [PR](https://github.com/oss-review-toolkit/ort/pull/11131); users seem to want the feature.
 
 #### 2026-05-28
 
