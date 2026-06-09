@@ -19,7 +19,7 @@ This page hosts the agenda of deeply technical topics to be discussed by the cor
 
 #### 2026-05-26
 
-- file archive creation fixes: https://github.com/oss-review-toolkit/ort/pull/11870
+- File archive creation fixes: https://github.com/oss-review-toolkit/ort/pull/11870
   - We decided that all patterns (default and user-defined) will be prefixed with "**/" to ensure that files are archived recursively. This makes the creation of file archives consistent with other places using the license file patterns.
 
 #### 2026-05-19
