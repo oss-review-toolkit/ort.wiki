@@ -16,6 +16,11 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 ### Meeting Minutes
 
+#### 2026-06-11
+
+- Release Notes for version [89.0.0](https://github.com/oss-review-toolkit/ort/releases/tag/89.0.0).
+- Should we continue to support VulnerableCode API v1 in parallel to v3?
+
 #### 2026-06-04
 
 - Release Notes for version [87.3.0](https://github.com/oss-review-toolkit/ort/releases/tag/87.3.0).
