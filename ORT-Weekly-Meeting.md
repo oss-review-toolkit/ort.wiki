@@ -21,6 +21,8 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 - Release Notes for version [89.0.0](https://github.com/oss-review-toolkit/ort/releases/tag/89.0.0).
 - Should we continue to support VulnerableCode API v1 in parallel to v3?
 - What provenance to use for snippet scanners?
+  - [FossId always uses (incomplete) `ArtifactProvenance`](https://github.com/oss-review-toolkit/ort/blob/db57349de69b9008d6c7bd4e707d0214e4e1a234/plugins/scanners/fossid/src/main/kotlin/FossIdScanResults.kt#L325).
+  - [SCANOSS always uses (incomplete) `RepositoryProvenance`](https://github.com/oss-review-toolkit/ort/blob/a86b3a167a7f2c18974f42fd1bd2a51f1968964b/plugins/scanners/scanoss/src/main/kotlin/ScanOssResultParser.kt#L158-L160).
 
 #### 2026-06-04
 
