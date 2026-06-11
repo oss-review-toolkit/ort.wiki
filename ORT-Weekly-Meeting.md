@@ -19,11 +19,11 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 #### 2026-06-11
 
 - Release Notes for version [89.0.0](https://github.com/oss-review-toolkit/ort/releases/tag/89.0.0).
-- Should we continue to support VulnerableCode API v1 in parallel to v3?
-- SPDXDocument package manager - linking is now by default dynamic but shouldn't we change this to static to be more on the safe side? (@tsteenbe)
+- Should we continue to support VulnerableCode API v1 in parallel to v3? :arrow_right: Postpone by a week to evaluate needed test changes and give Bosch mroe time to migrate.
+- SPDXDocument package manager - linking is now by default dynamic but shouldn't we change this to static to be more on the safe side? (@tsteenbe) :arrow_right: Probably solve via a plugin option.
 - What provenance to use for snippet scanners?
-  - [FossId always uses (incomplete) `ArtifactProvenance`](https://github.com/oss-review-toolkit/ort/blob/db57349de69b9008d6c7bd4e707d0214e4e1a234/plugins/scanners/fossid/src/main/kotlin/FossIdScanResults.kt#L325).
-  - [SCANOSS always uses (incomplete) `RepositoryProvenance`](https://github.com/oss-review-toolkit/ort/blob/a86b3a167a7f2c18974f42fd1bd2a51f1968964b/plugins/scanners/scanoss/src/main/kotlin/ScanOssResultParser.kt#L158-L160).
+  - [FossId always uses (incomplete) `ArtifactProvenance`](https://github.com/oss-review-toolkit/ort/blob/db57349de69b9008d6c7bd4e707d0214e4e1a234/plugins/scanners/fossid/src/main/kotlin/FossIdScanResults.kt#L325). :arrow_right: Seems to be correct.
+  - [SCANOSS always uses (incomplete) `RepositoryProvenance`](https://github.com/oss-review-toolkit/ort/blob/a86b3a167a7f2c18974f42fd1bd2a51f1968964b/plugins/scanners/scanoss/src/main/kotlin/ScanOssResultParser.kt#L158-L160). :arrow_right: Probably change the snippet model to not use provenance at all, but "loose" URL / VCS info.
 
 #### 2026-06-04
 
