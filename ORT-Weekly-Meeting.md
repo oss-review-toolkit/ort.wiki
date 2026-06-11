@@ -20,6 +20,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 - Release Notes for version [89.0.0](https://github.com/oss-review-toolkit/ort/releases/tag/89.0.0).
 - Should we continue to support VulnerableCode API v1 in parallel to v3?
+- What provenance to use for snippet scanners?
 
 #### 2026-06-04
 
