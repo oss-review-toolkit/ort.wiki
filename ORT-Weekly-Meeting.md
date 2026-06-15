@@ -18,6 +18,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 #### 2026-06-18
 
+- Release Notes for version [89.1.0](https://github.com/oss-review-toolkit/ort/releases/tag/89.1.0).
 - With ORT now having a [Breaking Change Policy](https://github.com/oss-review-toolkit/ort/wiki/Breaking-Change-Policy), we should discuss how to handle breaking changes going forward - specifically, when they are justified, when a backwards-compatible implementation is preferable, and when a change should be avoided altogether if it isn't strictly necessary.
 
 #### 2026-06-11
