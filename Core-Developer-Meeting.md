@@ -21,7 +21,7 @@ This page hosts the agenda of deeply technical topics to be discussed by the cor
 
 #### 2026-06-09
 
-- [Continue](https://github.com/oss-review-toolkit/ort/wiki/Core-Developer-Meeting#2026-04-28) discussion about AI policy
+- [Continue](https://github.com/oss-review-toolkit/ort/wiki/Core-Developer-Meeting#2026-04-28) discussion about AI policy (skipped)
 
 #### 2026-05-26
 
