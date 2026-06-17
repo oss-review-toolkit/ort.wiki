@@ -20,6 +20,8 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 - Release Notes for version [89.1.0](https://github.com/oss-review-toolkit/ort/releases/tag/89.1.0).
 - Release Notes for version [89.1.1](https://github.com/oss-review-toolkit/ort/releases/tag/89.1.1).
+- How to deal with new [Maven Central publishing limits](https://central.sonatype.org/publish/maven-central-publishing-limits/), ORT exceeds the free limits already: 
+<img width="1565" height="472" alt="image" src="https://github.com/user-attachments/assets/f018813a-ec27-4a22-b12a-d50735bfc38b" />
 - With ORT now having a [Breaking Change Policy](https://github.com/oss-review-toolkit/ort/wiki/Breaking-Change-Policy), we should discuss how to handle breaking changes going forward - specifically, when they are justified, when a backwards-compatible implementation is preferable, and when a change should be avoided altogether if it isn't strictly necessary.
 
 #### 2026-06-11
