@@ -6,6 +6,7 @@ As per the [project charter](https://github.com/oss-review-toolkit/ort-governanc
 
 #### Next
 
+- With ORT now having a [Breaking Change Policy](https://github.com/oss-review-toolkit/ort/wiki/Breaking-Change-Policy), we should discuss how to handle breaking changes going forward - specifically, when they are justified, when a backwards-compatible implementation is preferable, and when a change should be avoided altogether if it isn't strictly necessary.
 - Review open governance issues: https://github.com/oss-review-toolkit/ort-governance/issues
 - Can we close [Proposal for formation of Business User Working Group](https://github.com/oss-review-toolkit/ort-governance/issues/43)?
 - Update on [Investigate migrating ORT domains to LFX](https://github.com/oss-review-toolkit/ort-governance/issues/46)?
