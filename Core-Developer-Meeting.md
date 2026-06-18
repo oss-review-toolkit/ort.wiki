@@ -16,7 +16,6 @@ This page hosts the agenda of deeply technical topics to be discussed by the cor
 #### 2026-06-23
 
 - [Continue](https://github.com/oss-review-toolkit/ort/wiki/Core-Developer-Meeting#2026-04-28) discussion about AI policy
-- With ORT now having a [Breaking Change Policy](https://github.com/oss-review-toolkit/ort/wiki/Breaking-Change-Policy), we should discuss how to handle breaking changes going forward - specifically, when they are justified, when a backwards-compatible implementation is preferable, and when a change should be avoided altogether if it isn't strictly necessary.
 - Discussion about the minimal possible options for the ORT Project File Package Manager
   - https://github.com/oss-review-toolkit/ort/pull/11958
   - https://github.com/oss-review-toolkit/ort-governance/blob/main/minutes/2025-12-02.md#agenda
