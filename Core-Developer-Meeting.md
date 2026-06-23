@@ -20,8 +20,9 @@ This page hosts the agenda of deeply technical topics to be discussed by the cor
   - https://github.com/oss-review-toolkit/ort/pull/11958
   - https://github.com/oss-review-toolkit/ort-governance/blob/main/minutes/2025-12-02.md#agenda
   - https://github.com/oss-review-toolkit/ort/issues/10182#issuecomment-3570016746
-
-#### 2026-06-16
+- License Fact Provider refactorings
+  - https://github.com/oss-review-toolkit/ort/pull/12034
+  - https://github.com/oss-review-toolkit/ort/pull/11993
 
 #### 2026-06-09
 
