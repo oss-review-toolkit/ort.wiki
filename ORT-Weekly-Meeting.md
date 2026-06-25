@@ -16,6 +16,10 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 ### Meeting Minutes
 
+#### 2026-06-25
+
+- Release Notes for version [89.3.0](https://github.com/oss-review-toolkit/ort/releases/tag/89.3.0).
+
 #### 2026-06-18
 
 - Release Notes for version [89.1.0](https://github.com/oss-review-toolkit/ort/releases/tag/89.1.0).
