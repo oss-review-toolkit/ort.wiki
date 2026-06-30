@@ -13,9 +13,9 @@ This page hosts the agenda of deeply technical topics to be discussed by the cor
 - The combined use of JGit and the Git CLI is complicated to debug, especially when it comes to authentication. How can we simplify this?
 - Simplify analyzer data model by removing issues from `PackageReference`, `DependencyReference`, `DependencyNode`, `DependencyGraphNode`.
 
-#### 2026-06-29
+#### 2026-06-30
 
-- [package individualized license texts] (https://github.com/oss-review-toolkit/ort/issues/11668)
+- [package individualized license texts](https://github.com/oss-review-toolkit/ort/issues/11668)
   - [configuring license fact providers](https://github.com/oss-review-toolkit/ort/pull/12069)
   - Agree on on open questions / how to move forward
 
