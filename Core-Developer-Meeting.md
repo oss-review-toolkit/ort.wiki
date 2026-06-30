@@ -16,6 +16,10 @@ This page hosts the agenda of deeply technical topics to be discussed by the cor
 #### 2026-06-30
 
 - [Continue](https://github.com/oss-review-toolkit/ort-governance/issues/48) discussion about AI policy
+- Discussion about the minimal possible options for the ORT Project File Package Manager
+  - https://github.com/oss-review-toolkit/ort/pull/11958
+  - https://github.com/oss-review-toolkit/ort-governance/blob/main/minutes/2025-12-02.md#agenda
+  - https://github.com/oss-review-toolkit/ort/issues/10182#issuecomment-3570016746
 - [package individualized license texts](https://github.com/oss-review-toolkit/ort/issues/11668)
   - [configuring license fact providers](https://github.com/oss-review-toolkit/ort/pull/12069)
   - Agree on on open questions / how to move forward
@@ -23,10 +27,6 @@ This page hosts the agenda of deeply technical topics to be discussed by the cor
 #### 2026-06-23
 
 - [Continue](https://github.com/oss-review-toolkit/ort/wiki/Core-Developer-Meeting#2026-04-28) discussion about AI policy
-- Discussion about the minimal possible options for the ORT Project File Package Manager
-  - https://github.com/oss-review-toolkit/ort/pull/11958
-  - https://github.com/oss-review-toolkit/ort-governance/blob/main/minutes/2025-12-02.md#agenda
-  - https://github.com/oss-review-toolkit/ort/issues/10182#issuecomment-3570016746
 - License Fact Provider refactorings
   - https://github.com/oss-review-toolkit/ort/pull/12034
   - https://github.com/oss-review-toolkit/ort/pull/11993
