@@ -64,15 +64,8 @@ This page hosts the agenda of deeply technical topics to be discussed by the cor
 
 - SPDX Reporter: Support linkage information, https://github.com/oss-review-toolkit/ort/issues/11753
 - Support overwriting license texts in context of a package: https://github.com/oss-review-toolkit/ort/issues/11668
-- Define rules for AI usage in ORT repositories. Some inspiration:
-  - Linux: https://docs.kernel.org/process/coding-assistants.html
-  - OpenInfra: https://openinfra.org/legal/ai-policy
-  - Ghostty: https://github.com/ghostty-org/ghostty/blob/main/AI_POLICY.md
-  - Linux Foundation: https://www.linuxfoundation.org/legal/generative-ai
-  - Eclipse Foundation: https://www.eclipse.org/projects/handbook/#genai
-  - Eclipse Theia: https://github.com/eclipse-theia/theia/blob/master/doc/pull-requests.md#human-in-the-loop
-  - Jellyfin: https://jellyfin.org/docs/general/contributing/llm-policies/
-  - A. Nesbitt's RFC: https://nesbitt.io/2026/05/21/rfc-artificial-contributors-to-open-source.html
+- Define rules for AI usage in ORT repositories.
+  - ORT Governance issue: https://github.com/oss-review-toolkit/ort-governance/issues/48
 
 #### 2026-03-31
 
