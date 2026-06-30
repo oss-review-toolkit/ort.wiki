@@ -15,6 +15,7 @@ This page hosts the agenda of deeply technical topics to be discussed by the cor
 
 #### 2026-06-30
 
+- [Continue](https://github.com/oss-review-toolkit/ort-governance/issues/48) discussion about AI policy
 - [package individualized license texts](https://github.com/oss-review-toolkit/ort/issues/11668)
   - [configuring license fact providers](https://github.com/oss-review-toolkit/ort/pull/12069)
   - Agree on on open questions / how to move forward
