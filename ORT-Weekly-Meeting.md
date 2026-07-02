@@ -23,7 +23,11 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
   - https://github.com/oss-review-toolkit/ort/pull/12086
   - https://github.com/oss-review-toolkit/ort/pull/12086#issuecomment-4859459646
 - New feature for NPM: Make the version configurable
-  - To clarify: Should Node or NPM be configurable? Why exactly does Corepack not work here? Why does [engines](https://docs.npmjs.com/cli/v7/configuring-npm/package-json#engines) not work?
+  - To clarify:
+    - Should Node or NPM be configurable?
+    - Why exactly does Corepack not work here?
+    - Why does [engines](https://docs.npmjs.com/cli/v7/configuring-npm/package-json#engines) not work?
+    - Maybe use `fnm` instead of `nvm`?
 
 #### 2026-06-25
 
