@@ -25,7 +25,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 - New feature for NPM: Make the version configurable
   - To clarify:
     - Should Node or NPM be configurable?
-    - Why exactly does Corepack not work here?
+    - Why exactly does [Corepack](https://nodejs.org/download/release/v19.9.0/docs/api/corepack.html#supported-package-managers) not work here? Also see "How does Corepack interact with npm"?
     - Why does [engines](https://docs.npmjs.com/cli/v7/configuring-npm/package-json#engines) not work?
     - Maybe use `fnm` instead of `nvm`?
 
