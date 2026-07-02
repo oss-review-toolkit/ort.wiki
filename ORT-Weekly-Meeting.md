@@ -19,15 +19,15 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 #### 2026-07-02
 
 - Release Notes for version [90.0.0](https://github.com/oss-review-toolkit/ort/releases/tag/90.0.0).
-- Discuss / agree on naming questions of the upcoming "new license text curations" feature, see
-  - https://github.com/oss-review-toolkit/ort/pull/12086
-  - https://github.com/oss-review-toolkit/ort/pull/12086#issuecomment-4859459646
 - New feature for NPM: Make the version configurable
   - To clarify:
     - Should Node or NPM be configurable?
     - Why exactly does [Corepack](https://nodejs.org/download/release/v19.9.0/docs/api/corepack.html#supported-package-managers) not work here? Also see "How does Corepack interact with npm"?
     - Why does [engines](https://docs.npmjs.com/cli/v7/configuring-npm/package-json#engines) not work?
     - Maybe use `fnm` instead of `nvm`?
+- Discuss / agree on naming questions of the upcoming "new license text curations" feature, see
+  - https://github.com/oss-review-toolkit/ort/pull/12086
+  - https://github.com/oss-review-toolkit/ort/pull/12086#issuecomment-4859459646
 
 #### 2026-06-25
 
