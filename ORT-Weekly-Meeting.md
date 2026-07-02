@@ -14,14 +14,15 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 - Allowing [curating of copyright holders](https://github.com/oss-review-toolkit/ort/issues/4519). (@tsteenbe)
 - [Replace license URLs with SWH content hashes](https://github.com/oss-review-toolkit/ort/pull/5259). (@sschuberth)
 
-#### 2026-07-01 agenda items
+### Meeting Minutes
 
+#### 2026-07-02
+
+- Release Notes for version [90.0.0](https://github.com/oss-review-toolkit/ort/releases/tag/90.0.0).
 - Discuss / agree on naming questions of the upcoming "new license text curations" feature, see
   - https://github.com/oss-review-toolkit/ort/pull/12086
   - https://github.com/oss-review-toolkit/ort/pull/12086#issuecomment-4859459646
 - New feature for NPM: Make the version configurable
-
-### Meeting Minutes
 
 #### 2026-06-25
 
