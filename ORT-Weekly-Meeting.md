@@ -13,6 +13,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 - How to deal with files like [this](https://github.com/jslicense/spdx-correct.js/blob/0bf80b1c488d42759ead43a23b16741b782433b6/test.js) that contain license lists? (@sschuberth)
 - Allowing [curating of copyright holders](https://github.com/oss-review-toolkit/ort/issues/4519). (@tsteenbe)
 - [Replace license URLs with SWH content hashes](https://github.com/oss-review-toolkit/ort/pull/5259). (@sschuberth)
+- Concept extending Advisor to collect health metrics https://github.com/oss-review-toolkit/ort/issues/3317
 
 ### Meeting Minutes
 
