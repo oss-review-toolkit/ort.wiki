@@ -19,6 +19,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 - Discuss / agree on naming questions of the upcoming "new license text curations" feature, see
   - https://github.com/oss-review-toolkit/ort/pull/12086
   - https://github.com/oss-review-toolkit/ort/pull/12086#issuecomment-4859459646
+- New feature for NPM: Make the version configurable
 
 ### Meeting Minutes
 
