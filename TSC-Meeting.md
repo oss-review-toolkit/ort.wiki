@@ -11,6 +11,13 @@ As per the [project charter](https://github.com/oss-review-toolkit/ort-governanc
 - Can we close [Proposal for formation of Business User Working Group](https://github.com/oss-review-toolkit/ort-governance/issues/43)?
 - Update on [Investigate migrating ORT domains to LFX](https://github.com/oss-review-toolkit/ort-governance/issues/46)?
 
+#### 2026-07-07
+
+1. Agree who's taking meeting minutes.
+1. Review open tasks from previous meetings.
+    1. https://github.com/oss-review-toolkit/ort-governance/pull/47
+1. Vote about making @lamppu a committer.
+
 #### 2026-06-02
 
 0. Review open tasks from previous meeting.
