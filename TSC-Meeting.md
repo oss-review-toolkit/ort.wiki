@@ -17,6 +17,7 @@ As per the [project charter](https://github.com/oss-review-toolkit/ort-governanc
 1. Review open tasks from previous meetings.
     1. https://github.com/oss-review-toolkit/ort-governance/pull/47
 1. Vote about making @lamppu a committer.
+1. Add a label for "user reported" issues to projects. (Needed in combination with the "occtet" label.)
 
 #### 2026-06-02
 
