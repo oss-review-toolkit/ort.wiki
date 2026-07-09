@@ -24,7 +24,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 - Release Notes for version [91.0.0](https://github.com/oss-review-toolkit/ort/releases/tag/91.0.0).
 - Release Notes for version [91.0.1](https://github.com/oss-review-toolkit/ort/releases/tag/91.0.1).
-- Concept extending Advisor to [collect health metrics](https://github.com/oss-review-toolkit/ort/issues/3317).
+- Concept extending Advisor to [collect health metrics](https://github.com/oss-review-toolkit/ort/issues/12117).
 
 #### 2026-07-02
 
