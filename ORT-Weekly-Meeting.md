@@ -16,6 +16,10 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 ### Meeting Minutes
 
+#### 2026-08-20 (first meeting after summer break)
+
+#### 2026-07-16 (last meeting before summer break)
+
 #### 2026-07-09
 
 - Release Notes for version [91.0.0](https://github.com/oss-review-toolkit/ort/releases/tag/91.0.0).
