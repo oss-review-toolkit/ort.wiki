@@ -20,7 +20,8 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 #### 2026-07-16 (last meeting before summer break)
 
-- Release Notes for version [91.1.0](https://github.com/oss-review-toolkit/ort/releases/tag/91.1.0) (The Porsche edition :wink:).
+- Release Notes for version [91.1.0](https://github.com/oss-review-toolkit/ort/releases/tag/91.1.0) (The Porsche 911 edition :wink:).
+- While there are no community meetings during the summer break, it does not necessarily mean there will be no ORT releases.
 
 #### 2026-07-09
 
