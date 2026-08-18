@@ -22,6 +22,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 - Release Notes for version [92.0.0](https://github.com/oss-review-toolkit/ort/releases/tag/92.0.0).
 - Release Notes for version [92.1.0](https://github.com/oss-review-toolkit/ort/releases/tag/92.1.0).
 - Release Notes for version [92.2.0](https://github.com/oss-review-toolkit/ort/releases/tag/92.2.0).
+- Release Notes for version [92.3.0](https://github.com/oss-review-toolkit/ort/releases/tag/92.3.0).
 
 #### 2026-07-16 (last meeting before summer break)
 
