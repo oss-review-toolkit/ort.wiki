@@ -24,6 +24,8 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 - Release Notes for version [92.2.0](https://github.com/oss-review-toolkit/ort/releases/tag/92.2.0).
 - Release Notes for version [92.3.0](https://github.com/oss-review-toolkit/ort/releases/tag/92.3.0).
 - Release Notes for version [92.4.0](https://github.com/oss-review-toolkit/ort/releases/tag/92.4.0).
+- Agreement to proceed with a new [lockfile-based Python analyzer](https://github.com/oss-review-toolkit/ort/issues/12143#issuecomment-5343822097).
+- The history different use-cases for the `SpdxDocumentFile` analyzer are [difficult to handle](https://github.com/oss-review-toolkit/ort/pull/12253#issuecomment-5295875547). Consider removing `SpdxDocumentFile` as a core plugin from ORT, and let Bosch / CARIAD take over maintenance internally.
 
 #### 2026-07-16 (last meeting before summer break)
 
