@@ -20,6 +20,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 - Release Notes for version [92.5.0](https://github.com/oss-review-toolkit/ort/releases/tag/92.5.0).
 - ORT has been exempted from default Maven Central publishing limits. Custom monthly publishing limits in place now are: 10 releases, 850 MB, 50240 files
+- [AI policy](https://github.com/oss-review-toolkit/ort/pull/12343) is in draft for review.
 
 #### 2026-08-20 (first meeting after summer break)
 
