@@ -16,6 +16,7 @@ This page hosts the agenda of deeply technical topics to be discussed by the cor
 #### 2026-09-01
 
 - Discuss the [AI policy draft](https://github.com/oss-review-toolkit/ort/pull/12343).
+- New Feature to exclude packages by ID: https://github.com/oss-review-toolkit/ort/issues/3537
 
 #### 2026-06-30
 
