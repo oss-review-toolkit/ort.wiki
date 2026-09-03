@@ -19,6 +19,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 #### 2026-09-03
 
 - Release Notes for version [92.6.0](https://github.com/oss-review-toolkit/ort/releases/tag/92.6.0).
+- Adding a builtAt timestamp when the package was built (@tsteenbe)
 - Adding policy conformance besides policy violation so it possible to display pass messages if a project is in compliance with organization points (@tsteenbe). Background trying to implement repository badges with ORT.
 
 #### 2026-08-27
