@@ -16,6 +16,10 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 ### Meeting Minutes
 
+#### 2026-09-09
+
+- Introduction of AI policy: https://github.com/oss-review-toolkit/ort/blob/main/AI_POLICY.md
+
 #### 2026-09-03
 
 - Release Notes for version [92.6.0](https://github.com/oss-review-toolkit/ort/releases/tag/92.6.0).
