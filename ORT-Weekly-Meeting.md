@@ -20,7 +20,8 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 - Release Notes for version [93.0.0](https://github.com/oss-review-toolkit/ort/releases/tag/93.0.0).
 - Introduction of AI policy: https://github.com/oss-review-toolkit/ort/blob/main/AI_POLICY.md
-- Remove support for archived https://github.com/jpeddicord/askalono.git?
+- Remove support for archived https://github.com/jpeddicord/askalono.git? :arrow_right: No objections.
+- Status of the discussion to eventually outsource the `SpdxDocumetnFile` analyzer (see [this PR](https://github.com/oss-review-toolkit/ort/pull/12253) as the trigger).
 
 #### 2026-09-03
 
