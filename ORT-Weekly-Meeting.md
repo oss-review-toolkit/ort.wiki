@@ -16,6 +16,11 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 ### Meeting Minutes
 
+#### 2026-09-17
+
+- Release Notes for version [94.0.0](https://github.com/oss-review-toolkit/ort/releases/tag/94.0.0).
+- Can we drop the Bower package manager? It's deprecated and has vulnerable dependencies. (@sschuberth)
+
 #### 2026-09-10
 
 - Release Notes for version [93.0.0](https://github.com/oss-review-toolkit/ort/releases/tag/93.0.0).
