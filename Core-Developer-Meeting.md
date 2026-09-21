@@ -16,6 +16,8 @@ This page hosts the agenda of deeply technical topics to be discussed by the cor
 #### 2026-09-22
 
 - Filtering of "self-references" for snippet scanners.
+- Configuring decalred license mappings
+  - https://github.com/oss-review-toolkit/ort/issues/11459
 
 #### 2026-09-08
 
