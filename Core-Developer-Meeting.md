@@ -18,7 +18,7 @@ This page hosts the agenda of deeply technical topics to be discussed by the cor
 - Filtering of "self-references" for snippet scanners.
 - Configuring declared license mappings
   - https://github.com/oss-review-toolkit/ort/issues/11459
-  - Probably related: https://github.com/oss-review-toolkit/ort/pull/3347
+  - Some related old PRs: https://github.com/oss-review-toolkit/ort/pull/3347, https://github.com/oss-review-toolkit/ort/pull/8139, https://github.com/oss-review-toolkit/ort/pull/10334
 - Evaluator plugins that produce violations in arbitrary ways.
 - Support strings with 3 dots with version range matching.
 
