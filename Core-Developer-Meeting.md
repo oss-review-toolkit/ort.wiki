@@ -19,6 +19,7 @@ This page hosts the agenda of deeply technical topics to be discussed by the cor
 - Configuring declared license mappings
   - https://github.com/oss-review-toolkit/ort/issues/11459
 - Evaluator plugins that produce violations in arbitrary ways.
+- Support strings with 3 dots with version range matching.
 
 #### 2026-09-08
 
