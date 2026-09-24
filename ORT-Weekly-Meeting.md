@@ -21,7 +21,9 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 - Release Notes for version [94.1.0](https://github.com/oss-review-toolkit/ort/releases/tag/94.1.0).
 - Release Notes for version [94.2.0](https://github.com/oss-review-toolkit/ort/releases/tag/94.2.0).
 - Can we drop the Bower package manager? It's deprecated and has vulnerable dependencies. (@sschuberth)
+  - No one in the call mentioned that they still need Bower, Bosch will check if they still need it.
 - https://github.com/oss-review-toolkit/ort/pull/12505 (@oheger)
+  - The situation with React Native has some similarities to Pub/Flutter projects, so the Pub implementation might provide some help with fixing the issues with React Native.
 
 #### 2026-09-17
 
