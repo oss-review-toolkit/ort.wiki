@@ -18,6 +18,8 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 #### 2026-09-24
 
+- Release Notes for version [94.1.0](https://github.com/oss-review-toolkit/ort/releases/tag/94.1.0).
+- Release Notes for version [94.2.0](https://github.com/oss-review-toolkit/ort/releases/tag/94.2.0).
 - Can we drop the Bower package manager? It's deprecated and has vulnerable dependencies. (@sschuberth)
 - https://github.com/oss-review-toolkit/ort/pull/12505 (@oheger)
 
