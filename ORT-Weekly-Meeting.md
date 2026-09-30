@@ -18,7 +18,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 #### 2026-10-01
 
-- Discussion about configurable Disco API [#12257](https://github.com/oss-review-toolkit/ort/pull/12257).
+- Discussion about configurable Disco API URL [#12257](https://github.com/oss-review-toolkit/ort/pull/12257).
 
 #### 2026-09-24
 
