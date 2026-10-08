@@ -22,6 +22,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 #### 2026-10-01
 
+- Release Notes for version [95.0.0](https://github.com/oss-review-toolkit/ort/releases/tag/95.0.0).
 - Discussion about configurable Disco API URL [#12257](https://github.com/oss-review-toolkit/ort/pull/12257).
 
 #### 2026-09-24
