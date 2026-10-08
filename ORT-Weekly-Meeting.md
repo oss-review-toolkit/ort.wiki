@@ -19,6 +19,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 #### 2026-10-08
 
 - Release Notes for version [96.0.0](https://github.com/oss-review-toolkit/ort/releases/tag/96.0.0).
+- No update from Bosch regarding the use of Bower yet, they will continue to check.
 
 #### 2026-10-01
 
