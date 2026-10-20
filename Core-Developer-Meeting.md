@@ -15,15 +15,36 @@ This page hosts the agenda of deeply technical topics to be discussed by the cor
 
 #### 2026-10-20
 
-- LicenseChoices for `or-later / +`: https://github.com/oss-review-toolkit/ort/issues/12590
-- Implement SnippetFinding-based use cases: https://github.com/oss-review-toolkit/ort/issues/12627
-- SnippetScanning use case: Excluding files for snippet scanner only
-  - When open source libraries are included as source code, it does not make sense to 
-    scan the respective dir with a snippet scanner.
-  - However, as they are included in the release:
-    - Using path excludes would be wrong, as it means: not included in release artifact.
-    - Also: one may want to run a license scanner
-    
+1. LicenseChoices for `or-later / +`: https://github.com/oss-review-toolkit/ort/issues/12590
+   - Discussion:
+     - Real world use case
+       - In simple license mapping: `EPL-1.0 -> EPL-1.0+`
+       - license choice for EPL-1.0+ to be EPL-2.0
+       - In notice file, mention the made choice for tracability.
+     - `+` operator seems to be ok to use with any license, deprecations only targeted GNU license family
+     - Enhancing SpdxExpression.validChoices() may lead to exploding size of the result / performance issues
+       - Application of the or-later choices might be separated logically to allow for optimizations
+     - License id version successor realtionship would be hardcoded for non-deprecated SpdxLicense enum entries 
+     - No objections in general against this feature.
+2. SnippetScanning use case: Excluding files for snippet scanner only
+  - Real wordl use case:
+    - Open source libraries included as source code
+    - Using path excludes would not make sense WRT to excludes semantics
+  - Is it reasonable / acceptable to have a mechanism to define excludes only for snippet scanners
+  - Discussion
+    - Adding a 2nd type of path excludes (only for snippet scanners) to ort.yml adds complexity to configuration,
+      tendency to not do this, unless there really is no other feasible way.
+    - For ScanOSS there is a new purl exclusion mechanism. It could be considered, but can be configured only via config.yml.
+    - ScanOSS has a not yet exposed way to configure excluded paths. Making this configurable via a plugin option could be considered,
+      but that can be used again only from config.yml.
+    - Pointed out that the more general problem / solution would be to have a mechanism to tell ORT that
+      a given directory is not part of the project sources but actually is a package and should be represented as
+      such in the analyzer result.
+      - This would also solve other problems, e.g. policy for dependencies would apply, it would be listed 
+        as a dependency in the notice file and so forth.
+3. Implement SnippetFinding-based use cases: https://github.com/oss-review-toolkit/ort/issues/12627
+   - In general, representing a SnippetFinding only as License and CopyrightFinding seems to be at least a design smell,
+     and is worth reconsidering, at least on a case-by-case / component way. 
 
 #### 2026-10-13
 
