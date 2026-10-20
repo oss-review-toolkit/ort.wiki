@@ -15,7 +15,8 @@ This page hosts the agenda of deeply technical topics to be discussed by the cor
 
 #### 2026-10-20
 
-- Implement SnipppetFinding-based use cases: https://github.com/oss-review-toolkit/ort/issues/12627
+- LicenseChoices for `or-later / +`: https://github.com/oss-review-toolkit/ort/issues/12590
+- Implement SnippetFinding-based use cases: https://github.com/oss-review-toolkit/ort/issues/12627
 - SnippetScanning use case: Excluding files for snippet scanner only
   - When open source libraries are included as source code, it does not make sense to 
     scan the respective dir with a snippet scanner.
