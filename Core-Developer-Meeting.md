@@ -27,7 +27,7 @@ This page hosts the agenda of deeply technical topics to be discussed by the cor
      - License id version successor realtionship would be hardcoded for non-deprecated SpdxLicense enum entries 
      - No objections in general against this feature.
 2. SnippetScanning use case: Excluding files for snippet scanner only
-  - Real wordl use case:
+  - Real world use case:
     - Open source libraries included as source code
     - Using path excludes would not make sense WRT to excludes semantics
   - Is it reasonable / acceptable to have a mechanism to define excludes only for snippet scanners
