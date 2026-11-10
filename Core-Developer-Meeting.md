@@ -23,6 +23,7 @@ This page hosts the agenda of deeply technical topics to be discussed by the cor
 - Single-line [KDoc Detekt rule](https://github.com/eclipse-apoapsis/ort-server/pull/6480#discussion_r4512242760)?
 - Applying conflicting license finding curations: https://github.com/oss-review-toolkit/ort/issues/12746
 - Enable PR requirement to resolve all comments?
+  -> No, to be able to keep basically resolved discussions expanded for visibility.
 
 #### 2026-10-20
 
