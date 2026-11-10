@@ -20,9 +20,18 @@ This page hosts the agenda of deeply technical topics to be discussed by the cor
   - Discuss the two proposed implementations and decide for one:
     - https://github.com/oss-review-toolkit/ort/pull/12737
     - https://github.com/oss-review-toolkit/ort/pull/12699
+  - Decision:
+    - Selected approach 
+      - Making OR and or-later choices in one go seems nice, but
+        - cost (performance, complexity, maintainability, risk) is high.
+        - for user, making choices separately is likely the more common case anywaay.
+      - @fviernau will address AI review comments next, human review later.
 - Single-line [KDoc Detekt rule](https://github.com/eclipse-apoapsis/ort-server/pull/6480#discussion_r4512242760)?
   - Yes, @mnonnenmacher will make a PR.
 - Applying conflicting license finding curations: https://github.com/oss-review-toolkit/ort/issues/12746
+  - Decision:
+    - For each license finding, only the first matching license finding curation gets applied.
+    - Ordering should be such that ort.yml entries take preceedence.
 - Enable PR requirement to resolve all comments?
   - No, to be able to keep basically resolved discussions expanded for visibility.
 
