@@ -4,5 +4,5 @@
   2. Ensure local `main` is in sync its remote tracking branch: `git pull --ff-only`
   3. Calculate the version and create the local `<tag>` for the release: `./gradlew releaseVersion`
   4. Push the newly created local tag to the remote (usually `origin`): `git push origin <tag>`
-  5. Wait for https://github.com/oss-review-toolkit/ort/actions/workflows/release.yml to get triggered and artifacts to get [published on Maven Central](https://mvnrepository.com/artifact/org.ossreviewtoolkit).
+  5. Wait for the [release workflow](https://github.com/oss-review-toolkit/ort/actions/workflows/release.yml) to get triggered and artifacts to get published on [Maven Central](https://mvnrepository.com/artifact/org.ossreviewtoolkit).
 * Renovate should then soon propose update PRs to the various ORT-related projects.
