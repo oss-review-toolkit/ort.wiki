@@ -20,6 +20,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 - Release Notes for version [99.1.0](https://github.com/oss-review-toolkit/ort/releases/tag/99.1.0).
 - Discussion on how to move forward with [FossID integration](https://github.com/oss-review-toolkit/ort/issues/12792).
+- Ask to continue reviewing the [PEP 751 lockfiles PR](https://github.com/oss-review-toolkit/ort/pull/12537).
 
 #### 2026-11-12
 
