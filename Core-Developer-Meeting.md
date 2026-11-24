@@ -13,6 +13,13 @@ This page hosts the agenda of deeply technical topics to be discussed by the cor
 - The combined use of JGit and the Git CLI is complicated to debug, especially when it comes to authentication. How can we simplify this?
 - Simplify analyzer data model by removing issues from `PackageReference`, `DependencyReference`, `DependencyNode`, `DependencyGraphNode`.
 
+#### 2026-11-24
+
+- License choices for "or-later" licenses
+  - Expected effect on licenses, declared, detected, concluded, effective in
+    SBOMs, NOTICE, other reports
+  - Considering also: Text insertion from LICENSE files
+
 #### 2026-11-10
 
 - License choices for "or-later" licenses
