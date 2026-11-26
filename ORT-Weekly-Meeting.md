@@ -16,7 +16,7 @@ To shape these meetings efficient, the aim is to have an agenda before each meet
 
 ### Meeting Minutes
 
-#### 2026-11-26 (planned)
+#### 2026-11-26
 
 - Release Notes for version [99.1.0](https://github.com/oss-review-toolkit/ort/releases/tag/99.1.0).
 - Does anyone actually make use of the [TransformResultCommand](https://github.com/oss-review-toolkit/ort/blob/55c1a650375549e644407368153127449ac34cdf/cli-helper/src/main/kotlin/commands/TransformResultCommand.kt)?
