@@ -10,7 +10,7 @@ As per the [project charter](https://github.com/oss-review-toolkit/ort-governanc
 - Can we close [Proposal for formation of Business User Working Group](https://github.com/oss-review-toolkit/ort-governance/issues/43)?
 - Update on [Investigate migrating ORT domains to LFX](https://github.com/oss-review-toolkit/ort-governance/issues/46)?
 
-#### 2026-12-01
+#### 2027-01-05
 
 - Clean up GitHub teams:
   - The ci-devs team gives people write access to repositories and several members have not been active in a very long time.
@@ -19,6 +19,10 @@ As per the [project charter](https://github.com/oss-review-toolkit/ort-governanc
   - Are assignees actually planning to act on these issues?
   - What about unassigned issues?
 - Proposal: Always track action items from TSC meetings as governance issues for transparency.
+
+#### 2026-12-01
+
+TBD
 
 #### 2026-07-07
 
