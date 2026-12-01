@@ -22,7 +22,8 @@ As per the [project charter](https://github.com/oss-review-toolkit/ort-governanc
 
 #### 2026-12-01
 
-TBD
+- Grooming of https://github.com/oss-review-toolkit/ort-governance/issues.
+- Follow-up e-mail to FossID about scheduled deprecation of the integration in ORT by early next year due to missing development support.
 
 #### 2026-07-07
 
