@@ -4,12 +4,6 @@ As per the [project charter](https://github.com/oss-review-toolkit/ort-governanc
 
 ### Agendas
 
-#### Next
-
-- Review open governance issues: https://github.com/oss-review-toolkit/ort-governance/issues
-- Can we close [Proposal for formation of Business User Working Group](https://github.com/oss-review-toolkit/ort-governance/issues/43)?
-- Update on [Investigate migrating ORT domains to LFX](https://github.com/oss-review-toolkit/ort-governance/issues/46)?
-
 #### 2027-01-05
 
 - Clean up GitHub teams:
@@ -22,7 +16,7 @@ As per the [project charter](https://github.com/oss-review-toolkit/ort-governanc
 
 #### 2026-12-01
 
-- Grooming of https://github.com/oss-review-toolkit/ort-governance/issues.
+- Review open governance issues: https://github.com/oss-review-toolkit/ort-governance/issues
 - Follow-up e-mail to FossID about scheduled deprecation of the integration in ORT by early next year due to missing development support.
 
 #### 2026-07-07
