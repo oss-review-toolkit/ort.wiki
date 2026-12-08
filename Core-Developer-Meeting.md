@@ -16,6 +16,7 @@ This page hosts the agenda of deeply technical topics to be discussed by the cor
 #### 2026-12-08
 
 - Remove ORT's built-in license resources in favor of (more) license fact providers.
+  - Context: https://github.com/oss-review-toolkit/ort/issues/12559
 
 #### 2026-12-01
 
