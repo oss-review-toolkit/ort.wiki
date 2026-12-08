@@ -13,6 +13,10 @@ This page hosts the agenda of deeply technical topics to be discussed by the cor
 - The combined use of JGit and the Git CLI is complicated to debug, especially when it comes to authentication. How can we simplify this?
 - Simplify analyzer data model by removing issues from `PackageReference`, `DependencyReference`, `DependencyNode`, `DependencyGraphNode`.
 
+#### 2026-12-08
+
+- Remove ORT's built-in license resources in favor of (more) license fact providers.
+
 #### 2026-12-01
 
 - Revisit the FossID integration in ORT: https://github.com/oss-review-toolkit/ort/issues/12792
